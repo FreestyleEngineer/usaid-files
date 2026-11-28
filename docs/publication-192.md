@@ -1,0 +1,23 @@
+# Re: Michael Camilleri
+
+- Date: 2021-12-14
+- Source: https://www.usaid.gov/files/re-michael-camilleri-a8a60b17fdf0.pdf
+- Filename: re-michael-camilleri-a8a60b17fdf0.pdf
+- Note: Text recognized by OCR from page images.
+
+[page 1]
+Re: Michael Camilleri
+cthomasjensen@usaid.gov Colin Thomas-Jensen Tuesday, December 14, 2021 at 9:35:33 PM Eastern Standard Time
+To: |@fb.com Brian Rice
+Ce: .com Shaarik Zafar
+anytime
+On Tue, Dec 14, 2021 at 6:26 PM Brian Rice EE com> wrote:
+Thank you!
+From: Colin Thomas-Jensen <cthomasjensen@usaid.gov>
+Date: Tuesday, December 14, 2021 at 3:48 PM
+To: Brian Rice 5 1 Shaarik Zafar <j @tb.com>
+Subject: Michael Camilleri
+he's traveling in Guatemala, but | set a reminder to myself to connect you guys next week when he's back.
+Colin Thomas-Jensen (he/him/his)
+National Security Director
+Office of the USAID Administrator

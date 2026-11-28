@@ -1,0 +1,23 @@
+# Meeting with Daniel Rogers, Disinfo Index
+
+- Date: 2022-09-13
+- Source: https://www.usaid.gov/files/meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf
+- Filename: meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf
+- Note: Text recognized by OCR from page images.
+
+[page 1]
+| Google Vault - Meeting with Daniel Rogers, Disinfo Index
+Meeting with Daniel Rogers, Disinfo Index
+mkaran@usaid.gov Meral Karan Tuesday, September 13, 2022 at 9:30:21 AM Eastern Daylight Time
+To: dstolkowski@usaid.gov Daniel Stolkowski
+Ce: dparzik@usaid.gov Diana Parzik, i! Susan Abbott
+Hi Daniel,
+Anumber of months ago, you and Diana arranged a presentation with Daniel Rogers from the Disinformation Index.
+Diana is away at the moment and I'm trying to find his email. Could you share that with me? I'd like to follow up as their
+research on the economic motivations around disinformation are really interesting and I'd like to learn more.
+Thanks for your help!
+Meral
+Meral Karan
+Team Lead, Democratic Resilience and Innovation Team
+Center for Democracy, Human Rights, and Governance
+US Agency for International Development

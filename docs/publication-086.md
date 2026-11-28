@@ -1,0 +1,68 @@
+# 20210806 ASOG+Facebook Meeting Notes
+
+- Date: 2021-08-06
+- Source: https://www.usaid.gov/files/20210806-asog-facebook-meeting-notes-94e09230b2fd.pdf
+- Filename: 20210806-asog-facebook-meeting-notes-94e09230b2fd.pdf
+
+[page 1]
+ASOG/PARTICIPATE and FACEBOOK Exploratory Meeting
+6 August 2021 | Via Zoom
+Attendees: ​ ASOG: Dr. Ron Mendoza, Ivy Baysic, Jurel Yap, and Armi Magno
+​     ​      FACEBOOK: Claire Amador and Nixon David
+​     ​      USAID: Joey Mendoza
+
+                         Discussion Points                                                     Next Steps
+
+The meeting was shared with Facebook’s initiatives on the                 Interface and collaboration on the following:
+following:
+1.​ Impact of disinformation to elections decisions and behavior          1.​ Mis/disinformation and fake news
+    -​ Is there specific information that can affect Filipino behavior?       -​ ASOG to share with Facebook any
+2.​ Training for COMELEC field offices on resiliency (mental health)             information in relation to those spreading
+    and digital literacy)                                                        misinformation
+3.​ Conversation with COMELEC and the ads industry for elections:             -​ ASOG can consider including some rider
+    industry code of conduct and ads policies for elections                      questions on its ongoing study on social
+    advertising                                                                  media (discussion on methodology and
+    -​ Facebook is proposing to serve as a thinking partner for                  roll-out is underway); ASOG to get back to
+       political ads/spending                                                    Facebook on the inclusion of the possible
+                                                                                 question; The newly released PPSJ article is
+Follow up items from Facebook:                                                   meant to jumpstart the discussion on
+4.​ Inclusion of question/s for ASOG’s survey                                    uncovering the relationship between fake
+    -​ Facebook’s interest is on a national representative survey to             news and presidential approval survey; Can
+        get a sense of how misinformation can affect choices, and                we really trust the results given factors like
+        possibly for the information to be fed to Facebook central               herd behavior and proliferation of fake news?
+        office
+                                                                          2.​ COMELEC engagement/assistance
+
+[page 2]
+-​ Facebook has an upcoming RTD around September 2021: to                   -​ Facebook, through Claire, and ASOG to link
+      serve as a scene setting to communicate how Facebook is                     up on possible DBM contacts in relation to
+      preparing for the elections.                                                COVID-proofing initiatives
+                                                                               -​ Facebook and ASOG to coordinate on the
+The meeting was shared with ASOG’s initiatives on the following:                  training/capacity development assistance it
+1.​ ASOG/PARTICIPATE Impact Evaluation Study                                      will extend to COMELEC, as applicable. Note
+    -​ The study aims to understand the effectiveness of the reach                that COMELEC has undergone internal
+       of the IECs developed by PARTICIPATE – Are we reaching                     reorganization and talks with respective
+       beyond the choir to hopefully build a lasting lobby needed to              offices may need to be revisited.
+       address the challenge on voter’s education campaigns.
+    -​ The study also attempts to assess what actually works in             3.​ Impact evaluation
+       terms of voter’s education.                                              -​ Facebook to extend possible assistance on
+    -​ Its main innovation is the use of language translation, and                 mentoring about running ads in relation to
+       theorizes that the latter may possibly mitigate divisive                    ASOG’s impact evaluation study
+       reactions.                                                                  (methodology on split-testing)
+2.​ COMELEC Engagement
+    -​ The strategy to engage both the central office and its
+       bureaus, the latter mainly to partner on capacity building
+       activities (e.g., scholarships for the staff) while the former for
+       the initiatives related to COVID proofing the elections
+3.​ Misinformation Initiative
+    -​ ASOG has an ongoing effort via a fake news quiz to be
+       launched through an app similar to the one carried out by
+       Factitious; The App is for the public and is meant to serve as
+       a learning device to understand the public's ability to
+       determine fake news.
+4.​ Work on BARMM
+
+[page 3]
+-​ ASOG shared its work with CSOs in BARMM while Facebook
+   mentioned that it has exploratory discussions in relation to
+   digital marketing and literacy; financial inclusion

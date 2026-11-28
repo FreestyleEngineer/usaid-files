@@ -1,0 +1,25 @@
+# Digital Development Briefer for Deputy Administrator Coleman
+
+- Date: 2021-11-19
+- Source: https://www.usaid.gov/files/digital-development-briefer-for-deputy-administrator-coleman-13ff6ce18909.pdf
+- Filename: digital-development-briefer-for-deputy-administrator-coleman-13ff6ce18909.pdf
+- Note: Text recognized by OCR from page images.
+
+[page 1]
+| Google Vault - Digital Development Briefer for Deputy Administrator Coleman
+Digital Development Briefer for Deputy Administrator Coleman
+chburns@usaid.gov Christopher Burns Friday, November 19, 2021 at 10:08:33 AM Eastern Standard Time
+To: ddi.itr.technology@usaid.gov DDI ITR Technology
+Good morning, Everyone,
+In yesterday's Division meeting, | mentioned the Subject document that we drafted a few weeks ago as part of the Deputy
+Administrator's broader package of briefing materials. Please see attached.
+Chris
+Christopher Burns
+Director for Technology | Innovation, Technology & Research Hub
+Development, Democracy and Innovation Bureau
+USAID
+1300 Pennsylvania Ave, NW, Washington D.C.
+| chburns@usaid.gov
+Attachments:
+DDI Digital Development.pdf 102k
+OO —“C*~wSCSC‘“‘(NNNNNCWC UMS,

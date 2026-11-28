@@ -1,0 +1,23 @@
+# Connecting on Northern Triangle
+
+- Date: 2021-12-20
+- Source: https://www.usaid.gov/files/connecting-on-northern-triangle-426f59a4d932.pdf
+- Filename: connecting-on-northern-triangle-426f59a4d932.pdf
+- Note: Text recognized by OCR from page images.
+
+[page 1]
+Connecting on Northern Triangle
+cthomasjensen@usaid.gov Colin Thomas-Jensen Monday, December 20, 2021 at 1:28:41 PM Eastern Standard Time
+To: J @fb.com Brian Rice, J @fb.com Shaarik Zafar, mcamilleri@usaid.gov Michael Camilleri
+
+Hey Michael -- Hope you had a good trip. As | mentioned last week, | want to introduce you to Shaarik and Brian from
+
+Meta.
+
+Hope you all have a chance to connect soon
+
+Colin
+
+Colin Thomas-Jensen (he/him/his)
+
+National Security Director
