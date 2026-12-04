@@ -1,25 +1,23 @@
 # USAID Files
 
-A plain-text catalog of the 248 records the U.S. Agency for International Development published on [usaid.gov](https://www.usaid.gov/) in November 2026 under the heading "USAID Files."
+A plain-text catalog of the records the U.S. Agency for International Development published on [usaid.gov](https://www.usaid.gov/) under the heading "USAID Files." The page has two collections, Batch 1 and Batch 2.
 
-The page lists 242 PDFs, 3 spreadsheets, and 3 videos. Record ids are the page's `data-record-id` values. They run from `publication-001` through `publication-257` and skip 84, 89, 91, 124, 139, 145, 146, 224, and 231.
+Batch 1 has 248 records: 242 PDFs, 3 spreadsheets, and 3 videos. Its ids are the page's `data-record-id` values, `publication-001` through `publication-257`, skipping 84, 89, 91, 124, 139, 145, 146, 224, and 231. Batch 2 has 211 records, all PDFs, with ids `batch-2-001` through `batch-2-211` and no gaps. Those ids do not overlap batch 1, so they are stored as the page writes them. The page does not state a release date for batch 2. This copy of the listing is the Internet Archive capture from 2026-12-04 (`20261204022826`).
 
-This repository copies the PDFs and spreadsheets, checks each file, and saves the extracted text. The three videos are listed and not downloaded.
+This repository copies the PDFs and spreadsheets, checks each file, and saves the extracted text. Videos are listed and not downloaded. Batch 2 has no videos. Four batch 2 records are labeled "Spreadsheet" on the page, and the files themselves are PDFs, so their catalog type is `pdf`.
 
 ## Counts
 
-Reconciled against the Internet Archive capture of the usaid.gov page from 2026-11-25 (`20261125100414`):
+| | Batch 1 | Batch 2 | Total |
+| --- | --- | --- | --- |
+| Records on the page | 248 | 211 | 459 |
+| Originals downloaded | 245 | 211 | 456 |
+| Text files written | 245 | 211 | 456 |
+| Documents that needed OCR on at least one page | 147 | 58 | 205 |
+| Documents with no text after extraction | 0 | 0 | 0 |
+| Videos listed and not downloaded | 3 | 0 | 3 |
 
-| | |
-| --- | --- |
-| Records on the page | 248 |
-| Originals downloaded | 245 (242 PDFs, 3 spreadsheets) |
-| Text files written | 245 |
-| Documents that needed OCR on at least one page | 147 |
-| Documents with no text after extraction | 0 |
-| Videos listed and not downloaded | 3 |
-
-Every downloaded file's SHA-256 begins with the 12 hex digits at the end of its USAID filename.
+Every batch 1 file's SHA-256 begins with the 12 hex digits at the end of its USAID filename. Batch 2 filenames do not carry that prefix. Their SHA-256 is still computed from the downloaded bytes and stored in the catalog.
 
 ## Files
 
@@ -36,10 +34,11 @@ Every downloaded file's SHA-256 begins with the 12 hex digits at the end of its 
 ## Columns
 
 - `id` — `data-record-id` from the usaid.gov page.
+- `batch` — `1` or `2`, from the collection on that page.
 - `title` — the title on that page.
 - `date` — the earliest explicit date in the opening of the document, as `YYYY-MM-DD` when the day is stated and `YYYY-MM` when only a month and year are stated.
 - `source_url` — `https://www.usaid.gov/files/<filename>`.
-- `filename` — the filename USAID published. The last 12 hex digits are the start of the file's SHA-256.
+- `filename` — the filename USAID published. On batch 1, the last 12 hex digits are the start of the file's SHA-256. Batch 2 names do not include that prefix.
 - `sha256` — SHA-256 of the bytes in `originals/`. Blank for videos, which were not downloaded.
 - `type` — `pdf`, `spreadsheet`, or `video`.
 - `from`, `to` — email From and To lines, or the sender and recipient printed on a vault export. Blank when the document has neither.
@@ -52,7 +51,7 @@ Dates, names, organizations, amounts, and summaries are taken from the document 
 
 ## Rebuild
 
-`fetch.py` reads the listing from the Internet Archive capture of `https://www.usaid.gov/` (`2026-11-25`), then downloads each PDF and spreadsheet from the Wayback capture of its file URL. If that capture is missing, or the bytes do not match the 12 hex digits in the filename, it downloads the same filename from `https://www.usaid.online/files/`.
+`fetch.py` reads the listing from the Internet Archive capture of `https://www.usaid.gov/` (`2026-12-04`), which contains both batches, then downloads each PDF and spreadsheet from the Wayback capture of its file URL. If that capture is missing, or the bytes do not match a 12-hex prefix in the filename, it tries the same filename on `https://www.usaid.online/files/`. Batch 2 files that are in neither place are read from the Internet Archive capture of `downloads/usaid-files-batch-2.zip` on the same page. A re-run leaves an existing batch 1 file and its `docs/` text in place when the hash still matches.
 
 ```bash
 python3 fetch.py

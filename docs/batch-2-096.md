@@ -1,0 +1,27 @@
+# Draft of IR Institutionalization Discussion Paper
+
+- Date: 2024-11-18
+- Source: https://www.usaid.gov/files/draft%20of%20IR%20institutionalization%20discussion%20paper.pdf
+- Filename: draft of IR institutionalization discussion paper.pdf
+
+[page 1]
+draft of IR institutionalization discussion paper
+vzakem@usaid.gov Vera Zakem                         Monday, November 18, 2024 at 12:30:17 PM Eastern Standard Time
+To: msumilas@usaid.gov Michele Sumilas, adsiegel@usaid.gov Adam Siegel
+Cc: shgreen@usaid.gov Shannon Green, cehmann@usaid.gov Claire Ehmann
+
+ Michele and Adam,
+
+ I mentioned briefly on Friday that Shannon, Claire, and I had a few conversations with Isobel and across the Agency on
+ potential options to institutionalize the IRC and my role. Please see the draft institutionalization discussion paper. It is still
+ in draft and no final decision has been made (that will be up to you all), but sharing in transparency so you see
+ the arguments for and against for the two options laid out. Another key consideration would be who in ODT and PLR
+ could help lead this work before new leadership comes in.
+
+ Thanks, Vera
+
+ --
+ Vera Zakem
+ Chief Digital Democracy and Rights Officer
+ Bureau for Democracy, Human Rights, and Governance
+ U.S. Agency for International Development (USAID)

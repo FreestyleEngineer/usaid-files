@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
 """Rebuild the USAID Files catalog.
 
-The November 2026 usaid.gov page lists 248 records. This script reads that
-listing from the Internet Archive, downloads each PDF and spreadsheet, and
-writes catalog.csv, catalog.jsonl, docs/<id>.md, and originals/. Videos are
-catalogued and not downloaded.
+The usaid.gov page lists two releases. Batch 1 (November 2026) has 248
+records. Batch 2 has 211 records. This script reads that listing from the
+Internet Archive, downloads each PDF and spreadsheet, and writes catalog.csv,
+catalog.jsonl, docs/<id>.md, and originals/. Videos are catalogued and not
+downloaded.
 
 Each original is fetched from the Wayback capture of its usaid.gov URL. If
-that capture is missing or the bytes fail the filename check, the same
-filename is fetched from https://www.usaid.online/files/. A file is kept only
-when its SHA-256 begins with the 12 hex digits at the end of the USAID
-filename.
+that capture is missing, the same filename is fetched from
+https://www.usaid.online/files/. Batch 2 files that are in neither place are
+taken from the Internet Archive capture of the batch 2 ZIP on the same page.
+A file whose name ends in 12 hex digits is kept only when its SHA-256 begins
+with those digits. Batch 2 names do not carry that prefix; those files are
+kept when the body is a PDF or spreadsheet, and the computed SHA-256 is stored.
 
 Existing originals that already pass the check are not downloaded again.
 Summaries already stored in catalog.jsonl are kept when the file hash is
@@ -52,7 +55,11 @@ CATALOG_CSV = ROOT / "catalog.csv"
 CATALOG_JSONL = ROOT / "catalog.jsonl"
 CACHE = ROOT / ".cache"
 
-LISTING_URL = "https://web.archive.org/web/20261125100414id_/https://www.usaid.gov/"
+LISTING_URL = "https://web.archive.org/web/20261204022826id_/https://www.usaid.gov/"
+BATCH2_ZIP_URL = (
+    "https://web.archive.org/web/20261204031314id_/"
+    "https://www.usaid.gov/downloads/usaid-files-batch-2.zip"
+)
 USER_AGENT = (
     "usaid-files-catalog/1.0 "
     "(+https://github.com/FreestyleEngineer/usaid-files; public-domain catalog)"
@@ -60,6 +67,7 @@ USER_AGENT = (
 
 COLUMNS = [
     "id",
+    "batch",
     "title",
     "date",
     "source_url",
@@ -340,15 +348,16 @@ def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
-def filename_prefix(filename: str) -> str:
+def filename_prefix(filename: str) -> str | None:
     match = re.search(r"-([0-9a-f]{12})\.[A-Za-z0-9]+$", filename)
-    if not match:
-        raise ValueError(f"filename has no 12-hex SHA prefix: {filename}")
-    return match.group(1)
+    return match.group(1) if match else None
 
 
 def hash_matches(filename: str, digest: str) -> bool:
-    return digest.startswith(filename_prefix(filename))
+    prefix = filename_prefix(filename)
+    if prefix is None:
+        return True
+    return digest.startswith(prefix)
 
 
 def file_type(filename: str) -> str:
@@ -366,12 +375,14 @@ def source_url(filename: str) -> str:
     return "https://www.usaid.gov/files/" + urllib.parse.quote(filename)
 
 
-def parse_listing(page: str) -> list[dict]:
+def parse_section(section: str, batch: int) -> list[dict]:
     records = []
-    parts = re.split(r'<li class="record"', page)
+    parts = re.split(r'<li class="record"', section)
     for part in parts[1:]:
         record_id = re.search(r'data-record-id="([^"]+)"', part)
-        title = re.search(r"<button[^>]*>(.*?)<span class=\"toggle\"", part, re.S)
+        title = re.search(r"<h3[^>]*>(.*?)</h3>", part, re.S)
+        if not title:
+            title = re.search(r"<button[^>]*>(.*?)<span class=\"toggle\"", part, re.S)
         kind = re.search(r'<p class="muted">(.*?)</p>', part, re.S)
         href = re.search(r'<a class="download" href="([^"]+)"', part)
         if not (record_id and title and href):
@@ -380,6 +391,7 @@ def parse_listing(page: str) -> list[dict]:
         records.append(
             {
                 "id": record_id.group(1),
+                "batch": batch,
                 "title": clean_text(html.unescape(re.sub(r"<[^>]+>", "", title.group(1)))),
                 "kind": clean_text(re.sub(r"<[^>]+>", "", kind.group(1))) if kind else "",
                 "filename": filename,
@@ -387,6 +399,19 @@ def parse_listing(page: str) -> list[dict]:
                 "source_url": source_url(filename),
             }
         )
+    return records
+
+
+def parse_listing(page: str) -> list[dict]:
+    if 'id="batch-1"' in page and 'id="batch-2"' in page:
+        batch2 = page.split('id="batch-2"', 1)[1].split('id="batch-1"', 1)[0]
+        batch1 = page.split('id="batch-1"', 1)[1]
+        # Batch 1 stays in its original order, ahead of batch 2.
+        records = parse_section(batch1, 1) + parse_section(batch2, 2)
+        if len(records) != 459 or sum(record["batch"] == 1 for record in records) != 248:
+            raise RuntimeError(f"expected 248 + 211 records, found {len(records)}")
+        return records
+    records = parse_section(page, 1)
     if len(records) != 248:
         raise RuntimeError(f"expected 248 records in the listing, found {len(records)}")
     return records
@@ -407,8 +432,12 @@ def load_listing(path: Path | None) -> list[dict]:
     return parse_listing(page)
 
 
+def file_url(filename: str) -> str:
+    return "https://www.usaid.gov/files/" + urllib.parse.quote(filename, safe="")
+
+
 def wayback_bytes(filename: str) -> bytes:
-    original = f"https://www.usaid.gov/files/{filename}"
+    original = file_url(filename)
     query = urllib.parse.urlencode(
         {
             "url": original,
@@ -437,18 +466,50 @@ def online_bytes(filename: str) -> bytes:
     return data
 
 
+_BATCH2_ZIP: dict[str, bytes] | None = None
+
+
+def batch2_zip_bytes(filename: str) -> bytes:
+    global _BATCH2_ZIP
+    if _BATCH2_ZIP is None:
+        log(f"batch 2 zip {BATCH2_ZIP_URL}")
+        payload = http_get(BATCH2_ZIP_URL, timeout=300)
+        if not payload.startswith(b"PK"):
+            raise RuntimeError("batch 2 ZIP capture was not a zip file")
+        import zipfile
+        from io import BytesIO
+
+        archive = zipfile.ZipFile(BytesIO(payload))
+        _BATCH2_ZIP = {}
+        for info in archive.infolist():
+            if info.is_dir():
+                continue
+            name = info.filename.split("/")[-1]
+            _BATCH2_ZIP[name] = archive.read(info)
+        log(f"batch 2 zip files {len(_BATCH2_ZIP)}")
+    if filename not in _BATCH2_ZIP:
+        raise FileNotFoundError(filename)
+    return _BATCH2_ZIP[filename]
+
+
 def fetch_original(filename: str, source: str) -> tuple[bytes, str]:
     order = {
         "archive": [("archive", wayback_bytes), ("online", online_bytes)],
         "online": [("online", online_bytes), ("archive", wayback_bytes)],
         "auto": [("online", online_bytes), ("archive", wayback_bytes)],
     }[source]
+    # Batch 2 filenames have no hash suffix. The page also publishes one ZIP.
+    if filename_prefix(filename) is None:
+        order = list(order) + [("batch2-zip", batch2_zip_bytes)]
     errors = []
     for name, getter in order:
         try:
             data = getter(filename)
         except Exception as exc:  # network, 404, or a non-file body
             errors.append(f"{name}: {exc}")
+            continue
+        if not data.startswith(b"%PDF") and not data.startswith(b"PK"):
+            errors.append(f"{name}: not a pdf or spreadsheet")
             continue
         digest = sha256_bytes(data)
         if hash_matches(filename, digest):
@@ -912,6 +973,7 @@ def refresh_fields(listing: Path, refresh_summaries: bool) -> list[dict]:
     for record in parse_listing(listing.read_text(encoding="utf-8")):
         row = {column: "" for column in COLUMNS}
         row["id"] = record["id"]
+        row["batch"] = str(record["batch"])
         row["title"] = record["title"]
         row["source_url"] = record["source_url"]
         row["filename"] = record["filename"]
@@ -961,25 +1023,60 @@ def write_doc(record: dict, text: str, mode: str) -> None:
     (DOCS / f"{record['id']}.md").write_text(document, encoding="utf-8")
 
 
+def load_catalog_rows() -> dict[str, dict]:
+    if not CATALOG_JSONL.exists():
+        return {}
+    saved = {}
+    for line in CATALOG_JSONL.read_text(encoding="utf-8").splitlines():
+        if not line.strip():
+            continue
+        row = json.loads(line)
+        for key in ("organizations", "people", "dollar_amounts"):
+            if isinstance(row.get(key), list):
+                row[key] = " | ".join(row[key])
+        row["batch"] = str(row.get("batch") or "")
+        saved[row["id"]] = {column: row.get(column, "") for column in COLUMNS}
+    return saved
+
+
 def extract_and_catalog(records: list[dict], digests: dict[str, str], refresh_summaries: bool) -> list[dict]:
     previous = {} if refresh_summaries else load_previous_summaries()
+    saved_rows = {} if refresh_summaries else load_catalog_rows()
     rows = []
     ocr_docs = 0
     empty_docs = 0
     for record in records:
         row = {column: "" for column in COLUMNS}
         row["id"] = record["id"]
+        row["batch"] = str(record["batch"])
         row["title"] = record["title"]
         row["source_url"] = record["source_url"]
         row["filename"] = record["filename"]
         row["type"] = record["type"]
+        saved = saved_rows.get(record["id"])
         if record["type"] == "video":
-            row["summary"] = previous.get((record["id"], ""), "") or (
-                "Video listed on the USAID Files page; the file was not downloaded."
-            )
+            if saved and saved.get("summary"):
+                row = saved
+                row["batch"] = str(record["batch"])
+            else:
+                row["summary"] = previous.get((record["id"], ""), "") or (
+                    "Video listed on the USAID Files page; the file was not downloaded."
+                )
             rows.append(row)
             continue
         digest = digests[record["id"]]
+        doc_path = DOCS / f"{record['id']}.md"
+        if (
+            saved
+            and saved.get("sha256") == digest
+            and saved.get("filename") == record["filename"]
+            and doc_path.exists()
+        ):
+            row = saved
+            row["batch"] = str(record["batch"])
+            rows.append(row)
+            log(f"keep {record['id']}")
+            continue
         row["sha256"] = digest
         path = ORIGINALS / record["filename"]
         if record["type"] == "pdf":
@@ -1018,6 +1115,7 @@ def write_catalogs(rows: list[dict]) -> None:
     with CATALOG_JSONL.open("w", encoding="utf-8") as handle:
         for row in rows:
             payload = dict(row)
+            payload["batch"] = int(row["batch"])
             for key in ("organizations", "people", "dollar_amounts"):
                 payload[key] = [part for part in row[key].split(" | ") if part] if row[key] else []
             handle.write(json.dumps(payload, ensure_ascii=False) + "\n")
@@ -1029,13 +1127,18 @@ def check(records: list[dict] | None = None) -> int:
         return 1
     rows = [json.loads(line) for line in CATALOG_JSONL.read_text(encoding="utf-8").splitlines() if line.strip()]
     problems = []
-    if len(rows) != 248:
-        problems.append(f"catalog rows {len(rows)} != 248")
+    if len(rows) != 459:
+        problems.append(f"catalog rows {len(rows)} != 459")
     counts = {"pdf": 0, "spreadsheet": 0, "video": 0}
+    batches = {1: 0, 2: 0}
     for row in rows:
         counts[row["type"]] = counts.get(row["type"], 0) + 1
-        if list(row) != COLUMNS and set(row) != set(COLUMNS):
+        if set(row) != set(COLUMNS):
             problems.append(f"{row['id']} columns {sorted(row)}")
+        try:
+            batches[int(row.get("batch"))] += 1
+        except (TypeError, ValueError, KeyError):
+            problems.append(f"{row['id']} batch {row.get('batch')}")
         if row["type"] == "video":
             if (ORIGINALS / row["filename"]).exists():
                 problems.append(f"{row['id']} video was downloaded")
@@ -1051,7 +1154,8 @@ def check(records: list[dict] | None = None) -> int:
         digest = sha256_bytes(path.read_bytes())
         if digest != row["sha256"]:
             problems.append(f"{row['id']} catalog hash != file")
-        if not hash_matches(row["filename"], digest):
+        prefix = filename_prefix(row["filename"])
+        if prefix and not digest.startswith(prefix):
             problems.append(f"{row['id']} hash prefix mismatch {digest[:12]}")
         doc = DOCS / f"{row['id']}.md"
         if not doc.exists():
@@ -1061,13 +1165,20 @@ def check(records: list[dict] | None = None) -> int:
             for label in (row["title"], row["source_url"], row["filename"]):
                 if label not in head:
                     problems.append(f"{row['id']} doc header missing {label[:40]}")
-    if counts.get("pdf") != 242 or counts.get("spreadsheet") != 3 or counts.get("video") != 3:
+    if counts.get("pdf") != 453 or counts.get("spreadsheet") != 3 or counts.get("video") != 3:
         problems.append(f"type counts {counts}")
-    ids = sorted(int(row["id"].split("-")[1]) for row in rows)
-    missing = [number for number in range(ids[0], ids[-1] + 1) if number not in set(ids)]
+    if batches != {1: 248, 2: 211}:
+        problems.append(f"batch counts {batches}")
+    publication_ids = sorted(
+        int(row["id"].split("-")[1]) for row in rows if row["id"].startswith("publication-")
+    )
+    missing = [number for number in range(publication_ids[0], publication_ids[-1] + 1) if number not in set(publication_ids)]
+    batch2_ids = sorted(int(row["id"].rsplit("-", 1)[1]) for row in rows if str(row["id"]).startswith("batch-2-"))
+    batch2_missing = [number for number in range(1, 212) if number not in set(batch2_ids)]
     log(
-        f"rows={len(rows)} pdf={counts.get('pdf')} spreadsheet={counts.get('spreadsheet')} "
-        f"video={counts.get('video')} id_gaps={missing}"
+        f"rows={len(rows)} batch1={batches.get(1)} batch2={batches.get(2)} "
+        f"pdf={counts.get('pdf')} spreadsheet={counts.get('spreadsheet')} "
+        f"video={counts.get('video')} batch1_id_gaps={missing} batch2_id_gaps={batch2_missing}"
     )
     summarized = sum(1 for row in rows if row["summary"])
     log(f"rows with a summary {summarized}")

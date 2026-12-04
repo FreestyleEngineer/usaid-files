@@ -1,23 +1,23 @@
 # USAID Files
 
-> Plain-text catalog of the 248 records USAID published at https://www.usaid.gov/ in November 2026. 242 PDFs and 3 spreadsheets are in this repository. 3 videos are listed and were not downloaded.
+> Plain-text catalog of the USAID Files on https://www.usaid.gov/. Batch 1 has 248 records. Batch 2 has 211 PDFs. Videos are listed and were not downloaded. The page does not state a release date for batch 2.
 
-The records are U.S. government works. Read the catalog before opening individual documents. Do not treat a blank field as unknown-and-filled: blank means the document does not state that fact. Summaries are one sentence and stay with what the text says.
+The records are U.S. government works. Read the catalog before opening individual documents. Filter on `batch` (`1` or `2`). Do not treat a blank field as unknown-and-filled: blank means the document does not state that fact. Summaries are one sentence and stay with what the text says.
 
 ## Start here
 
 - [catalog.jsonl](catalog.jsonl): one JSON object per record. List fields are arrays.
 - [catalog.csv](catalog.csv): the same rows. `organizations`, `people`, and `dollar_amounts` are joined with ` | `.
 - [docs/](docs/): `docs/<id>.md` has the title, date, source URL, filename, and extracted text. OCR is noted in the header when a page had no usable text layer.
-- [originals/](originals/): unmodified PDFs and spreadsheets. The filename ends in the first 12 hex digits of the file's SHA-256.
+- [originals/](originals/): unmodified PDFs and spreadsheets. Batch 1 filenames end in the first 12 hex digits of the file's SHA-256. Batch 2 filenames do not.
 - [fetch.py](fetch.py): rebuild. Internet Archive first, then the same filename on usaid.online. Videos are skipped.
 - [README.md](README.md): column definitions and how a row is built.
 - [LICENSE](LICENSE): MIT for the code and summary wording. The government files are public domain in the United States.
 
 ## Record ids
 
-Ids are `publication-001` through `publication-257`, with no records for 84, 89, 91, 124, 139, 145, 146, 224, or 231. `source_url` points at `https://www.usaid.gov/files/<filename>`.
+Batch 1 ids are `publication-001` through `publication-257`, with no records for 84, 89, 91, 124, 139, 145, 146, 224, or 231. Batch 2 ids are `batch-2-001` through `batch-2-211`, with no gaps and no collision with batch 1. `source_url` points at `https://www.usaid.gov/files/<filename>`.
 
 ## Counts
 
-248 records on the page. 245 files in `originals/` (242 PDF, 3 XLSX). 245 text files in `docs/`. 147 of those docs used OCR on at least one page. 0 docs are empty. 3 catalog rows with `type` `video` and no file.
+459 catalog rows. Batch 1: 248 records, 245 files (242 PDF, 3 XLSX), 245 docs, 147 docs with OCR, 3 videos not downloaded. Batch 2: 211 records, 211 PDFs, 211 docs, 58 docs with OCR, 0 videos. 0 docs are empty. The page does not state a batch 2 release date.
