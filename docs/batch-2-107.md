@@ -6,12 +6,9 @@
 - Note: Pages without a usable text layer were recognized by OCR.
 
 [page 1]
-IR Council: Communications Working Group
-Goal Brainstorm
-
-October 21, 2022
-
-                                           1
+| IR Council: Communications Working Group Goal Brainstorm October 21, 2022 1 |  |
+| --- | --- |
+|  | 1 |
 
 [page 2]
 Communications Work Group Goals
@@ -28,8 +25,9 @@ Communications Work Group Goals
                                                                                             2
 
 [page 3]
-~—_ Brainstorm
-@usaip
+| Brainstorm 3 |  |
+| --- | --- |
+|  | 3 |
 
 [page 4]
 Brainstorm

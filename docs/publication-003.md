@@ -104,38 +104,38 @@ USAID Disinformation Primer (DRG Center)
 [page 4]
 INFORMATION MEMO FOR ADMINISTRATOR POWER
 
-Date:          February 17, 2022
+Date: February 17, 2022
 
-From:          Jonathan Dworken, AFR/EA and Brittany Brown, CPS/OTI
+From: Jonathan Dworken, AFR/EA and Brittany Brown, CPS/OTI
 
-Subject:       Ethiopia Mis/Disinformation
+Subject: Ethiopia Mis/Disinformation
+| KEY TAKEAWAYS: |  |
+| --- | --- |
+|  | ● (SBU) The conflict in northern Ethiopia, exacerbated by government suppression of |
+|  | information, is the frontline of the mis/disinformation battlefield. |
+|  | ● A “war of narratives” playing out on social media and state-owned media was propagated |
+|  | with targeted mis/disinformation in Ethiopia. |
+|  | ● (SBU) Throughout the conflict, Ethiopian public opinion of the United States has |
+|  | drastically declined. Through a barrage of social media and other means, the Government |
+|  | of Ethiopia (GOE) took deliberate efforts to (1) discredit and undermine the U.S. |
+|  | government's (USG) calls for a ceasefire, (2) counter GOE embarrassment resulting from |
+|  | a more aggressive USG posture, (3) reduce credibility of USG efforts to identify |
+|  | atrocities and prevent further violence, and (4) inflame pre-existing perceptions of U.S. |
+|  | bias in favor of the Tigray People’s Liberation Front (TPLF). Pro-government media |
+|  | posts have also made claims that USAID and other donors are using humanitarian |
+|  | assistance as political leverage (going insofar as claiming humanitarians facilitate arms |
+|  | smuggling to support one party to the conflict). As a result of President Biden’s recent |
+|  | call to Prime Minister Abiy, the perception of a constructive USG role has improved. |
+|  | ● Mis/disinformation within Ethiopia (via social media and government communications) |
+|  | has also been used effectively to change internal political and ethnic power dynamics. |
+|  | Ethnic mis/disinformation has been particularly effective and has served to jeopardize the |
+|  | fragile status quo that exists in this ethnic federation. |
+|  | ● (SBU) USAID, and the Department of State based on a National Security Council (NSC) |
+|  | request, have worked to address and monitor the impact of mis/disinformation in Ethiopia |
+|  | (including its effect on furthering intercommunal conflict). |
+| BACKGROUND: |  |
 
-KEY TAKEAWAYS:
-  ● (SBU) The conflict in northern Ethiopia, exacerbated by government suppression of
-     information, is the frontline of the mis/disinformation battlefield.
-  ● A “war of narratives” playing out on social media and state-owned media was propagated
-     with targeted mis/disinformation in Ethiopia.
-  ● (SBU) Throughout the conflict, Ethiopian public opinion of the United States has
-     drastically declined. Through a barrage of social media and other means, the Government
-     of Ethiopia (GOE) took deliberate efforts to (1) discredit and undermine the U.S.
-     government's (USG) calls for a ceasefire, (2) counter GOE embarrassment resulting from
-     a more aggressive USG posture, (3) reduce credibility of USG efforts to identify
-     atrocities and prevent further violence, and (4) inflame pre-existing perceptions of U.S.
-     bias in favor of the Tigray People’s Liberation Front (TPLF). Pro-government media
-     posts have also made claims that USAID and other donors are using humanitarian
-     assistance as political leverage (going insofar as claiming humanitarians facilitate arms
-     smuggling to support one party to the conflict). As a result of President Biden’s recent
-     call to Prime Minister Abiy, the perception of a constructive USG role has improved.
-  ● Mis/disinformation within Ethiopia (via social media and government communications)
-     has also been used effectively to change internal political and ethnic power dynamics.
-     Ethnic mis/disinformation has been particularly effective and has served to jeopardize the
-     fragile status quo that exists in this ethnic federation.
-  ● (SBU) USAID, and the Department of State based on a National Security Council (NSC)
-     request, have worked to address and monitor the impact of mis/disinformation in Ethiopia
-     (including its effect on furthering intercommunal conflict).
-
-BACKGROUND:
-        (SBU) Biased information, intercommunal hate speech, and mis/disinformation
+(SBU) Biased information, intercommunal hate speech, and mis/disinformation
 undermine the prospect for national consensus, peace, and good governance in Ethiopia. In
 particular, divisive information, frequently elevated by social media algorithms, is deepening
 social and political polarization and sparking violence in communities with historical grievances.
@@ -146,10 +146,10 @@ of war crimes, atrocities, genocide, and conflict progression. Coordinated ampli
 targeted (competing) narratives via Tweets addressing the Tigray conflict (both supporting and
 opposing Ethiopia’s government) led to confusion and continues to undermine efforts for peace.
 
-        (SBU) The GOE regularly promoted disinformation on social media to undermine voices
+(SBU) The GOE regularly promoted disinformation on social media to undermine voices
 calling for dialogue. In November 2021, prominent Prosperity Party member and State Minister
 
-                                                                         [ February 17, 2022] 1/13
+[ February 17, 2022] 1/13
 
 [page 5]
 of Peace Taye Dendea Aredo alleged on Facebook that USAID was leaving Ethiopia due to the
@@ -158,96 +158,103 @@ Ethiopia but “literally changed nothing.” Social media posts have also used 
 further a narrative that USAID’s humanitarian assistance in northern Ethiopia is political in
 nature and gone insofar as to claim that humanitarians facilitate arms smuggling to one party to
 the conflict - the TPLF (Tab 1–B, C, D).
-         (SBU) Additionally, there is a diaspora-driven social media campaign to counter alleged
-Western government bias against the GOE. Ethiopia’s sizable diaspora—both in the United
-States and around the world—plays a significant role in the information space, such as in
-propagating misinformation, disinformation, and mal-information (MDM) within Ethiopia. The
-combined use of satellite television stations and social media platforms by some individuals
-within the diaspora to spread hate speech is one of the main drivers of harmful narratives in
-Ethiopia. Some members of the diaspora also serve as major financial and moral supporters of
-Ethiopian-run television stations that are key propagators of hate speech in the country. Efforts to
+(SBU) Additionally, there is a diaspora-driven social media campaign to counter alleged
+|  | Ethiopia’s sizable diaspora—both in the Unite |
+| --- | --- |
+| States and around the world—plays a significant role in the information space, such as in |  |
+| propagating misinformation, disinformation, and mal-information (MDM) within Ethiopia. The |  |
+| combined use of satellite television stations and social media platforms by some individua |  |
+| within the diaspora to spread hate speech is one of the main drivers of harmful narratives i |  |
+| Ethiopia. Some members of the diaspora also serve as major financial and moral supporters of |  |
+| Ethiopian-run television stations that are key propagators of hate speech in the country. Efforts to |  |
+
 identify a large portion of MDM as it occurs struggle to trace MDM as it spreads through
 Ethiopia’s dozens of languages.
-         The #NoMore campaign, an online project started within the global Ethiopian diaspora in
+The #NoMore campaign, an online project started within the global Ethiopian diaspora in
 the second half of 2021, is a movement to counter alleged foreign interference in the internal
 affairs of Ethiopia and alleged intentional dissemination of false information regarding the
 conflict in Northern Ethiopia. The campaign accuses the USG of backing the TPLF and has
 organized demonstrations in the United States, Canada, and around the globe. According to the
-State Department’s Global Engagement Center (GEC) reports, U.S. Embassy posts receiving the
-most engagement were those specifically commenting on the deterioration of Ethiopia’s security
-environment and urging U.S. citizens to leave. The most popular responses to these posts
-conveyed sentiments of betrayal by the USG, suggesting the USG was favoring the TPLF and
-engaging in colonialist practices. Articles in state-owned media outlets discussing the #NoMore
+|  | Embassy posts receiving the |
+| --- | --- |
+| most engagement were those specifically commenting on the deterioration of Ethiopia’s security |  |
+| environment and urging U.S. citizens to leave. The most popular responses to these posts |  |
+| conveyed sentiments of betrayal by the USG, suggesting the USG was favoring the TPLF and |  |
+| engaging in colonialist practices. |  |
+
 campaign specifically referenced you as Administrator (Tab 1–E).
-         (SBU) With respect to good governance, one observed trend according to GEC reports is
+(SBU) With respect to good governance, one observed trend according to GEC reports is
 of posts with high co-tweet counts that characterize international involvement in the ongoing
 crisis in Tigray as a threat to Ethiopian sovereignty, including through the use of hashtags such as
 #DemocracyShallWin.
 
-(SBU) USAID Programming to Counter Mis/disinformation in Ethiopia:
-        In 2021, the NSC tasked the interagency to create an interagency action plan, with
-top-line messages, specific goals, and accompanying lines of effort, for mitigating hate speech
-(and disinformation) during the sensitive election and post-election period (Note: the Ethiopian
-presidential election happened in several rounds starting in summer 2021), including amplifying
-credible local voices promoting peace, cohesion, and reconciliation and coordinating with
-like-minded international partners. The plan included a human rights analysis of Ethiopia’s Hate
-Speech and Disinformation Prevention and Suppression Proclamation enacted in 2020 and
-provided recommended action for the USG to pursue both through diplomacy and through
-programming. In August 2021, a Strategic Communications and Outreach Plan developed for
-review by the NSC identified priority actions, including combating online hate speech and
-dis/misinformation that hardened ethnic divisions among Ethiopians and entrenched the crisis.
-Megatalkers were also developed and agreed upon.
+| (SBU) USAID Programming to Counter Mis/disinformation in Ethiopia: |  |  |
+| --- | --- | --- |
+|  | In 2021, the NSC tasked the interagency to create an interagency action plan, with |  |
+| top-line messages, specific goals, and accompanying lines of effort, for mitigating hate speech |  |  |
+| (and disinformation) during the sensitive election and post-election period (Note: the Ethiopian |  |  |
+| presidential election happened in several rounds starting in summer 2021), including amplifying |  |  |
+| credible local voices promoting peace, cohesion, and reconciliation and coordinating with |  |  |
+| like-minded international partners. The plan included a human rights analysis of Ethiopia’s Hate |  |  |
+| Speech and Disinformation Prevention and Suppression Proclamation enacted in 2020 and |  |  |
+| provided recommended action for the USG to pursue both through diplomacy and throug |  | h |
+| programming. In August 2021, a Strategic Communications and Outreach Plan developed for |  |  |
+| review by the NSC identified priority actions, including combating online hate speech and |  |  |
+| dis/misinformation that hardened ethnic divisions among Ethiopians and entrenched the crisis. |  |  |
+| Megatalkers were also developed and agreed upon. |  |  |
 
-                                                                          [February 17, 2022] 2/13
+[February 17, 2022] 2/13
 
 [page 6]
-USAID is countering mis/disinformation (and hate speech) in Ethiopia, contributing
-programming to various lines of effort within the aforementioned interagency action plan. In
-summary:
+|  |  | USAID is countering mis/disinformation (and hate speech) in Ethiopia, contributing |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| programming to various lines of effort within the aforementioned interagency action plan. In |  |  |  |  |  |  |  |
+| summary: |  |  |  |  |  |  |  |
+|  | ● USAID’s Office of Transition Initiatives (OTI) currentlyhas about |  |  |  |  |  | 15 activities |
+|  |  | addressing mis/disinformation (and hate speech) in Ethiopia. Designed to better |  |  |  |  |  |
+|  |  | understand | where online hate speech translates intooffline violence and supporting |  |  |  |  |
+|  | locally led actors and initiatives to mitigate such violence |  |  |  |  | , these activities partner with |  |
+|  |  | local media | outlets, media professionals, communityradios, youth, government officials, |  |  |  |  |
+|  | and civil-society organizations nationally. OTI equips and networks key stakeholders to |  |  |  |  |  |  |
+|  | produce accurate, fact-checked, and unbiased information in an accessible manner and |  |  |  |  |  |  |
+|  | supports activities to limit the influence of mis/disinformation and hate speech from |  |  |  |  |  |  |
+|  | triggering conflict. To date, OTI has |  |  |  | supported about83 radio shows; fact-checked over |  |  |
+|  |  | 390 news pieces; trained 1,121 |  | influencers (mostlyyouth); and worked with about 83 |  |  |  |
+|  | media outlets. Additional activities are under development. |  |  |  |  |  |  |
 
-   ● USAID’s Office of Transition Initiatives (OTI) currently has about 15 activities
-     addressing mis/disinformation (and hate speech) in Ethiopia. Designed to better
-     understand where online hate speech translates into offline violence and supporting
-     locally led actors and initiatives to mitigate such violence, these activities partner with
-     local media outlets, media professionals, community radios, youth, government officials,
-     and civil-society organizations nationally. OTI equips and networks key stakeholders to
-     produce accurate, fact-checked, and unbiased information in an accessible manner and
-     supports activities to limit the influence of mis/disinformation and hate speech from
-     triggering conflict. To date, OTI has supported about 83 radio shows; fact-checked over
-     390 news pieces; trained 1,121 influencers (mostly youth); and worked with about 83
-     media outlets. Additional activities are under development.
+[Table 5 as CSV](../tables/publication-003-5.csv)
 
-       To better understand the relationships among mis/disinformation, good governance, and
-       conflict mitigation, OTI also supports a local organization in producing biweekly social
-       media monitoring reports. These media monitoring reports contribute to additional
-       USAID and USAID partner analysis into the nexus and dynamics of online and
-       conventional media rhetoric and offline acts of intercommunal violence. The reports are
-       used to build interagency understanding on a fast-moving and highly contentious problem
-       set. OTI shares them with GEC/State Department who are in process of sharing them
-       with Big Tech (Twitter, Facebook, YouTube) to flag false content or hate speech on their
-       respective platforms. Local civil-society organizations, academics, think tanks, and media
-       organizations within Ethiopia also use them to raise awareness about MDM and build
-       media literacy.
+To better understand the relationships among mis/disinformation, good governance, and
+conflict mitigation, OTI also supports a local organization in producing biweekly social
+media monitoring reports. These media monitoring reports contribute to additional
+USAID and USAID partner analysis into the nexus and dynamics of online and
+conventional media rhetoric and offline acts of intercommunal violence.The reports are
+used to build interagency understanding on a fast-moving and highly contentious problem
+set. OTI shares them with GEC/State Department who are in process of sharing them
+with Big Tech (Twitter, Facebook, YouTube) to flag false content or hate speech on their
+respective platforms. Local civil-society organizations, academics, think tanks, and media
+organizations within Ethiopia also use them to raise awareness about MDM and build
+media literacy.
 
-   ● USAID/Ethiopia/Office of Democracy and Governance also supports countering
-     mis/disinformation through several programs that strengthen fact-checking, train
-     journalists and media houses on identifying and reporting on disinformation, and support
-     entities that produce reports assessing the scope and impact of disinformation. In
-     addition, USAID/Ethiopia supports training of journalists and media houses in reporting
-     on conflict and human rights issues, which includes support for content creation around
-     investigations and news stories on human rights and gender-informed conflict-mitigation
-     reports. USAID/Ethiopia also provides support for development of public media
-     programming around hate speech and disinformation.
+● USAID/Ethiopia/Office of Democracy and Governancealsosupports countering
+mis/disinformation through several programs thatstrengthenfact-checking, train
+journalists and media houses on identifying and reporting on disinformation, and support
+entities that produce reports assessing the scope and impact of disinformation. In
+addition, USAID/Ethiopia supports training of journalists and media houses in reporting
+on conflict and human rights issues, which includes support for content creation around
+investigations and news stories on human rights and gender-informed conflict-mitigation
+reports. USAID/Ethiopia also provides support for development of public media
+programming around hate speech and disinformation.
 
 Lessons Learned:
-        USAID has derived a number of lessons learned from its activities that are affecting
+USAID has deriveda number of lessons learned fromits activities that are affecting
 current and future programming. Of note, there is a conflict-sensitive reporting knowledge gap
 among media professionals in Ethiopia as they need to better understand how their reporting can
 inadvertently trigger violence and how they can mitigate against this; fact-checking programs
 struggle to securing advertising over concerns with being associated with “sensitive” programs;
 and there are benefits to linking youth in USAID-funded activities who have expressed an
 
-                                                                       [February 17, 2022] 3/13
+[February 17, 2022] 3/13
 
 [page 7]
 interest in gaining fact-checking experience/knowledge to other USAID partners who have
@@ -413,64 +420,77 @@ Ethiopia.
 
 [page 13]
 This week, Debretsion Gebremichael, leader of the terrorist junta, as the Ethiopian
+
 government and most Ethiopians call it now, spoke this week to the media saying
+
 that his fighters will continue what he called “struggle” until “invading forces leave
+
 Tigray.”
 
-   E.
-                                              borkena
-   Ethiopia: What is the African #NoMore movement
-                         about?
-                                         November 21, 2021
+E.
 
-  The anti-War #NoMore movement has been the top trending hashtag for weeks
-                    until Twitter temporarily blocked it.
+borkena
 
-Eritreans and Ethiopians staged demonstrations across many cities in Europe and North America as part of
-             the ongoing #NoMore movement. Picture shows protestors marching in London.
+| Ethiopia: What is the African #NoMore movement |  |  |  |
+| --- | --- | --- | --- |
+| about? |  |  |  |
+|  |  |  | November 21, 2021 |
+|  |  | The anti-War #NoMore movement has been the top trending hashtag for weeks |  |
+| until Twitter temporarily blocked it. |  |  |  |
+|  | Eritreans and Ethiopians staged demonstrations across many cities in Europe and North America as part of |  |  |
+| the ongoing #NoMore movement. Picture shows protestors marching in London. |  |  |  |
 
-                                                                            [February 17, 2022] 10/13
+[Table 6 as CSV](../tables/publication-003-6.csv)
+
+[February 17, 2022] 10/13
 
 [page 14]
 By Teshome Borago
 
 The anti-War #NoMore movement has been the top trending hashtag for weeks
+
 until Twitter temporarily blocked it. While Twitter has censored it in several
+
 countries, it remains the top trending African campaign on Twitter and other social
+
 media platforms.
 
 What exactly is #NoMore about?
 
-Currently organized by the Horn of Africa Hub, the #NoMore campaign was
-created by a coalition of Ethiopian and Eritrean activists led by former Al Jazeera
-& CBS journalist Hermela Aregawi. Its central objective is to oppose the ongoing
-Western media disinformation campaign, Western economic warfare, diplomatic
-propaganda and military interventions in Africa in general, and the “Horn of
-Africa” in particular. Its current focus is on Ethiopia, where a US-backed TPLF
-insurrectionists waged a brutal war that displaced millions of Ethiopians and killed
-thousands, including most notably slaughtering over a 1200 Amhara civilians in
-Maikadra town.
+| Currently organized by the Horn of Africa Hub, the #NoMore campaign was |  |
+| --- | --- |
+| created by a coalition of Ethiopian and Eritrean activists led by former Al Jazeera |  |
+| & CBS journalist Hermela Aregawi. Its central objective is to oppose the ongoin | g |
+| Western media disinformation campaign, Western economic warfare, diplomatic |  |
+| propaganda and military interventions in Africa in general, and the “Horn of |  |
+| Africa” in particular. Its current focus is on Ethiopia, where a US-backed TPLF |  |
+| insurrectionists waged a brutal war that displaced millions of Ethiopians and killed |  |
+| thousands, including most notably slaughtering over a 1200 Amhara civilians in |  |
+| Maikadra town. |  |
 
-This war initially began when TPLF ethnic-profiled & massacred hundreds of
-Non-Tigrayan federal officers in November 2020; rejecting two years of
-peace-building attempts by the Nobel Peace Prize winning Ethiopian Prime Minister
-Abiy Ahmed. Since then, the Western corporate media-intelligence complex
-portrayed the TPLF rebels as victims facing the stereotypical African dictatorship:
-despite TPLF committing mass atrocities and the current Ethiopian administration
-being the country’s first democratically elected government. In an effort to
-embolden the rebels, President Joe Biden’s top official Samantha Powers began
-fabricating “ways to embarrass” Ethiopian Prime Minister Abiy (according to
-investigation by Politico media) while Biden’s team continued imposing economic
-sanctions on Ethiopia and its Eritrean allies. To tilt the military balance in favor of
-the heavily-armed TPLF rebels (who were already trained by US Army & had
-accumulated over 80 percent of Ethiopia’s arsenal) Western powers recently
-imposed arms embargo on the new democratic government of Ethiopia.
+| This war initially began when TPLF ethnic-profiled & massacred hundreds of |  |
+| --- | --- |
+| Non-Tigrayan federal officers in November 2020; rejecting two years of |  |
+| peace-building attempts by the Nobel Peace Prize winning Ethiopian Prime Minister |  |
+| Abiy Ahmed. Since then, the Western corporate media-intelligence complex |  |
+| portrayed the TPLF rebels as victims facing the stereotypical African dictatorship: |  |
+| despite TPLF committing mass atrocities and the current Ethiopian administration |  |
+| being the country’s first democratically elected government. In an effort to |  |
+| embolden the rebels, President Joe Biden’s top official Samantha Powers began |  |
+| fabricating “ways to embarrass” Ethiopian Prime Minister Abiy (according to |  |
+| investigation by Politico media) while Biden’s team continued imposing economi | c |
+| sanctions on Ethiopia and its Eritrean allies. To tilt the military balance in favor of |  |
+| the heavily-armed TPLF rebels (who were already trained by US Army & had |  |
+| accumulated over 80 percent of Ethiopia’s arsenal) Western powers recently |  |
+| imposed arms embargo on the new democratic government of Ethiopia. |  |
 
 #NoMore is thus being supported by Africans and others worldwide who oppose
+
 insurrectionist rebels in Africa as well as support nonviolent democratic reforms in
+
 the continent. The recent global #NoMore marches organized by the Horn of Africa
 
-                                                               [February 17, 2022] 11/13
+[February 17, 2022] 11/13
 
 [page 15]
 Hub are co-sponsored by the Answer Coalition and the US-based Black Alliance for
@@ -514,70 +534,99 @@ Western media, including CNN journalist Nima Elbagir. Having had early access to
                                                                [February 17, 2022] 12/13
 
 [page 16]
-the inside operations of TPLF members living in the West, the Tigrayan journalist
-Hermela exposed several schemes including their methodology of pushing a “Tigray
-Genocide” narrative in 2020, well before the Ethiopian government even began
-responding to the TPLF insurrection. Since then, the rebels have also held
-Tigrayans who refused to fight as hostages inside Tigray, by turning humanitarian
-aid routes in neighboring Afar and Amhara provinces into war-zones. In October,
-the TPLF shutdown the last remaining humanitarian aid transportation that came
-via UN aid flights, by forcing those Aid planes to abort landing and create a “No Fly
-Zone” in order to protect TPLF military installations from government airstrikes.
-According to the UN, most of its aid trucks meant for humanitarian aid have also
-disappeared in Tigray as they are being diverted by TPLF and used to transport
-Tigrayan rebels invading neighboring provinces.
+| the inside operations of TPLF members living in the West, the Tigrayan journalist |  |
+| --- | --- |
+| Hermela exposed several schemes including their methodology of pushing a “Tigray |  |
+| Genocide” narrative in 2020, well before the Ethiopian government even began |  |
+| responding to the TPLF insurrection. Since then, the rebels have also held |  |
+| Tigrayans who refused to fight as hostages inside Tigray, by turning humanitarian |  |
+| aid routes in neighboring Afar and Amhara provinces into war-zones. In October, |  |
+| the TPLF shutdown the last remaining humanitarian aid transportation that cam | e |
+| via UN aid flights, by forcing those Aid planes to abort landing and create a “No Fly |  |
+| Zone” in order to protect TPLF military installations from government airstrikes. |  |
+| According to the UN, most of its aid trucks meant for humanitarian aid have also |  |
+| disappeared in Tigray as they are being diverted by TPLF and used to transport |  |
+| Tigrayan rebels invading neighboring provinces. |  |
 
 Pro-democracy Tigrayans and all Ethiopian Peace activists worldwide have since
+
 demanded the TPLF rebels to stop the war and disarm.
 
-                                                              [February 17, 2022] 13/13
+[February 17, 2022] 13/13
 
 [page 17]
 SENSITIVE BUT UNCLASSIFIED
 
 INFORMATION MEMO FOR ADMINISTRATOR POWER
 
-Date:          February 14, 2022
+Date: February 14, 2022
 
-From:          Margot B. Ellis, A-AA/Europe & Eurasia
+From: Margot B. Ellis, A-AA/Europe & Eurasia
 
-Subject:       USAID Programmatic Response Options to Kremlin Information Manipulation
-               Efforts in Ukraine
+Subject: USAID Programmatic Response Options to KremlinInformation Manipulation
+
+Efforts in Ukraine
 
 KEY TAKEAWAYS:
-  ● (U) The Kremlin has stepped up its malign information operations in Ukraine as tensions
-     have increased. While spending is not broken down per country, the Government of
-     Russia plans to spend $2.88 billion from 2021-2025 to expand the global reach of RT,
-     Rossiya Segodnya, and Sputnik, its international broadcasting entities.
-  ● (U) USAID/Ukraine’s media-related programs total $60 million and assist partners to
-     address disinformation by augmenting high-quality, independent media production
-     capacity and providing content monitoring and analysis support. They could expand or
-     pivot as the situation warrants, including to address information manipulation.
+
+● (U) The Kremlin has stepped up its malign information operations in Ukraine as tensions
+
+have increased. While spending is not broken down per country, the Government of
+
+Russia plans to spend $2.88 billion from 2021-2025 to expand the global reach of RT,
+
+Rossiya Segodnya, and Sputnik, its international broadcasting entities.
+
+● (U) USAID/Ukraine’s media-related programs total $60 million and assist partners to
+
+address disinformation by augmenting high-quality, independent media production
+
+capacity and providing content monitoring and analysis support. They could expand or
+
+pivot as the situation warrants, including to address information manipulation.
 
 BACKGROUND:
 
-        (U) Information Landscape in Ukraine. The Kremlin has been ramping up its
-disinformation offensive in Ukraine in the past few months, using Russian state-owned
-broadcasters and trolls on social media platforms to portray the West as the aggressor and the
-government in Kyiv as its puppet. The Government of Ukraine (GoU) has taken steps to counter
-Kremlin-sponsored disinformation, including banning several Kremlin-linked media outlets and
-establishing two new centers to combat disinformation. At the same time, the GoU has been
+|  | (U) Information Landscape in Ukraine.The Kremlinhas been ramping up its |
+| --- | --- |
+| disinformation offensive in Ukraine in the past few months, using Russian state-owned |  |
+| broadcasters and trolls on social media platforms to portray the West as the aggressor and the |  |
+| government in Kyiv as its puppet. The Government of Ukraine (GoU) has taken steps to counter |  |
+| Kremlin-sponsored disinformation, including banning several Kremlin-linked media outlets and |  |
+| establishing two new centers to combat disinformation. At the same time, |  |
+
 increasing pressure on independent media outlets in the past few months, including threats of
+
 criminal prosecution against media outlets and journalists critical of the GoU and underfunding
+
 the public service broadcaster in spite of legal requirements, while a bill threatening media
+
 independence has been registered and awaits review by parliament. See Tab 1 for more details.
-        (SBU) USAID’s Media and Information Integrity Support in Ukraine. Globally,
+
+(SBU)USAID’s Media and Information Integrity Support in Ukraine.Globally,
+
 USAID views the challenge of information manipulation through a development lens and thus
+
 approaches it as an information integrity issue, as well as a cross-sectoral issue that affects other
+
 development goals, including economic growth, health, and the environment. Programs generally
+
 aim to increase resilience in the media and information space, rather than engage in
+
 information/psychological operations or strategic communications to amplify U.S. foreign policy
+
 narratives, which are in the purview of the Department of Defense and Department of State,
+
 respectively. For more information, see Tab 2.
-        (SBU) USAID's support to independent media development in Ukraine in the past 30
+
+(SBU) USAID's support to independent media development in Ukraine in the past 30
+
 years has helped advance major successes in the information space, including strengthening
+
 plurality and diversity of new, independent media sources; creating strong local media support
+
 organizations that conduct expert polling and media monitoring and mentor other burgeoning
+
 organizations in the region, such as in Belarus; and supporting new legal reforms related to the
 
 [page 18]
@@ -679,7 +728,7 @@ NEXT STEPS:
 [page 20]
 Attachments:
 
-Tab 4+—(SBU)-Disinformation Landscape and Low Levels of Trust in Media in Ukraine
+Tab 1—(SBU) Disinformation Landscape and Low Levelsof Trust in Media in Ukraine
 
 Tab 2— (SBU) USAID/Ukraine Media Programming and USAID’s Broader Approach to
 
@@ -687,40 +736,54 @@ Mis/Dis/Mal-Information
 
 Tab 3—(U) OTI/Ukraine Fact Sheet
 
-Tab 4—€SBV) OTI/Ukraine’s Approach to Addressing Disinformation
+Tab 4—(SBU) OTI/Ukraine’s Approach to Addressing Disinformation
 
 Tab 5—(U) USAID/Ukraine’s Transformation Communications Activity
 
 Tab 6—(U) USAID/Ukraine’s Media Program in Ukraine
 
-Tab 7—(€SBU) USAID/EE’s Strengthening Eurasian News
+Tab 7—(SBU) USAID/EE’s Strengthening Eurasian News
 
-Tab 8—(U) USAID/EE’s Regional Investigative Journalism Network
+Tab 8—(U) USAID/EE’s Regional Investigative JournalismNetwork
+
 Drafter: E&E/TSO/DG: Shannon Maguire,
+
 Approved: E&E/A-AA: Margot Ellis
+
 Bureau Level Clearances Clearance Status Date
+
 EE/DAA:L. Magno Clear 2/02/2022
+
 EE/DAA: A. Sokolowski Clear 1/31/2022
-EE/TSO/DG: S. Avanesyan Clear 1/25/2022
-EE/TSO: D. Brown Clear 1/26/2022
-EE/EECA: C. Johnston Clear 1/26/2022
-EE/EECA: C. Brearley Clear 1/27/2022
-EE/PO: J. Mina Clear 1/27/2022
-DDI/DRG: J. Walsh Clear 2/3/2022
-DDI/ITR/T S. Byers Clear 1/28/2022
-CPS/AtA: R. Jenkins Clear 2/1/2022
-CPS/OTI/DIR: B. Brown Clear 1/28/2022
-CPS/OTI/FPD: M. Van Leeuwen Clear 1/26/2022
+|  | SO/DG: S. Avanesyan Clear 1/25/2022 |
+| --- | --- |
+| EE/TSO: D. Brown Clear 1/26/2022 |  |
+| EE/EECA: C. Johnston Clear 1/26/2022 |  |
+| EE/EECA: C. Brearley Clear 1/27/2022 |  |
+| EE/PO: J. Mina Clear 1/27/2022 |  |
+| DDI/DRG: J. Walsh Clear 2/3/2022 |  |
+| DDI/ITR/T S. Byers Clear 1/28/2022 |  |
+| CPS/AtA: R. Jenkins Clear 2/1/2022 |  |
+| CPS/OTI/DIR: B. Brown Clear 1/28/2022 |  |
+| CPS/OTI/FPD: |  |
+
 CPS/OTI/EUR: J. Gattorn Clear 1/25/2022
+
 ES: DKuhnForfa Clear 2/9/2022
+
 ES: JHurley Clear 2/10/2022
+
 ES: EBakely clear 2/10/22
+
 NSC: AMenghetti Clear 2/10/2022
+
 ES: ECarr Clear 2/11/2022
+
 ES: JBernton Clear 2/11/2022
+
 CoS Info 2/14/2022
 
-SENSEFIVE BUT UNCLASSIEEED
+SENSITIVE BUT UNCLASSIFIED
 
 [page 21]
 Tab 1—Disinformation Landscape and Low Levels of Trust in Media in Ukraine
@@ -834,52 +897,86 @@ Council of Europe and used in USAID’s Disinformation Primer.
 
 [page 24]
 Program has helped key partner outlets increase revenue by more than 1,000 percent (aggregate
+
 across the ten key partners), broaden their audience reach by 70 percent, and improve
+
 organizational capacity by an average of 15 percent. Moreover, our partners’ work goes beyond
+
 the E&E region, for example through the Organized Crime and Corruption Reporting Project’s
+
 (OCCRP) reports that outline corrupt schemes that are global in nature, such as the Pandora
+
 Papers about the secretive global offshore services sector and the Pegasus Project, which details
+
 how corrupt regimes used spyware to surveille their own citizens, including journalists, activists,
+
 and political dissidents. In 2021, OCCRP’s stories garnered nearly 40 million unique views, and
+
 it added over one million new visitors to its website. USAID has provided support to OCCRP
+
 since 2007 to strengthen its network of local partners, build capacity, and provide core
+
 operational assistance.
 
-         (SBU) Additionally, the Strengthening Eurasian News program partners with an outlet in
-Nicaragua and frequently covers common disinformation tactics among authoritarian actors. A
-recent report from July 2021, “Putin’s Playbook: Strongmen around the world are using Russian
-tactics to quell dissent” reached 250,000 people from Georgia, Moldova, and Nicaragua.
-USAID’s support also improves the skills of civil-society actors to understand, track, and educate
-audiences about disinformation efforts, whether they are via internal or external actors. For
-example, in Ukraine and Moldova, USAID’s support has enabled troll-hunting organizations to
+|  | (SBU) Additionally, the Strengthening Eurasian News program partners with an outlet i |
+| --- | --- |
+| Nicaragua and frequently covers common disinformation tactics among authoritarian actors. A |  |
+| recent report from July 2021, “Putin’s Playbook: Strongmen around the world are using Russia |  |
+| tactics to quell dissent” reached 250,000 people from Georgia, Moldova, and Nicaragua. |  |
+| USAID’s support also improves the skills of civil-society actors to understand, track, and educ |  |
+| audiences about disinformation efforts, whether they are via internal or external actors. For |  |
+| example, in Ukraine and Moldova, USAID’s support has enabled troll-hunting organizations to |  |
+in
+
 report more than 200 inauthentic accounts to Facebook, which later disabled these accounts.
+
 Support also fostered the creation of the first national fact-checking coalition in Moldova and
+
 strengthened the members’ skills in gathering near real-time data on disinformation efforts in
+
 advance of the 2019 parliamentary elections. In Georgia, Facebook credited the
+
 USAID-supported International Society for Fair Elections and Democracy for its removal of
+
 more than 500 pages, 100 Facebook accounts and 120 groups, and 56 Instagram accounts that
+
 were spreading disinformation.
 
-         (U) On the demand side, our programs strengthen public demand for high-quality,
+(U) On the demand side, our programs strengthen public demand for high-quality,
+
 independent reporting through media and digital literacy—by teaching audiences to be more
+
 critical consumers of information; to understand the watchdog role of the press in a liberal
+
 democracy; and to understand how information manipulation works, how disinformation flows,
+
 and how and why they might be vulnerable targets of information operations. In Indonesia, under
+
 a USAID program, the use of memes, viral videos, and explainers targeting audiences identified
+
 as already consuming socially harmful disinformation has positively affected these users’
+
 abilities to assess the credibility of online information. Users were nearly 16 percent more likely
+
 to identify a misleading headline as very or somewhat inaccurate.
 
-        (U) Finally, USAID programs strengthen the legal and regulatory operating environment
+(U) Finally, USAID programs strengthen the legal and regulatory operating environment
+
 for press freedom and information integrity to promote the growth of a more competitive,
+
 rights-respecting, and high-quality media marketplace, while allowing the sector to fulfill its
+
 function as a watchdog of democratic society without fear of legal sanction. More specifically,
+
 USAID’s support helps create an operating environment for media that is not captured by
+
 political or financial elites; is able to balance freedom of expression with security issues; and
+
 creates an atmosphere free of intimidation and harassment or violence against journalists. While
+
 much remains to be done on this front in the E&E region, USAID programs have helped lead to
 
-                              SENSITIVE BUT UNCLASSIFIED
+SENSITIVE BUT UNCLASSIFIED
 
 [page 25]
 laws improving transparency of media ownership (Ukraine, Moldova), the creation of a public
@@ -2262,56 +2359,57 @@ people “is Nepal’s choice and only Nepal’s choice.”
                                                                                                          21/27
 
 [page 62]
-The American grant, signed between the governments of Nepal and the United States in September 2017,
-has become a major divisive force in Nepal. The MCC-Nepal Compact has been in Parliament since July
-2019 awaiting approval.
+| The American grant, signed between the governments of Nepal and the United States in September 2017, |  |
+| --- | --- |
+| has become a major divisive force in Nepal. The MCC-Nepal Compact has been in Parliament since July |  |
+| 2019 awaiting approval. |  |
+| The grant is to be used for building electricity transmission lines and improving road projects. While |  |
+| The grant is to be used for building electricity transmission lines and improving road projects. While |  |
+| Prime Minister Sher Bahadur Deuba’s party, the Nepali Congress, appears keen on endorsing the grant |  |
+| through Parliament, his coalition partners, particularly the Communist Party of Nepal (Maoist Centre) and |  |
+| the CPN (Unified Socialist) are against passing it “in its existing form”. The main opposition CPN-UML, |  |
+| which was ready for MCC’s parliamentary approval when it was in power, has changed its tune and |  |
+| maintains that it has not made any position on the US grant. |  |
+| In 2017 also, when the grant was signed, Deuba was leading the government backed by the Maoist |  |
+| In 2017 also, when the grant was signed, Deuba was leading the government backed by the Maoist |  |
+| Centre. |  |
+| “Since 2017, MCC has remained committed to helping the people of Nepal while waiting |  |
+| “Since 2017, MCC has remained committed to helping the people of Nepal while waiting |  |
+| for Parliament to fulfil the Nepali government’s requirement for international agreements—parliamentary |  |
+| ratification,” said Bah. “Every major political party in Nepal, and successive governments since 2012, |  |
+| have sought the MCC compact. Additionally, each of these governments, and its political leaders, have |  |
+| supported the ratification of the MCC-Nepal Compact in its original form.” |  |
+| MCC emerged as a politically divisive force when the Nepal Communist Party (NCP), formed after the |  |
+| MCC emerged as a politically divisive force when the Nepal Communist Party (NCP), formed after the |  |
+| merger between the UML and the Maoist Centre), was in power. Amid a raging infighting in the party, |  |
+| Pushpa Kamal Dahal, then co-chair of the party, weaponised the American grant against the other chair |  |
+| KP Sharma Oli. Some of the UML leaders, including Bhim Rawal and Jhala Nath Khanal, too stood |  |
+| against the grant’s parliamentary approval. |  |
+| The NCP, however, was invalidated by the Supreme Court on March 7 last year. Dahal got his old party, |  |
+| The NCP, however, was invalidated by the Supreme Court on March 7 last year. Dahal got his old party |  |
+| the Maoist Centre, back. A group within the UML split in August last year to form the CPN (Unified |  |
+| Socialist). |  |
+| When the Deuba government was formed on July 13 last year, there were expectations it would move the |  |
+| MCC in Parliament for its endorsement. In September last year, the Finance Ministry even wrote to the |  |
+| MCC headquarters detailing the concerns surrounding the MCC in Nepal. The MCC headquarters |  |
+| provided pointwise clarification just ahead of the visit of one of the senior officials, Fatema Z Sumar, t | o |
+| Kathmandu. She held meetings with Nepali leaders from across the political spectrum. |  |
+| The American grant, however, continues to remain stuck in Parliament. |  |
+| The American grant, however, continues to remain stuck in Parliament. |  |
+| Bah said the US assistance has been the target of a sophisticated and malicious misinformation and |  |
+| Bah said the US assistance has been the target of a sophisticated and malicious misinformation and |  |
+| disinformation campaign to discredit MCC and the government of Nepal in order to prevent the |  |
+| MCC-Nepal Compact from progressing and helping improve the lives of millions of Nepalis. |  |
+| “You will notice that each time the government of Nepal seems poised to move forward towards ratifying |  |
+| the MCC compact, there is a sudden increase in false and misleading statements about MCC, especially |  |
+| on social media and YouTube,” said Bah. “It is even more disheartening when some of Nepal’s politica | l |
+| leaders have perpetuated these misleading statements, which only hurts the people of Nepal.” |  |
 
-The grant is to be used for building electricity transmission lines and improving road projects. While
-Prime Minister Sher Bahadur Deuba’s party, the Nepali Congress, appears keen on endorsing the grant
-through Parliament, his coalition partners, particularly the Communist Party of Nepal (Maoist Centre) and
-the CPN (Unified Socialist) are against passing it “in its existing form”. The main opposition CPN-UML,
-which was ready for MCC’s parliamentary approval when it was in power, has changed its tune and
-maintains that it has not made any position on the US grant.
+Sensitive But Unclassified
 
-In 2017 also, when the grant was signed, Deuba was leading the government backed by the Maoist
-Centre.
+[2/04/22]
 
-“Since 2017, MCC has remained committed to helping the people of Nepal while waiting
-for Parliament to fulfil the Nepali government’s requirement for international agreements—parliamentary
-ratification,” said Bah. “Every major political party in Nepal, and successive governments since 2012,
-have sought the MCC compact. Additionally, each of these governments, and its political leaders, have
-supported the ratification of the MCC-Nepal Compact in its original form.”
-
-MCC emerged as a politically divisive force when the Nepal Communist Party (NCP), formed after the
-merger between the UML and the Maoist Centre), was in power. Amid a raging infighting in the party,
-Pushpa Kamal Dahal, then co-chair of the party, weaponised the American grant against the other chair
-KP Sharma Oli. Some of the UML leaders, including Bhim Rawal and Jhala Nath Khanal, too stood
-against the grant’s parliamentary approval.
-
-The NCP, however, was invalidated by the Supreme Court on March 7 last year. Dahal got his old party,
-the Maoist Centre, back. A group within the UML split in August last year to form the CPN (Unified
-Socialist).
-
-When the Deuba government was formed on July 13 last year, there were expectations it would move the
-MCC in Parliament for its endorsement. In September last year, the Finance Ministry even wrote to the
-MCC headquarters detailing the concerns surrounding the MCC in Nepal. The MCC headquarters
-provided pointwise clarification just ahead of the visit of one of the senior officials, Fatema Z Sumar, to
-Kathmandu. She held meetings with Nepali leaders from across the political spectrum.
-
-The American grant, however, continues to remain stuck in Parliament.
-
-Bah said the US assistance has been the target of a sophisticated and malicious misinformation and
-disinformation campaign to discredit MCC and the government of Nepal in order to prevent the
-MCC-Nepal Compact from progressing and helping improve the lives of millions of Nepalis.
-
-“You will notice that each time the government of Nepal seems poised to move forward towards ratifying
-the MCC compact, there is a sudden increase in false and misleading statements about MCC, especially
-on social media and YouTube,” said Bah. “It is even more disheartening when some of Nepal’s political
-leaders have perpetuated these misleading statements, which only hurts the people of Nepal.”
-
-                                       Sensitive But Unclassified
-                                                                                                 [2/04/22]
-                                                                                                     22/27
+22/27
 
 [page 63]
 Photo via mcc.gov
@@ -2319,193 +2417,202 @@ Photo via mcc.gov
 The MCC-Nepal agreement has become one of the most politically debated topics in Nepal. Why is
 the United States providing $500 in grant to Nepal?
 
-To help build a brighter future for the people of Nepal. Since Nepal requested consideration and MCC
-selected Nepal as eligible for a smaller threshold grant in 2011, the government of Nepal has
-demonstrated its commitment to democratic governance, investing in its people, and economic freedom. It
-is this commitment that led MCC’s Board of Directors, chaired by the Secretary of State, to select Nepal
-as eligible for a larger compact grant in December 2014.
+| To help build a brighter future for the people of Nepal. Since Nepal requested consideration and MCC |  |
+| --- | --- |
+| selected Nepal as eligible for a smaller threshold grant in 2011, the government of Nepal has |  |
+| demonstrated its commitment to democratic governance, investing in its people, and economic freedom. It |  |
+| is this commitment that led MCC’s Board of Directors, chaired by the Secretary of State, to select Nepal |  |
+| as eligible for a larger compact grant in December 2014. |  |
+| The government of Nepal then led the development of this compact programme, teaming with MCC’s |  |
+| The government of Nepal then led the development of this compact programme, teaming with MCC’s |  |
+| technical experts to conduct joint analysis and create a programme that would benefit the people of |  |
+| Nepal. A cornerstone of MCC’s grant programmes around the world is a partner country’s ownership of |  |
+| the development and construction processes. The government of Nepal has been in the driver’s seat from |  |
+| the very beginning. It has led in all phases of the compact’s development process—approving every |  |
+| aspect of the MCC-Nepal Compact. |  |
+| In September 2017, the governments of Nepal and the United States formally signed the $500 |  |
+| In September 2017, the governments of Nepal and the United States formally signed the $500 |  |
+| million-dollar MCC-Nepal Compact agreement—a partnership that will help Nepal’s economy grow, |  |
+| advance stability, create jobs, support regional security, and reduce poverty for nearly 23 million Nepalis | . |
+| Through 300km of new, high-voltage power lines and the upgrade and improved maintenance of Nepal’s |  |
+| roads, this compact will increase the availability and reliability of electricity and make travel and |  |
+| transportation in Nepal less costly, safer, and more sustainable. More efficient clean energy transmission |  |
+| and improved road infrastructure will also support Nepal’s own needs to address climate change and the |  |
+| ambitious, admirable commitments the government made in Glasgow. Because of its strong belief in the |  |
+| value of its partnership with MCC, the Government of Nepal committed an additional $130 million |  |
+| dollars for the compact’s projects—the largest up-front contribution by a partner country in MCC’s |  |
+| history. |  |
 
-The government of Nepal then led the development of this compact programme, teaming with MCC’s
-technical experts to conduct joint analysis and create a programme that would benefit the people of
-Nepal. A cornerstone of MCC’s grant programmes around the world is a partner country’s ownership of
-the development and construction processes. The government of Nepal has been in the driver’s seat from
-the very beginning. It has led in all phases of the compact’s development process—approving every
-aspect of the MCC-Nepal Compact.
+Sensitive But Unclassified
 
-In September 2017, the governments of Nepal and the United States formally signed the $500
-million-dollar MCC-Nepal Compact agreement—a partnership that will help Nepal’s economy grow,
-advance stability, create jobs, support regional security, and reduce poverty for nearly 23 million Nepalis.
-Through 300km of new, high-voltage power lines and the upgrade and improved maintenance of Nepal’s
-roads, this compact will increase the availability and reliability of electricity and make travel and
-transportation in Nepal less costly, safer, and more sustainable. More efficient clean energy transmission
-and improved road infrastructure will also support Nepal’s own needs to address climate change and the
-ambitious, admirable commitments the government made in Glasgow. Because of its strong belief in the
-value of its partnership with MCC, the Government of Nepal committed an additional $130 million
-dollars for the compact’s projects—the largest up-front contribution by a partner country in MCC’s
-history.
+[2/04/22]
 
-                                       Sensitive But Unclassified
-                                                                                                  [2/04/22]
-                                                                                                      23/27
+23/27
 
 [page 64]
-Since 2017, MCC has remained committed to helping the people of Nepal while waiting for Parliament to
-fulfil the Nepali government’s requirement for international agreements—parliamentary
-ratification. Every major political party in Nepal, and successive governments since 2012, have sought the
-MCC compact. Additionally, each of these governments, and its political leaders, have supported the
-ratification of the MCC-Nepal Compact in its original form.
+| Since 2017, MCC has remained committed to helping the people of Nepal while waiting for Parliament to |  |
+| --- | --- |
+| fulfil the Nepali government’s requirement for international agreements—parliamentary |  |
+| ratification. Every major political party in Nepal, and successive governments since 2012, have sought the |  |
+| MCC compact. Additionally, each of these governments, and its political leaders, have supported the |  |
+| ratification of the MCC-Nepal Compact in its original form. |  |
+| What correspondence has MCC received from the government of Nepal? Has the Nepal |  |
+| What correspondence has MCC received from the government of Nepal? Has the Nepal |  |
+| government committed to ratifying the compact within a certain timeframe? |  |
+| On September 3, 2021, MCC received a letter from the government of Nepal requesting clarification on |  |
+| On September 3, 2021, MCC received a letter from the government of Nepal requesting clarification on |  |
+| several debated topics related to the compact. On behalf of the US government, MCC responded to this |  |
+| letter on September 8, 2021 to ensure that Nepal’s political leaders and the people of Nepal better |  |
+| understood the MCC-Nepal Compact, our agency, and how our partnership is designed to help reduce |  |
+| poverty and foster economic growth in Nepal. |  |
+| On September 29, 2021 MCC received a letter co-signed by Prime Minister Sher Bahadur Deuba and |  |
+| On September 29, 2021 MCC received a letter co-signed by Prime Minister Sher Bahadur Deuba and |  |
+| former prime minister Pushpa Kamal Dahal [Communist Party of Nepal (Maoist Centre) chair], |  |
+| expressing their support for the MCC-Nepal Compact, as well as their commitment to secure the support |  |
+| needed for parliamentary ratification by a specific time. |  |
+| Since signing the compact in September 2017, MCC and the government of Nepal have been eager to start |  |
+| the construction phase of the compact. However, MCC cannot begin the compact’s construction phas | e |
+| until the parliament ratifies the agreement, per the requirements of Nepali law, nor can we keep $500 |  |
+| million dollars in grant assistance on hold indefinitely. This message was conveyed by the US government |  |
+| directly to the Nepali government, and in their September 29, 2021 letter to the MCC Board of Directors, |  |
+| Prime Minister Deuba and former prime minister Dahal agreed there is a sense of urgency and set an |  |
+| internal deadline for the Government of Nepal to move forward on the compact. I am grateful for thei | r |
+| collective commitment to the MCC-Nepal Compact and to the people of Nepal. |  |
+| What was the decision of the recent meeting of the MCC Board of Directors in relation to Nepal |  |
+| What was the decision of the recent meeting of the MCC Board of Directors in relation to Nepa |  |
+| Compact? |  |
+| During its December 2021 meeting, MCC’s Board of Directors discussed the status of the Nepal Compact |  |
+| and reiterated its support for the MCC-Nepal partnership to enhance economic prosperity and reduce |  |
+| poverty for the people of Nepal. The Board also discussed the longstanding delays that have persisted |  |
+| across multiple Nepali governments in ratifying the compact, noting the need for the Nepal government to |  |
+| act swiftly if it still desires the $500 million dollar grant. |  |
+| US officials claim there has been intentional spread of misinformation about MCC in Nepal. Why |  |
+| US officials claim there has been intentional spread of misinformation about MCC in Nepal. Why |  |
+| do you think it is happening? |  |
+| It is true, MCC has been the target of a sophisticated and malicious misinformation and disinformation |  |
+| It is true, MCC has been the target of a sophisticated and malicious misinformation and disinformatio |  |
+| campaign to discredit our agency and the Government of Nepal in order to prevent the MCC-Nepal |  |
+| Compact from progressing and helping improve the lives of millions of Nepalis. You will notice that each |  |
+| time the government of Nepal seems poised to move forward towards ratifying the MCC compact, there is |  |
+| a sudden increase in false and misleading statements about MCC, especially on social media and |  |
 
-What correspondence has MCC received from the government of Nepal? Has the Nepal
-government committed to ratifying the compact within a certain timeframe?
+Sensitive But Unclassified
 
-On September 3, 2021, MCC received a letter from the government of Nepal requesting clarification on
-several debated topics related to the compact. On behalf of the US government, MCC responded to this
-letter on September 8, 2021 to ensure that Nepal’s political leaders and the people of Nepal better
-understood the MCC-Nepal Compact, our agency, and how our partnership is designed to help reduce
-poverty and foster economic growth in Nepal.
+[2/04/22]
 
-On September 29, 2021 MCC received a letter co-signed by Prime Minister Sher Bahadur Deuba and
-former prime minister Pushpa Kamal Dahal [Communist Party of Nepal (Maoist Centre) chair],
-expressing their support for the MCC-Nepal Compact, as well as their commitment to secure the support
-needed for parliamentary ratification by a specific time.
-
-Since signing the compact in September 2017, MCC and the government of Nepal have been eager to start
-the construction phase of the compact. However, MCC cannot begin the compact’s construction phase
-until the parliament ratifies the agreement, per the requirements of Nepali law, nor can we keep $500
-million dollars in grant assistance on hold indefinitely. This message was conveyed by the US government
-directly to the Nepali government, and in their September 29, 2021 letter to the MCC Board of Directors,
-Prime Minister Deuba and former prime minister Dahal agreed there is a sense of urgency and set an
-internal deadline for the Government of Nepal to move forward on the compact. I am grateful for their
-collective commitment to the MCC-Nepal Compact and to the people of Nepal.
-
-What was the decision of the recent meeting of the MCC Board of Directors in relation to Nepal
-Compact?
-
-During its December 2021 meeting, MCC’s Board of Directors discussed the status of the Nepal Compact
-and reiterated its support for the MCC-Nepal partnership to enhance economic prosperity and reduce
-poverty for the people of Nepal. The Board also discussed the longstanding delays that have persisted
-across multiple Nepali governments in ratifying the compact, noting the need for the Nepal government to
-act swiftly if it still desires the $500 million dollar grant.
-
-US officials claim there has been intentional spread of misinformation about MCC in Nepal. Why
-do you think it is happening?
-
-It is true, MCC has been the target of a sophisticated and malicious misinformation and disinformation
-campaign to discredit our agency and the Government of Nepal in order to prevent the MCC-Nepal
-Compact from progressing and helping improve the lives of millions of Nepalis. You will notice that each
-time the government of Nepal seems poised to move forward towards ratifying the MCC compact, there is
-a sudden increase in false and misleading statements about MCC, especially on social media and
-
-                                      Sensitive But Unclassified
-                                                                                                [2/04/22]
-                                                                                                    24/27
+24/27
 
 [page 65]
-YouTube. It is even more disheartening when some of Nepal’s political leaders have perpetuated these
-misleading statements, which only hurts the people of Nepal.
+| YouTube. It is even more disheartening when some of Nepal’s political leaders have perpetuated these |  |
+| --- | --- |
+| misleading statements, which only hurts the people of Nepal. |  |
+| Thankfully, many Nepalis are learning more about the actual programme as documented in the grant |  |
+| Thankfully, many Nepalis are learning more about the actual programme as documented in the grant |  |
+| agreement and the truth about MCC. They have started voicing their support for the brighter future this |  |
+| programme will bring. They know the intentional politicization and misinformation aimed at derailing the |  |
+| progress of this compact jeopardizes valuable resources that are needed to lift up the people in Nepal. |  |
+| More concerning is the influence of outside actors against the interest of the Nepali people who are seeing |  |
+| the daily burden and challenges created by the lack of reliable electricity and high cost of |  |
+| transportation. It is important that the people of Nepal know these malicious attempts to derail this |  |
+| compact have not deterred MCC and the United States from helping our Nepali friends. Nepal is a |  |
+| sovereign country, so it is the people of Nepal, and only the people of Nepal, should decide, not outside |  |
+| actors. |  |
+| There have been even protests with charges like MCC is linked to a security strategy. How do you |  |
+| There have been even protests with charges like MCC is linked to a security strategy. How do yo |  |
+| respond? |  |
+| I have proudly worked at MCC in countries around the world for more than a decade, and I can assure |  |
+| you MCC has no relationship to the US military or any military activity. In fact, the agency is prohibite | d |
+| by US law from funding any kind of military assistance or training. Each of Nepal’s political party leaders |  |
+| has acknowledged to me that they know this to be true, and that they know MCC has one goal with thi | s |
+| compact—to reduce poverty and improve the economic outlook for the people of Nepal. But don’t jus | t |
+| take my word for it. Please examine the record and history of MCC compacts around the world, including |  |
+| countries that have pursued second compacts. |  |
+| MCC is part of a holistic US government approach to diplomacy, foreign affairs, and international |  |
+| MCC is part of a holistic US government approach to diplomacy, foreign affairs, and international |  |
+| development. MCC compacts are always focused on two things: reducing poverty and fostering |  |
+| economic growth. More importantly, MCC grants are designed and implemented by partner countries, |  |
+| meaning the MCC-Nepal Compact will be implemented by the Government of Nepal; not MCC. I urge |  |
+| you to please read the compact and understand the program ME and make your independent assessmen | t |
+| of the benefit of the programme for the people of Nepal. MCC is a development agency with a strong |  |
+| reputation for transparency and accountability around the world. |  |
+| What will happen if parliament fails to ratify the compact? |  |
+| What will happen if parliament fails to ratify the compact? |  |
+| I want to be clear, accepting a $500 million dollar grant from MCC and the American people is Nepal’s |  |
+| I want to be clear, accepting a $500 million dollar grant from MCC and the American people is Nepal’ |  |
+| choice and only Nepal’s choice. No other country should decide for Nepal. But these grant funds canno | t |
+| remain on hold indefinitely. The Nepal government must act swiftly and ratify the compact so we can |  |
+| start with the construction phase of the programmes. Ultimately, MCC’s Board of Directors will decide |  |
+| what happens if delays continue. |  |
+| Some high-level American officials have said the US-Nepal relations will not be affected if Nepal is |  |
+| Some high-level American officials have said the US-Nepal relations will not be affected if Nepal i |  |
+| unable to ratify the compact, but they "will be concerned”. What does that mean? |  |
+| For me, I am worried about how these ratification delays have impacted the millions of Nepali people |  |
+| who just want more reliable electricity for their families, especially during a global pandemic. There is no |  |
+| other form of development grant assistance available at this scale that will positively impact nearly eve | ry |
+| person in Nepal like the MCC-Nepal Compact. |  |
 
-Thankfully, many Nepalis are learning more about the actual programme as documented in the grant
-agreement and the truth about MCC. They have started voicing their support for the brighter future this
-programme will bring. They know the intentional politicization and misinformation aimed at derailing the
-progress of this compact jeopardizes valuable resources that are needed to lift up the people in Nepal.
-More concerning is the influence of outside actors against the interest of the Nepali people who are seeing
-the daily burden and challenges created by the lack of reliable electricity and high cost of
-transportation. It is important that the people of Nepal know these malicious attempts to derail this
-compact have not deterred MCC and the United States from helping our Nepali friends. Nepal is a
-sovereign country, so it is the people of Nepal, and only the people of Nepal, should decide, not outside
-actors.
+Sensitive But Unclassified
 
-There have been even protests with charges like MCC is linked to a security strategy. How do you
-respond?
+[2/04/22]
 
-I have proudly worked at MCC in countries around the world for more than a decade, and I can assure
-you MCC has no relationship to the US military or any military activity. In fact, the agency is prohibited
-by US law from funding any kind of military assistance or training. Each of Nepal’s political party leaders
-has acknowledged to me that they know this to be true, and that they know MCC has one goal with this
-compact—to reduce poverty and improve the economic outlook for the people of Nepal. But don’t just
-take my word for it. Please examine the record and history of MCC compacts around the world, including
-countries that have pursued second compacts.
-
-MCC is part of a holistic US government approach to diplomacy, foreign affairs, and international
-development. MCC compacts are always focused on two things: reducing poverty and fostering
-economic growth. More importantly, MCC grants are designed and implemented by partner countries,
-meaning the MCC-Nepal Compact will be implemented by the Government of Nepal; not MCC. I urge
-you to please read the compact and understand the program ME and make your independent assessment
-of the benefit of the programme for the people of Nepal. MCC is a development agency with a strong
-reputation for transparency and accountability around the world.
-
-What will happen if parliament fails to ratify the compact?
-
-I want to be clear, accepting a $500 million dollar grant from MCC and the American people is Nepal’s
-choice and only Nepal’s choice. No other country should decide for Nepal. But these grant funds cannot
-remain on hold indefinitely. The Nepal government must act swiftly and ratify the compact so we can
-start with the construction phase of the programmes. Ultimately, MCC’s Board of Directors will decide
-what happens if delays continue.
-
-Some high-level American officials have said the US-Nepal relations will not be affected if Nepal is
-unable to ratify the compact, but they "will be concerned”. What does that mean?
-
-For me, I am worried about how these ratification delays have impacted the millions of Nepali people
-who just want more reliable electricity for their families, especially during a global pandemic. There is no
-other form of development grant assistance available at this scale that will positively impact nearly every
-person in Nepal like the MCC-Nepal Compact.
-
-                                       Sensitive But Unclassified
-                                                                                                  [2/04/22]
-                                                                                                      25/27
+25/27
 
 [page 66]
-Based on the conversations I have had with many of Nepal’s leaders and the letter from Prime Minister
-Deuba, I believe right now, in January 2022, there is a path forward to ratify this compact. Additionally,
-Nepal’s business and civic leaders have been vocal about the importance of this compact to help ensure
-Nepal realises its own economic goals and aspirations. Once the grant programme is ratified, MCC and
-the Government of Nepal can begin the process to improve roads, expanding energy access, and build the
-infrastructure needed for Nepal to generate additional resources through trade and energy exports. For
-more than 70 years, the United States and Nepal have built a friendship based on our shared values,
-including respect for individual freedoms and the sovereignty of all nations. This friendship will continue
-regardless of the MCC-Nepal Compact.
+| Based on the conversations I have had with many of Nepal’s leaders and the letter from Prime Minister |  |  |
+| --- | --- | --- |
+| Based on the conversations I have had with many of Nepal’s leaders and the letter from Prime Minister |  |  |
+| Deuba, I believe right now, in January 2022, there is a path forward to ratify this compact. Additionally, |  |  |
+| Nepal’s business and civic leaders have been vocal about the importance of this compact to help ensure |  |  |
+| Nepal realises its own economic goals and aspirations. Once the grant programme is ratified, MCC and |  |  |
+| the Government of Nepal can begin the process to improve roads, expanding energy access, and build the |  |  |
+| infrastructure needed for Nepal to generate additional resources through trade and energy exports. For |  |  |
+| more than 70 years, the United States and Nepal have built a friendship based on our shared values, |  |  |
+| including respect for individual freedoms and the sovereignty of all nations. This friendship will continue |  |  |
+| regardless of the MCC-Nepal Compact. |  |  |
+| The compact document does not mention ratification. However, this has been put forth as a |  |  |
+| The compact document does not mention ratification. However, this has been put forth as a |  |  |
+| condition. Is ratification an international requirement or a requirement set by Nepal? Can yo | u |  |
+| clarify? |  |  |
+| In Nepal, as in all other MCC partner countries, a grant from MCC has the status of an international |  |  |
+| In Nepal, as in all other MCC partner countries, a grant from MCC has the status of an international |  |  |
+| agreement. This is a critical part of MCC’s dedication to transparency in all our grant programmes. |  |  |
+| Nepal’s Ministry of Law, Justice, and Parliamentary Affairs found the compact would require |  |  |
+| parliamentary ratification in order to obtain the status of an international agreement. |  |  |
+| The MCC-Nepal Compact is not unique. The Government of Nepal has ratified many other international |  |  |
+| The MCC-Nepal Compact is not unique. The Government of Nepal has ratified many other internationa |  |  |
+| agreements. Furthermore, the government committed to this requirement when signing the compact in |  |  |
+| 2017 as one of the actions it must take to begin the construction phase of the compact. Many other MC |  | C |
+| partner country governments have ratified compact agreements. This includes Mongolia, Morocco, |  |  |
+| Senegal, Moldova, Tanzania, and Ghana to name a few. |  |  |
+| Is MCC willing to wait until Nepal’s elections? |  |  |
+| Is MCC willing to wait until Nepal’s elections? |  |  |
+| Elections are critical for any country, and I understand they are particularly important to the people of |  |  |
+| Elections are critical for any country, and I understand they are particularly important to the people of |  |  |
+| Nepal. Unfortunately, continued delays in ratification have put MCC in a position where we can no longer |  |  |
+| wait. The time has come for the government to take action and decide if it would like to continue its |  |  |
+| partnership with MCC. We all know that the longer construction projects are delayed, the more expensive |  |  |
+| they become, and the longer Nepali communities must wait for reliable power and improved road |  |  |
+| conditions. But I am encouraged by the commitments made by Prime Minister Deuba and former prim |  | e |
+| minister Dahal. MCC is eager to begin helping the people of Nepal. The only thing preventing projects |  |  |
+| from moving forward is parliamentary ratification. |  |  |
+| Do you have any particular message for the people of Nepal on MCC’s behalf? |  |  |
+| Do you have any particular message for the people of Nepal on MCC’s behalf? |  |  |
+| For close to 75 years, the United States and Nepal have built a bond that extends halfway around the |  |  |
+| For close to 75 years, the United States and Nepal have built a bond that extends halfway around th |  |  |
+| world and into our homes as family and friends. The MCC-Nepal Compact is a continuation of this |  |  |
+| friendship. Since our partnership began to take shape in 2012, MCC has remained committed to the |  |  |
+| people of Nepal, and we have remained committed to our agreement with the Nepali government since |  |  |
+| signing our compact in 2017. We can advance economic growth for all of Nepal. The only thing |  |  |
+| preventing this is delayed ratification. With Parliament’s help, MCC and the government of Nepal can |  |  |
+| begin to improve the transportation sector, creating business opportunities, and building a modern |  |  |
+| electrical system that will increase access to energy while protecting the climate. If the people of Nepal |  |  |
+| want to begin building this future for their families, I encourage them to let their government |  |  |
 
-The compact document does not mention ratification. However, this has been put forth as a
-condition. Is ratification an international requirement or a requirement set by Nepal? Can you
-clarify?
+Sensitive But Unclassified
 
-In Nepal, as in all other MCC partner countries, a grant from MCC has the status of an international
-agreement. This is a critical part of MCC’s dedication to transparency in all our grant programmes.
-Nepal’s Ministry of Law, Justice, and Parliamentary Affairs found the compact would require
-parliamentary ratification in order to obtain the status of an international agreement.
+[2/04/22]
 
-The MCC-Nepal Compact is not unique. The Government of Nepal has ratified many other international
-agreements. Furthermore, the government committed to this requirement when signing the compact in
-2017 as one of the actions it must take to begin the construction phase of the compact. Many other MCC
-partner country governments have ratified compact agreements. This includes Mongolia, Morocco,
-Senegal, Moldova, Tanzania, and Ghana to name a few.
-
-Is MCC willing to wait until Nepal’s elections?
-
-Elections are critical for any country, and I understand they are particularly important to the people of
-Nepal. Unfortunately, continued delays in ratification have put MCC in a position where we can no longer
-wait. The time has come for the government to take action and decide if it would like to continue its
-partnership with MCC. We all know that the longer construction projects are delayed, the more expensive
-they become, and the longer Nepali communities must wait for reliable power and improved road
-conditions. But I am encouraged by the commitments made by Prime Minister Deuba and former prime
-minister Dahal. MCC is eager to begin helping the people of Nepal. The only thing preventing projects
-from moving forward is parliamentary ratification.
-
-Do you have any particular message for the people of Nepal on MCC’s behalf?
-
-For close to 75 years, the United States and Nepal have built a bond that extends halfway around the
-world and into our homes as family and friends. The MCC-Nepal Compact is a continuation of this
-friendship. Since our partnership began to take shape in 2012, MCC has remained committed to the
-people of Nepal, and we have remained committed to our agreement with the Nepali government since
-signing our compact in 2017. We can advance economic growth for all of Nepal. The only thing
-preventing this is delayed ratification. With Parliament’s help, MCC and the government of Nepal can
-begin to improve the transportation sector, creating business opportunities, and building a modern
-electrical system that will increase access to energy while protecting the climate. If the people of Nepal
-want to begin building this future for their families, I encourage them to let their government
-
-                                       Sensitive But Unclassified
-                                                                                                  [2/04/22]
-                                                                                                      26/27
+26/27
 
 [page 67]
 representatives know—now is the time to ratify the MCC-Nepal Compact. The United States will always
@@ -3406,97 +3513,132 @@ USAID.GOV                                                                       
 
 [page 90]
 ripe for exploitation, are often based on the goals of weakening the country or destroying its
+
 independent, Western, or democratic resolve.
 
 The internet and social media have given the Russian government an immediacy and reach that it never
 had previously to continue spreading disinformation and lies while simultaneously slowly tearing away at
+
 the fabric of democracy.
 
 In August 2020, the Department of State’s Global Engagement Center published a report discussing how
+
 Russia utilizes a variety of tactics and channels to create and amplify disinformation and propaganda.75
 Russia’s disinformation and propaganda ecosystem is a collection of official, proxy, and unattributed
+
 communication channels and platforms consisting of five main pillars: official government
+
 communications, state-funded global messaging, cultivation of proxy sources, weaponization of social
 media, and cyber-enabled disinformation. The Kremlin’s willingness to employ this approach provides it
+
 with perceived advantages:
 
-    It allows for the introduction of numerous variations of the same false narratives. This allows for the
-     different pillars of the ecosystem to fine-tune their disinformation narratives to suit different target
-     audiences because there is no need for consistency, as there would be with attributed government
-     communications.
+|  It allows for the introduction of numerous variations of the same false narratives. This allows for th |  |
+| --- | --- |
+|  | different pillars of the ecosystem to fine-tune their disinformation narratives to suit different target |
 
-    It provides plausible deniability for Kremlin officials when proxy sites peddle blatant and dangerous
-     disinformation, allowing them to deflect criticism while still introducing pernicious information.
+audiences because there is no need for consistency, as there would be with attributed government
 
-    It creates a media multiplier effect among the different pillars of the ecosystem that boost their
-     reach and resonance.
+communications.
+
+ It provides plausible deniability for Kremlin officials when proxy sites peddle blatant and dangerous
+
+disinformation, allowing them to deflect criticism while still introducing pernicious information.
+
+ It creates a media multiplier effect among the different pillars of the ecosystem that boost their
+
+reach and resonance.
+
 The Four Ds Approach
+
 The Government of Russia’s strategy for dealing with negative reporting on its actions revolves around
 four tactics:
 
-1.   Dismiss the critic.
-2.   Distort the facts.
-3.   Distract from the main issue.
-4.   Dismay the audience.76
+1. Dismiss the critic.
+2. Distort the facts.
+
+3. Distract from the main issue.
+
+4. Dismay the audience.76
 
 This strategy allows the Kremlin to maintain control over the information being spread by virtue of
 discrediting the individual or organization sharing the information, distorting information to fit their
+
 purpose and to support state interests, distracting from the situation at hand where it may be at fault,
+
 and launching accusations elsewhere and dismaying the audience by warning that moves that negate state
 interests will have disastrous consequences for those planning them. These strategies—along with a
 
-USAID.GOV                                                                          DISINFORMATION PRIMER │ 19
+USAID.GOV DISINFORMATION PRIMER │ 19
 
 [page 91]
 reliance on Kremlin-controlled media and paid or
-                                                           Helpful Resource
+Helpful Resource
 sympathetic commentators in the West—allow the
-Government of Russia to spread its messages and            “Canary in a Digital Coal Mine,” a new
-influence public perceptions around the world.77           documentary from the National
-                                                           Democratic Institute, shows how digital
-Chinese Communist Party’s Disinformation                   activism and collaboration between the
-Methods                                                    government and its citizens in Taiwan has
-The Chinese Communist Party (CCP) deliberately             helped withstand the threat of
-seeks to reshape the current world order to                disinformation. The film features Taiwan’s
-Beijing’s advantage. The CCP deploys                       civic tech community, led by the
-comprehensive, coordinated, “whole-of-                     organization g0v, which uses open data and
-government” influence campaigns to promote and             public tools to fight for transparency and
-maintain Party narratives domestically and globally. 78    democracy.
-                                                           Watch at:
-According to a careful observer, the CCP’s                 https://www.facebook.com/National.Demo
-propaganda apparatus is a critical component in            cratic.Institute/videos/642583006293528/
+Government of Russia to spread its messages and “Canary in a Digital Coal Mine,” a new
+
+influence public perceptions around the world.77 documentary from the National
+Democratic Institute, shows how digital
+Chinese Communist Party’s Disinformation activism and collaboration between the
+Methods government and its citizens in Taiwan has
+helped withstand the threat of
+The Chinese Communist Party (CCP) deliberately
+disinformation. The film features Taiwan’s
+seeks to reshape the current world order to
+civic tech community, led by the
+Beijing’s advantage. The CCP deploys
+organization g0v, which uses open data and
+comprehensive, coordinated, “whole-of-
+public tools to fight for transparency and
+government” influence campaigns to promote and
+democracy.
+maintain Party narratives domestically and globally.78
+Watch at:
+According to a careful observer, the CCP’s https://www.facebook.com/National.Demo
+propaganda apparatus is a critical component in cratic.Institute/videos/642583006293528/
+
 promoting and maintaining its narrative domestically
+
 and globally. Its efforts to use censorship,
 intimidation, coercion, economic incentives, and propaganda to control the information space are a
+
 significant component of its attempts to expand its influence worldwide. This approach to information
+
 control actively seeks to downplay concerns regarding China’s state abuse and surveillance of Tibetans,
-Uighurs, and members of other ethnic minorities. 79
+
+Uighurs, and members of other ethnic minorities.79
 
 CHANGING TACTICS
-There are increasing indications that Beijing is taking a more aggressive approach to information
-manipulation similar to Moscow. The COVID-19 pandemic has demonstrated that Beijing is increasingly
-promoting disinformation, pushed out by state media, its officials, and CCP-affiliated social media
-accounts, bots, and trolls. Beijing also undertook concentrated efforts to push conflicting theories about
-the pandemic which were intended to sow doubt, deflect blame, and create the idea that the PRC is
-superior to the United States in responding to international health crises like COVID-19. Observers saw
-an increasing confluence or convergence of Kremlin, CCP, and Iranian regime false narratives regarding
-the pandemic. 80 These three adversaries’ state information ecosystems have often converged to spread
-anti-U.S. disinformation, especially to include spurious claims that the United States caused or
-exacerbated the COVID-19 pandemic. This convergence appears to be a result of “opportunity,” not
-intentional coordination, but all three actors are more routinely leveraging the information tools of the
-others in their campaigns. Also, the Kremlin and the CCP share a common agenda in discrediting
-democracy and advancing non-democratic governance systems (especially as being more effective in
-responding to the pandemic).
+
+| There are increasing indications that Beijing is taking a more aggressive approach to information |  |  |
+| --- | --- | --- |
+| manipulation similar to Moscow. The COVID-19 pandemic has demonstrated that Beijing is increasingly |  |  |
+| promoting disinformation, pushed out by state media, its officials, and CCP-affiliated social media |  |  |
+| accounts, bots, and trolls. Beijing also undertook concentrated efforts to push conflicting theories abou |  |  |
+| the pandemic which were | intended | to sow doubt, deflect blame, and create the idea that the PRC is |
+| superior to the United States in responding to international health crises like COVID-19. Observers saw |  |  |
+| an increasing confluence or convergence of Kremlin, CCP, and Iranian regime false narratives regarding |  |  |
+| the pandemic.80 These three adversaries’ state information ecosystems have often converged to spread |  |  |
+| anti-U.S. disinformation, especially to include spurious claims that the United States caused or |  |  |
+| exacerbated the COVID-19 pandemic. This convergence appears to be a result of “opportunity,” not |  |  |
+| intentional coordination, but all three actors are more routinely leveraging the information tools of the |  |  |
+| others in their campaigns. Also, the Kremlin and the CCP share a common agenda in discreditin |  |  |
+| democracy and advancing non-democratic governance systems (especially as being more effective in |  |  |
+| responding to the pandemic). |  |  |
 
 THE PRC’S “SHARP POWER” METHODS
+
 The Sharp Power methods are more about the PRC’s control over the narrative about China than
+
 disinformation, per se. They are a small subset of the CCP’s malign influence toolkit. The CCP utilizes all
 elements of statecraft—such as diplomacy, military, propaganda, and economic levers, in addition to its
+
 United Front Work Department (UFWD) —to exert its malign influence abroad. The UFWD, a
+
 department under the CCP Central Committee, is responsible for establishing the narratives around
 strategic issues, especially those concerned with territorial concerns and unification. Major concerns of
 
-USAID.GOV                                                                         DISINFORMATION PRIMER │ 20
+USAID.GOV DISINFORMATION PRIMER │ 20
 
 [page 92]
 the UFWD regard ethnic minorities issues. The CCP seeks to “shape and control information flows,
@@ -3618,150 +3760,207 @@ USAID.GOV                                                                       
 
 [page 95]
 This research is important to track as it shows the
-                                                            Countering Malign Influence
+Countering Malign Influence
 growth in use of computational propaganda (using
-                                                            Requires Awareness on Data
-algorithms, automation, and human curation to               Protection
-purposefully distribute misleading information over
-social media networks) and social media manipulation        The Cambridge Analytica (CA) scandal
-by countries, governments, corporations, private            provides an important case study on the
-                                                            relevance of psychographics and how they
-actors, civil society, and parties. 100
-                                                            are used and manipulated in
-The OII research includes a systematic content              disinformation campaigns with devastating
-                                                            outcomes for events such as elections.
+Requires Awareness on Data
+| algorithms, automation, and human curation to |  |  |
+| --- | --- | --- |
+| purposefully | distribute | misleading information over |
+| social media networks |  |  |
+Protection
+
+The Cambridge Analytica (CA) scandal
+provides an important case study on the
+by countries, governments, corporations, private
+relevance of psychographics and how they
+actors, civil society, and parties.100
+are used and manipulated in
+disinformation campaigns with devastating
+The OII research includes a systematic content
+outcomes for events such as elections.
 analysis of news articles on cyber troop activity; a
-secondary literature review examined public archives        Of interest to the CA story is how
-and scientific reports, country-specific case studies,      Facebook data could be mined for millions
-and expert consultations. Of the 70 countries where         of people and then used to create
-social media manipulation campaigns occurred in             psychographic profiles. These profiles, in
-                                                            turn, were used for marketing and
+secondary literature review examined public archives Of interest to the CA story is how
+
+and scientific reports, country-specific case studies, Facebook data could be mined for millions
+of people and then used to create
+and expert consultations. Of the 70 countries where
+psychographic profiles. These profiles, in
+social media manipulation campaigns occurred in
+turn, were used for marketing and
 2019, OII broke down the demographics of global
-                                                            microtargeting campaigns. According to
-disinformation spread as such:                              reports by NBC, “The idea behind the
-                                                            project was that political preferences can
-    –   87 percent used human accounts.
-                                                            be predicted by personal details that
-    –   80 percent used bot accounts.                       people voluntarily provide on their social
-    –   11 percent used cyborg (bot + human)                media accounts. By analyzing the details
-        accounts.                                           that users share online, CA could predict
-    –   7 percent used hacked or stolen accounts.           individual behavior, which included voter
-                                                            preferences and how to influence that
-OII’s report offers other key findings that synthesize      preference.”
+microtargeting campaigns. According to
+disinformation spread as such:
+reports by NBC, “The idea behind the
+project was that political preferences can
+– 87 percent used human accounts.
+be predicted by personal details that
+– 80 percent used bot accounts.
+people voluntarily provide on their social
+– 11 percent used cyborg (bot + human)
+media accounts. By analyzing the details
+accounts. that users share online, CA could predict
+– 7 percent used hacked or stolen accounts.
+individual behavior, which included voter
+preferences and how to influence that
+OII’s report offers other key findings that synthesize
+preference.”
 both demographic and psychographic data about
-global disinformation spreaders. The findings               For an in-depth look at the CA-Facebook
-                                                            scandal, watch the documentary The Great
+For an in-depth look at the CA-Facebook
+global disinformation spreaders. The findings
+scandal, watch the documentary The Great
 demonstrate the adaptability of digital disinformation
-                                                            Hack, which shows how illicit use of
-campaigns that can be employed by a variety of              personal data can be harvested and used
-players and the prominence of Facebook as the               for malign purposes.
+Hack, which shows how illicit use of
+campaigns that can be employed by a variety of
+personal data can be harvested and used
+players and the prominence of Facebook as the
+for malign purposes.
 platform of choice when engaging in digital
+
 manipulation campaigns.
 
 Gaining a better understanding of the “who” is imperative to all facets of re-establishing information
 integrity within an information ecosystem. Knowledge of these profiles, their motives, and favored
+
 modes of digital intervention should inform both the information diagnostic process and tactical
+
 solutions to suppress the circulation of false news.
 
 A. HOW ALGORITHMS AMPLIFY DISINFORMATION
 
 An algorithm, as a sequence of instructions telling a computer what to do, is usually built to collect
 information, recognize patterns, or reach people with particular profiles. Where they can find out how
+
 the algorithm works, disinformation agents can craft dissemination strategies to piggyback on a
+
 platform’s algorithm. In other words, players can game the algorithm to gain access to more digital real
+
 estate than would otherwise be possible through simple manpower.
 
 While platform algorithms present users with a litany of navigational and engagement options, they are
+
 generally built to elevate and amplify engagement to generate profits. Social media platforms amass
 
-USAID.GOV                                                                        DISINFORMATION PRIMER │ 24
+USAID.GOV DISINFORMATION PRIMER │ 24
 
 [page 96]
 profits through paid, targeted advertisement. Through
+
 user data analysis, brands can locate specific social
 media profiles and audiences whose interests, beliefs,
+
 and social behaviors align with their target market
+
 audience.
 
 Posts and threads that garner lots of attention and
 engagement become prime real estate for marketing.
+
 Platforms, therefore, are financially incentivized to
+
 attune algorithms to amplify posts with the most
 engagement. Disinformation narratives, troll attacks,
+
 gaslighting, and clickbait can generate outrage,
+
 opposition, ugly discourse, and/or salacious curiosity
 that will keep the user’s attention and engagement. In
+
 this way, computational platform algorithms become
+
 accomplices to the dissemination of disinformation
 because the discourse, which undergirds platform
+
 profits, is effectively programmed to elevate
+
 sensational content.101
 
 Noteworthy in understanding the significance of
 algorithms: these systems shape the information environment regardless of manipulation from
+
 disinformation actors, i.e., YouTube’s recommendation algorithm or Facebook’s Newsfeed make
+
 decisions about what billions of people see by prioritizing types of content they can limit what you see.
 The key takeaway: bad actors can exploit the algorithm, but without more transparency and
-accountability we can have bad information outcomes even without bad actors. 102 It is also worth noting
+
+accountability we can have bad information outcomes even without bad actors.102 It is also worth noting
+
 the importance of algorithms and the effect they can have on news outlets’ business model and bottom
 line in a digital economy. In the business model of social media platforms’ algorithms prioritizing content
+
 that gets the most views and interaction, which often prioritizes disinformation and misinformation since
+
 they spread more quickly and widely.
 
 B. COORDINATED INAUTHENTIC BEHAVIOR
 
-Coordinated inauthentic behavior 103 (CIB) is a term coined by Facebook in 2018 to describe the
+Coordinated inauthentic behavior103 (CIB) is a term coined by Facebook in 2018 to describe the
 operation of running fake accounts and pages on an online social platform to influence discourse among
+
 users. Facebook releases monthly reports that track CIB on its platform and the actions it has taken to
+
 address it. As a violation of its community standards, Facebook will remove posts deemed to be taking
-part in CIB. 104 For the purpose of this primer, we will be discussing coordinated inauthentic behavior in
+part in CIB.104 For the purpose of this primer, we will be discussing coordinated inauthentic behavior in
+
 the context of political actors.
 
-Advanced technologies, such as artificial intelligence, search engine optimization, and bots have allowed
-for disinformation agents to manipulate information and influence the public sphere using coordinated
-inauthentic activity. They contribute to a significantly less free internet, where certain voices are
-amplified above others because of the resources at their disposal and the malicious practices they utilize.
-Some have called this tactic “censorship by noise,” in which artificially amplified narratives and campaigns
-drown out legitimate dissent.
+| Advanced technologies, such as artificial intelligence, search engine optimization, and bots have allowed |  |  |
+| --- | --- | --- |
+| for disinformation agents to manipulate | information | and influence the public sphere using coordinated |
+| inauthentic activity. They contribute to a significantly less free internet, where certain voices are |  |  |
+| amplified above others because of the resources at their disposal and the malicious practices they utilize. |  |  |
+| Some have called this tactic “censorship by noise,” in which artificially amplified narratives and campaigns |  |  |
+| drown out legitimate dissent. |  |  |
 
-USAID.GOV                                                                         DISINFORMATION PRIMER │ 25
+USAID.GOV DISINFORMATION PRIMER │ 25
 
 [page 97]
-In particular, coordinated inauthentic actors have been able to utilize online systems to their advantage
-by using algorithms. Algorithms offer a unique opportunity for actors to coordinate messages because
-many times, the users they hope to influence reside in a filter bubble of content with other users who
-share similar beliefs and ideals. In turn, these filter bubbles allow content that may otherwise be flagged
-as inauthentic or false to pass by undetected. As Dipayan Ghosh and Ben Scott argue, targeting and using
-these algorithms is not an abuse of the platforms as they were designed to market and sell to us;
-however, the unintended consequences can undermine democracy and spread disinformation.105
+| In particular, coordinated inauthentic actors have been able to utilize online systems to their advantage |  |  |
+| --- | --- | --- |
+| by using algorithms. Algorithms offer a unique opportunity for actors to coordinate messages because |  |  |
+| many times, the users they hope to | influence | reside in a filter bubble of content with other users who |
+| share similar beliefs and ideals. In turn, these filter bubbles allow content that may otherwise be flagged |  |  |
+| as inauthentic or false to pass by undetected. As Dipayan Ghosh and Ben Scott argue, targeting and using |  |  |
+| these algorithms is not an abuse of the platforms as they were designed to market and sell to us; |  |  |
+| however, the unintended consequences can undermine democracy and spread disinformation.105 |  |  |
 
 C. HOW DISINFORMATION SPREADS ACROSS ONLINE PLATFORMS/APPLICATIONS
 
 Disinformation agents have a variety of advantages when utilizing the internet and social media platforms
 to share content. Strategies used to mask the originator include the placement, layering, and integration
 of media messages; this makes it difficult for fact-checking organizations to trace the source of the
+
 disinformation. Disinformation agents often obscure their efforts in order to dust off their fingerprints
+
 and in doing so work through proxies. While finding the origin of the information is possible, it requires
 a level of investigative journalism to track it down beyond the capacity of most users and journalists.
+
 Additionally, tech companies’ advertising models, which are primarily focused on maximizing profit,
+
 contribute to the spread. Finally, the organic information ecosystem also makes it easier for information
 to spread, and the message to be amplified. In sum, the cumulative effective of disinformation has varying
+
 degrees of impact, ranging from little to no effect to causing severe harm.
 
 The “breakout scale” (Figure 10) provides useful indicators of the growth of disinformation across
+
 online platforms. Each of its six categories demonstrates a growing impact as content travels across
 multiple platforms (even including offline media and policy debates) and whether it will remain isolated
+
 to a few communities or spread through many communities and become a larger or even global
-phenomenon. 106 The importance of the work by Nimmo and others seeking to map, measure, and
+
+phenomenon.106 The importance of the work by Nimmo and others seeking to map, measure, and
 understand the disinformation effect on society is that there’s an urgent need to put in place
+
 preventative measures, including undertaking research studies and engaging in ongoing media monitoring
+
 in order to be prepared for the amplification of disinformation that can lead to chaos or worse.
-Figure 10:         Ben Nimmo’s, Breakout Scale: Measuring the Impact of Influence
+
+Figure 10: Ben Nimmo’s, Breakout Scale: Measuring the Impact of Influence
 Operations
 
 Source: https://www.brookings.edu/research/the-breakout-scale-measuring-the-impact-of-influence-operations/
 
-USAID.GOV                                                                                     DISINFORMATION PRIMER │ 26
+USAID.GOV DISINFORMATION PRIMER │ 26
 
 [page 98]
 Disinformation Spread on Social Media Platforms 107
@@ -3903,53 +4102,76 @@ USAID.GOV                                                                       
 
 [page 102]
 For example, online content, such as pictures of people in distress, can prime individuals (“priming”) by
+
 reinforcing existing subconscious biases, thus shaping their perceptions or behaviors. Or by the
 repetition of a claim (“repeat exposure”) many times over, a claim that was clearly false on first reading
+
 may be taken as more valid than it is. “Truth biases” such as the tendency to believe printed or online
+
 claims on their face may generally serve us well; in the digital sphere, however, they also open us up to
+
 even absurd claims.
 
 People tend to overestimate the depth of their knowledge regarding topics they care about. This
+
 provides them with an illusion of truth or explanatory depth in the information presented to which they
-are exposed 120 and may reinforce their beliefs. This “belief perseverance” may be helpful to explain why
+
+are exposed120 and may reinforce their beliefs. This “belief perseverance” may be helpful to explain why
 individuals often remain staunch in their beliefs even after reading contradictory claims. When individuals
+
 are asked to think critically about their beliefs and shown information that contradicts them, they often
+
 maintain that their beliefs are still correct. Such perseverance of beliefs even when they have been
 debunked by fact-checking has been thought to create a “backfire effect” in which beliefs are reinforced
+
 by the attempt to debunk them. However, some current research suggests that debunking efforts may
-work well if the facts are relatively unambiguous. 121
+
+work well if the facts are relatively unambiguous.121
+
 Active Drivers of Disinformation
 
 Active drivers are distinguished by the conscious pursuit of fact claims that serve the purpose of the
 information consumer. Woolley and Joseff’s list illustrates some of the reasons that drive people to seek
+
 out false information. (See Annex 4, Passive and Active Drivers for Disinformation, for more detailed
+
 definitions of passive drivers of disinformation.)
 
 A common driver is “directionally motivated reasoning” in which people actively consume
+
 disinformation to reinforce a specific conclusion they want to reach for political, ideological reasons or
+
 in order to reinforce their preexisting opinions (see also “confirmation bias” and “prior attitude
-effect”). 122
+
+effect”).122
 
 Even if an individual knows that information is false, she or he may be driven to believe it anyway. This
+
 often relates to societal pressures that may influence which beliefs individuals publicly adhere to.
 
 An individual might think it is important to believe even dangerous ideas if they are important to a group
+
 in which she or he belongs (“bandwagon effect”). Similar to this phenomenon is “consensus bias,” in
 which an individual may believe false claims because of the perception that everybody else believes them
+
 and “in-group favoritism” in which specific group identities are at stake.
 
 Often, active consumption of disinformation may require a person to ignore contradictory beliefs or
+
 knowledge of facts. This effect, “preference falsification,” occurs when individuals suppress their true
-opinion in favor of societal pressure to support another preference. 123
+
+opinion in favor of societal pressure to support another preference.123
 
 The rapid spread of and demand for disinformation may be attributed to laziness or lack of capacity to
-exercise critical thinking when consuming information. Gordon Pennycook and David Rand,
-psychologists who have studied and research psychological demand for disinformation, examined the
-extent to which participants were able to think critically about disinformation in a series of cognitive
-tests. They showed participants true and false headlines taken from social media from diverse sides of
-the political spectrum. The results of the study showed that participants who on the first test had shown
 
-USAID.GOV                                                                         DISINFORMATION PRIMER │ 31
+exercise critical thinking when consuming information. Gordon Pennycook and David Rand,
+|  |  | who have studied and research psychological demand for disinformation, examined the |  |
+| --- | --- | --- | --- |
+| extent to which participants were able to think critically about disinformation in a series of cognitive |  |  |  |
+| tests. They | showed |  | participants true and false headlines taken from social media from diverse sides of |
+| the political spectrum. The results of the study showed that participants who on the first test had shown |  |  |  |
+
+USAID.GOV DISINFORMATION PRIMER │ 31
 
 [page 103]
 preference for utilizing their cognitive reflection did better at discerning the true headlines from the

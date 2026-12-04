@@ -156,11 +156,12 @@ document. They will come from across the Agency and will draw on the expertise o
 
 [page 4]
 II&R Advisory Group and the IDTT to inform the preparation of the framework.
-       II&R Drafting Team Members:
-          ● DDI/DRG
-          ● CPS/OTI
-          ● LPA/
-          ● Other:
+
+II&R Drafting Team Members:
+● DDI/DRG
+● CPS/OTI
+● LPA/
+● Other:
 
 TIMELINE:
 The development of a USAID II&R Framework will span approximately 6 months, beginning
@@ -169,75 +170,43 @@ deliberately sought throughout the framework development process, from inclusion
 focused listening sessions with the field and across the federal government, an RFI, and
 synthesizing comments from a breadth of sources.
 
-Annual Year 2022
+| Annual Year 2022 |  |
+| --- | --- |
+| 6/21/22 | ● Approval of II&R Action Memo received |
+| 6/24/22 | ● Approval of Terms of Reference for II&R Council, IDTT and Drafting Team |
+| 6/24/22 | ● Solicitation for IDTT members begins (Agency announcement and targeted solicitations) |
+| 6/28/22 | ● II&R Council Kick-off meeting |
+| 7/5/22 | ● IDTT kick-off convening and II&R Drafting Team membership |
+| 7/5-8/5/22 | ● Focus group identification/selection, coordination, question development and Mission consultations |
+| 8/11/22 | ● Presentation of findings to II&R Council |
+| 8/25/22 | ● II&R Drafting Team presents v1 of framework to II&R Council |
+| 9/1/22 | ● II&R Drafting Team drafts v2 based on II&R Council feedback |
+| 9/6/22 | ● II&R Drafting Team creates Briefing Slides and/or a one-pager on key aspects of the framework |
+| 9/12-30 | ● USAID-wide consultations conducted for additional input and to prepare OUs for internal comments on Draft v2 |
+| 10/4/22 | ● IDTT and II&R Drafting Team start discussions and drafting implementation guidance/outline that will lay out implementation criteria |
 
-       6/21/22          ● Approval of II&R Action Memo received
+[Table 1 as CSV](../tables/batch-2-211-1.csv)
 
-       6/24/22          ● Approval of Terms of Reference for II&R Council, IDTT and
-                          Drafting Team
-
-       6/24/22          ● Solicitation for IDTT members begins (Agency announcement and
-                          targeted solicitations)
-
-       6/28/22          ● II&R Council Kick-off meeting
-
-        7/5/22          ● IDTT kick-off convening and II&R Drafting Team membership
-
-      7/5-8/5/22        ● Focus group identification/selection, coordination, question
-                          development and Mission consultations
-
-       8/11/22          ● Presentation of findings to II&R Council
-
-       8/25/22          ● II&R Drafting Team presents v1 of framework to II&R Council
-
-        9/1/22          ● II&R Drafting Team drafts v2 based on II&R Council feedback
-
-        9/6/22          ● II&R Drafting Team creates Briefing Slides and/or a one-pager on key
-                          aspects of the framework
-
-       9/12-30          ● USAID-wide consultations conducted for additional input and to
-                          prepare OUs for internal comments on Draft v2
-
-       10/4/22          ● IDTT and II&R Drafting Team start discussions and drafting
-                          implementation guidance/outline that will lay out implementation
-                          criteria
-
-                                                                                             4
+4
 
 [page 5]
-10/11/22       ● Draft implementation guidance presented to II&R Council for
-                       feedback
+| 10/11/22 | ● Draft implementation guidance presented to II&R Council for feedback |
+| --- | --- |
+| 10/12/22 | ● II&R Drafting Team drafts v3 with consideration of internal Agency comments |
+| 10/31/22 | ● Draft V3 is published for public comment |
+| 11/11/22 | Public comment period closes |
+| 11/28 | ● II&R Drafting Team incorporates public comments, as appropriate, into Clearance Draft v4 ● Begin layout and design for final publication and posting on the Agency’s Policy Registry ● Plan policy launch communications |
+| 12/5/22 | ● Begin Agency-wide clearances, including but not limited to: DDI, PPL, CPS, SEC, M, GC, BRM, and LPA |
+| 12/16/22 | ● Final cleared framework is sent to the Agency Front Office for the Administrator’s approval |
+| 1/25 | ● Framework launch event |
+| ROLL-OUT PLAN and INITIAL ANTICIPATED IMPLEMENTATION STEPS | ● Revised USAID Information Integrity & Resilience Framework posted on Agency’s Policy Registry, a public-facing website ● Communications: Agency Announcement; press release; Social media |
 
-      10/12/22       ● II&R Drafting Team drafts v3 with consideration of internal Agency
-                       comments
-
-      10/31/22      ● Draft V3 is published for public comment
-
-      11/11/22       Public comment period closes
-
-       11/28        ● II&R Drafting Team incorporates public comments, as appropriate,
-                      into Clearance Draft v4
-                    ● Begin layout and design for final publication and posting on the
-                      Agency’s Policy Registry
-                    ● Plan policy launch communications
-
-      12/5/22        ● Begin Agency-wide clearances, including but not limited to: DDI,
-                       PPL, CPS, SEC, M, GC, BRM, and LPA
-
-      12/16/22       ● Final cleared framework is sent to the Agency Front Office for the
-                       Administrator’s approval
-
-        1/25            ● Framework launch event
-
- ROLL-OUT PLAN ● Revised USAID Information Integrity & Resilience Framework
-   and INITIAL   posted on Agency’s Policy Registry, a public-facing website
-  ANTICIPATED  ● Communications: Agency Announcement; press release; Social media
-IMPLEMENTATION
-      STEPS
+[Table 2 as CSV](../tables/batch-2-211-2.csv)
 
 CRITICAL DOCUMENTS:
-  ● USAID Operational Policy: ADS Chapter 200 Development Policy
-  ● USAID Guidance: Guidance on Writing and Reviewing Development Policy; A
-    Mandatory Reference for ADS Chapter 200
 
-                                                                                            5
+● USAID Operational Policy: ADS Chapter 200 Development Policy
+● USAID Guidance: Guidance on Writing and Reviewing Development Policy; A
+Mandatory Reference for ADS Chapter 200
+
+5

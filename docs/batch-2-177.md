@@ -98,38 +98,44 @@ IV.    How missions should respond if they, staff, programs, or partners are aff
 
 [page 3]
 PRE-DECISIONAL DRAFT
-           B. Coordinate with DOC / PAS at Embassy / LPA / Regional Bureau on any
-              potential impact to USAID’s reputation. Communicate with GC/RLO about
-              potential steps
+
+B. Coordinate with DOC / PAS at Embassy / LPA / Regional Bureau on any
+
+potential impact to USAID’s reputation. Communicate with GC/RLO about
+
+potential steps
 
 GC note on White House guidance on engaging with tech companies
 
 The White House guidance emphasizes that while Federal agencies can and should
+
 engage with social media companies, they must continue to exercise caution and work
+
 with GC to ensure communications are consistent with law, White House guidance, and
+
 any applicable agency guidance.
 
 The guidance states communications should serve a permissible purpose, be consistent
+
 with Agency authorities and always make clear that the Agency is not ‘telling the social
+
 media company what to do.’
 
 The White House guidance is consistent with past State Department guidance and USAID GC’s
+
 FAQs, but goes further in highlighting how engagements with social media companies may help
+
 address national security threats.
 
-Toplines from the Guidance most relevant to USAID:
-      ●   The USG must never coerce social media companies to remove First Amendment
-          protected content.
-      ●   Addressing national security threats, such as election Interference and violent
-          extremism, necessitates appropriate engagement with social media companies. The
-          focus of these engagements is not specific online content (e.g., posts or videos) or
-          content moderation.
-      ●   All engagements need to (1) serve a permissible purpose, (2) be consistent with the
-          Agency’s authorities, and (3) make it clear that “companies are free to make their own
-          choices about what, if anything, those companies will do in response to the
-          information they have received, and that no adverse consequences will result from
-          whatever action the companies may or may not take.” (Guidance, pg. 2).
-              ○ Permissible purposes include:
+| Toplines from the Guidance most relevant to USAID: |  |
+| --- | --- |
+|  | ● The USG must never coerce social media companies to remove First Amendment protected content. |
+|  | ● Addressing national security threats, such as election Interference and violent extremism, necessitates appropriate engagement with social media companies. The focus of these engagements is not specific online content (e.g., posts or videos) or content moderation. |
+|  | ● All engagements need to (1) serve a permissible purpose, (2) be consistent with the Agency’s authorities, and (3) make it clear that “companies are free to make their own choices about what, if anything, those companies will do in response to the information they have received, and that no adverse consequences will result from whatever action the companies may or may not take.” (Guidance, pg. 2). |
+
+[Table 1 as CSV](../tables/batch-2-177-1.csv)
+
+○ Permissible purposes include:
 
 [page 4]
 PRE-DECISIONAL DRAFT

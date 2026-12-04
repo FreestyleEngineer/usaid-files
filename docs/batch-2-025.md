@@ -35,63 +35,67 @@ Communications
 
 [page 2]
 a. Response: In total, the campaigns reached about 43.2 million people with around
+
 24 Million people reached online (13.6 M in Kenya, 3.3 M in Serbia, 6.8 M in
+
 Nepal, and 167,000 in the Solomon Islands) and 19 million people reached
+
 through radio and television programming and PSAs (1.2 M in Serbia and about
+
 18 M in Nepal).
+
 The 10 million online users who were engaged and the 11 million video views are
+
 within the 43 million people who were reached. The online users we engaged
+
 have either liked, commented on or shared online content in either Serbia,
+
 Nepal, Kenya or Solomon Islands. The 11 million video viewers are people who
+
 have watched part or all of the online video content the Missions posted, either
+
 on the Mission’ social media platforms like Instagram, Facebook, or YouTube or
+
 on a partner’s social media or online account.
+
 3. Your comment/questions: Timeframes would be helpful - when?
-pS |
-Time frame apron treet ote nan
-Flood response - May Ca
-1,
+
 a. Answer: Please find the updated chart below:
-USAID/Kenya Campaign | Comparison with organic performance
-Flood response Campaign reached 765 times more people, boosted video views
-21 Dec 2023 - 03 Jan 1,652-fold, and increased engagement by 489x compared to
-2024 organic performance.
-WASH Campaign Campaign increased reach by 171 times, video views increased
-27 Aug - 29 Aug 2024 172 times, and engagement increased 28x compared to organic
-performance.
-AMCHAM Plenary Campaign amplified reach by 1,257 times, boosted video views
-24 April - 28 April 2024 | 671-fold, and increased engagement by 321x compared to
-organic performance.
+
+| USAID/Kenya Campaign | Comparison with organic performance |
+| --- | --- |
+| Flood response 21 Dec 2023 - 03 Jan 2024 | Campaign reached 765 times more people, boosted video views 1,652-fold, and increased engagement by 489x compared to organic performance. |
+| WASH Campaign 27 Aug - 29 Aug 2024 | Campaign increased reach by 171 times, video views increased 172 times, and engagement increased 28x compared to organic performance. |
+| AMCHAM Plenary 24 April - 28 April 2024 | Campaign amplified reach by 1,257 times, boosted video views 671-fold, and increased engagement by 321x compared to organic performance. |
+
+[Table 1 as CSV](../tables/batch-2-025-1.csv)
+
 2
 
 [page 3]
-Menstrual Hygiene         Campaign amplified reach by 463 times, boosted video views
-28 May - 01 June 2024     691 times, and increased engagement by 169x compared to
-                          organic performance.
-Flood response            Campaign reached 737 times more people, video views by
-10 May - 15 May 2024      1,709-fold, and engagement by 395x compared to organic
-                          performance.
-International Youth Day   Campaign reached 34 times more people, boosted video views
-– YALI Alumni feature     81 times, and increased engagement by 17x compared to
-01 Aug - 12 Aug 2024      organic performance.
+| Menstrual Hygiene 28 May - 01 June 2024 | Campaign amplified reach by 463 times, boosted video views 691 times, and increased engagement by 169x compared to organic performance. |
+| --- | --- |
+| Flood response 10 May - 15 May 2024 | Campaign reached 737 times more people, video views by 1,709-fold, and engagement by 395x compared to organic performance. |
+| International Youth Day – YALI Alumni feature 01 Aug - 12 Aug 2024 | Campaign reached 34 times more people, boosted video views 81 times, and increased engagement by 17x compared to organic performance. |
+| Kenyan Prosperity - Job Creation w/ Private Sector Partnerships 19 Aug - 22 Sept 2024 | Campaign reached over 18 million people, and our videos have been viewed more than 8 million times! |
 
-Kenyan Prosperity - Job   Campaign reached over 18 million people, and our videos have
-Creation w/ Private       been viewed more than 8 million times!
-Sector Partnerships
-19 Aug - 22 Sept 2024
+[Table 2 as CSV](../tables/batch-2-025-2.csv)
 
-  4.​ Your question/comment: How do the campaigns do this?
+4. Your question/comment: How do the campaigns do this?
 
-         a.​ Digital and media literacy are complementary parts of programs that are related
-             to these campaigns. However, these campaigns can also be run in tandem with
-             critical thinking interventions such as online games, for maximum impact.
+a. Digital and media literacy are complementary parts of programs that are related
 
-  5.​ Your question/comment: Almost half the country really???
+to these campaigns. However, these campaigns can also be run in tandem with
 
-         a.​ In July 2024 the USAID/Nepal DOC team ran PSAs on regional and national radio
-             networks, as well as continuing to post on social media about the upcoming
+critical thinking interventions such as online games, for maximum impact.
 
-                                                                                               3
+5. Your question/comment: Almost half the country really???
+
+a. In July 2024 the USAID/Nepal DOC team ran PSAs on regional and national radio
+
+networks, as well as continuing to post on social media about the upcoming
+
+3
 
 [page 4]
 roadshow events in the select provinces. The radio reach numbers (~13 million)

@@ -53,44 +53,63 @@ State attendees:
                                                                                                    1
 
 [page 2]
-●​ GEC - Jamie Rubin (Special Envoy to GEC)
-   ●​ R
-   ●​ CDP
-   ●​ DRL
-
-USAID Attendees:
-   ●​ USAID DA-MR – Paloma Adams-Allen
-   ●​ USAID BRM – Roman Napoli
-   ●​ USAID PPL AA – Michele Sumilas
-   ●​ USAID DDI /DRG & Agency Chief Digital Democracy Officer / Coordinator for Information
-      Resilience- Vera Zakem
+|  | ● GEC - Jamie Rubin (Special Envoy to GEC) |
+| --- | --- |
+|  | ● R |
+|  | ● CDP |
+|  | ● DRL |
+| USAID Attendees: |  |
+|  | ● USAID DA-MR – Paloma Adams-Allen |
+|  | ● USAID BRM – Roman Napoli |
+|  | ● USAID PPL AA – Michele Sumilas |
+|  | ● USAID DDI /DRG & Agency Chief Digital Democracy Officer / Coordinator for Information |
+|  | Resilience- Vera Zakem |
 
 Talking Points
 
 Welcome Remarks
-  ●​ Building on USAID’s 40-year history working to strengthen independent
-     media, the Agency is elevating its work across all development sectors to
-     respond to the increasing threats posed by information manipulation
-     through long- and short-term programming, expanding partnerships,
-     addressing digital and security risk to our programs and Missions, and
-     supercharging our communication capabilities.
-  ●​ USAID is investing resources to expand programming, building on the more
-     than 70 long-term programs USAID currently operates to strengthen the
-     information ecosystem and build societal resilience to information
-     manipulation.
-  ●​ Last year, the Administrator appointed Vera Zakem to lead the Agency's
-     efforts on information resilience and digital democracy with the
-     understanding of the need for USAID’s elevated leadership in this space.
-  ●​ Therefore, we appreciate attending and discussing this critical and highly
-     complex issue.
+
+● Building on USAID’s 40-year history working to strengthen independent
+
+media, the Agency is elevating its work across all development sectors to
+
+respond to the increasing threats posed by information manipulation
+
+through long- and short-term programming, expanding partnerships,
+
+addressing digital and security risk to our programs and Missions, and
+
+supercharging our communication capabilities.
+
+● USAID is investing resources to expand programming, building on the more
+
+than 70 long-term programs USAID currently operates to strengthen the
+
+information ecosystem and build societal resilience to information
+
+manipulation.
+
+● Last year, the Administrator appointed Vera Zakem to lead the Agency's
+
+efforts on information resilience and digital democracy with the
+
+understanding of the need for USAID’s elevated leadership in this space.
+
+● Therefore, we appreciate attending and discussing this critical and highly
+
+complex issue.
 
 Questions for Discussion
-●​   Do we address foreign information manipulation (i.e., Kremlin against
-     Moldovan) differently from information manipulation for local purposes
-     (such as domestic political or gendered disinformation, i.e., Serbian against
-     Serbian) in countries where we operate overseas?
 
-                                                                                          2
+● Do we address foreign information manipulation (i.e., Kremlin against
+
+Moldovan) differently from information manipulation for local purposes
+
+(such as domestic political or gendered disinformation, i.e., Serbian against
+
+Serbian) in countries where we operate overseas?
+
+2
 
 [page 3]
 ●​     Should we establish different coordination systems depending on whether

@@ -66,37 +66,10 @@ Below is a summary of our efforts ahead of and during Election Day in the Philip
 [page 2]
 EMBARGO LIFTS ON AUGUST 5, 2022, 2AM (Manila time)
 
-  Rejected                                                        Advertisers in the Philippines are required to
-                                                                  complete our ad authorizations process and
+| Rejected 68,000 ad submissions* targeted to the Philippines before they could be run, for not completing the authorization process or not attaching a paid for by disclaimer. *From February 8 to May 7, 2022, the official campaign period | Advertisers in the Philippines are required to complete ourad authorizations processand include “Paid for by” disclaimers on ads about elections, politics, and certain categories of social issues. Ads about social issues, elections or politics that run in the Philippines will also appear in theAds Libraryso that everyone can see what ads are running, who saw them and how much was spent. |
+| --- | --- |
+| 5.5 million clicks on Facebook and Instagram Voter Registration and Election Day reminders in the Philippines. *From May 1 to May 9, 2022 | We launched a Voter Registration campaign and Election Day reminders in partnership with COMELEC. These were pop up reminders shown on top of people’s feed on Facebook and Instagram. It led people to more information on how and where to register in COMELEC partners’ websites- Vote Pilipinas and Magparehistro ka! On Election Day, we launched reminders on top of people’s feeds that led them to reliable information about the voting process on the official voter information portal. |
 
-  68,000                                                          include “Paid for by” disclaimers on ads about
-                                                                  elections, politics, and certain categories of
-                                                                  social issues. Ads about social issues, elections
-                                                                  or politics that run in the Philippines will also
-  ad submissions* targeted to the
-                                                                  appear in the Ads Library so that everyone can
-  Philippines before they could be                                see what ads are running, who saw them and
-  run, for not completing the                                     how much was spent.
-  authorization process or not
-  attaching a paid for by disclaimer.
-  *From February 8 to May 7, 2022, the official campaign period
+[Table 1 as CSV](../tables/publication-087-1.csv)
 
-                                                                  We launched a Voter Registration campaign
-
-  5.5 million                                                     and Election Day reminders in partnership
-                                                                  with COMELEC. These were pop up
-                                                                  reminders shown on top of people’s feed on
-                                                                  Facebook and Instagram. It led people to more
-   clicks on Facebook and
-                                                                  information on how and where to register in
-   Instagram Voter Registration                                   COMELEC partners’ websites- Vote Pilipinas
-   and Election Day reminders in                                  and Magparehistro ka!
-   the Philippines.
-  *From May 1 to May 9, 2022
-
-                                                                  On Election Day, we launched reminders on
-                                                                  top of people’s feeds that led them to reliable
-                                                                  information about the voting process on the
-                                                                  official voter information portal.
-
-      ©️ Facebook company
+© Facebook company

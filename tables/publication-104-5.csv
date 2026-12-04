@@ -1,0 +1,12 @@
+Data input sources,,
+,1. Self reported,
+,2. Social media scraping,
+,3. 3rd party monitoring,
+Data input format,,
+,1. Structured fields with classifications,
+,2. Unstructured fields,
+,,a. Classification added after th
+Data quality requirements,,
+,1. complete/trustworthy,
+,2. Incomplete/partially trustworthy,
+,3.,

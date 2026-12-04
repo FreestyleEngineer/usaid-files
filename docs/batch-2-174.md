@@ -290,8 +290,10 @@ dedicated Global Relationship Manager.
 
 [page 8]
 Tab 1 – Run of Show
-                                 S4D Panel #37 Run of Show
-                                 March 19, 14h00 - 15h30 (TBC)
+
+S4D Panel #37 Run of Show
+
+March 19, 14h00 - 15h30 (TBC)
 
 2024 is a pivotal year for democracy. By the end of the year, elections in over 80 countries will
 have affected more than half the world’s population. Declining trust in institutions, a surge in
@@ -319,89 +321,32 @@ Prior to the session, we will share questions and host a short working session w
 (either at or prior to the Summit) to ensure we’re all on the same page and understand the
 meeting’s structure and aims.
 
-                                          Draft Agenda
+| Draft Agenda |  |  |
+| --- | --- | --- |
+| Sesion |  | Timing |
+| Set up | Meet the speakers, set up room |  |
+| Introduction | Outlining the session and setting goals | 5 minutes |
+| Part #1 Questions for discussion | For the panel discussion: As a starting point, what are we talking about when we’re talking about information integrity and what is the link with “disinformation targeting elections”? | 30 minutes |
 
- Sesion                                                                           Timing
+[Table 1 as CSV](../tables/batch-2-174-1.csv)
 
- Set up                Meet the speakers, set up room
-
- Introduction          Outlining the session and setting goals                    5 minutes
-
- Part #1               For the panel discussion:                                  30 minutes
-
- Questions for         As a starting point, what are we talking about when
- discussion            we’re talking about information integrity and what is
-                       the link with “disinformation targeting elections”?
-
-                                                                                                      8
+8
 
 [page 9]
-(i.e., should we focus on on/offline spaces?
-          International / domestic concerns? Where should we
-          draw the line on what’s in scope?)
-          (How broad is the community? Data governance /
-          tech oversight, content moderation and online harms,
-          behavioral and societal perspectives?)
+|  | (i.e., should we focus on on/offline spaces? International / domestic concerns? Where should we draw the line on what’s in scope?) (How broad is the community? Data governance / tech oversight, content moderation and online harms, behavioral and societal perspectives?) What is the potential impact of the lack of coordination across the information system on addressing “disinformation” and foreign influence ops targeting democratic processes, if any? Questions for consideration to be shared ahead of the meeting: What examples have you seen of practical, action- oriented collaboration in the information space or beyond? What unexpected challenges did they face and how were they addressed? Are there barriers to collaboration in the information space that you have seen that should be recognized and addressed? |  |
+| --- | --- | --- |
+| Part #2 | For the panelists: Where are there opportunities to engage, and what lessons have we learned from those experiences? Questions for consideration to be shared ahead of the meeting: Who is leading the best efforts to find common ways of working? How can their successes be leveraged, shared, and amplified? Can you share examples of where this worked well or where it faltered? What, in your experience, is the hardest part of connecting across policy, geographic or operational divides? | 25 minutes |
+| Part #3 | For the panelists: Can you share some of your own experiences working with governments or multilaterals (i.e., OECD, UN) in building connections across the information | 20 minutes |
 
-          What is the potential impact of the lack of coordination
-          across the information system on addressing
-          “disinformation” and foreign influence ops targeting
-          democratic processes, if any?
+[Table 2 as CSV](../tables/batch-2-174-2.csv)
 
-          Questions for consideration to be shared ahead of
-          the meeting:
-
-          What examples have you seen of practical, action-
-          oriented collaboration in the information space or
-          beyond?
-
-          What unexpected challenges did they face and how
-          were they addressed?
-
-          Are there barriers to collaboration in the information
-          space that you have seen that should be recognized
-          and addressed?
-
-Part #2   For the panelists:                                         25 minutes
-
-          Where are there opportunities to engage, and what
-          lessons have we learned from those experiences?
-
-          Questions for consideration to be shared ahead of
-          the meeting:
-
-          Who is leading the best efforts to find common ways
-          of working? How can their successes be leveraged,
-          shared, and amplified?
-
-          Can you share examples of where this worked well or
-          where it faltered? What, in your experience, is the
-          hardest part of connecting across policy, geographic
-          or operational divides?
-
-Part #3   For the panelists:                                         20 minutes
-
-          Can you share some of your own experiences
-          working with governments or multilaterals (i.e., OECD,
-          UN) in building connections across the information
-
-                                                                                  9
+9
 
 [page 10]
-space? Where are the best efforts emerging now? To
-                    what extent are they meaningfully engaging civil
-                    society partners?
+|  | space? Where are the best efforts emerging now? To what extent are they meaningfully engaging civil society partners? Questions for consideration to be shared ahead of the meeting: Are there key partners or interlocutors that we should leverage to make this job easier? What about the OECD, UNESCO, G20? Who else should we include in these conversations around the integrity of the information system? Are there partners we are forgetting? |  |
+| --- | --- | --- |
+| Closing responses | Panelists reflect on key lessons learned | 10 minutes |
 
-                    Questions for consideration to be shared ahead of
-                    the meeting:
-                    Are there key partners or interlocutors that we should
-                    leverage to make this job easier? What about the
-                    OECD, UNESCO, G20?
+[Table 3 as CSV](../tables/batch-2-174-3.csv)
 
-                    Who else should we include in these conversations
-                    around the integrity of the information system? Are
-                    there partners we are forgetting?
-
-Closing responses   Panelists reflect on key lessons learned                 10 minutes
-
-                                                                                          10
+10

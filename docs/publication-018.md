@@ -664,105 +664,153 @@ USAID.GOV            PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENC
 [page 17]
 GS-10F-0033M / 7200AA18M00016, Tasking N088
 
-    appropriate for use as outcome indicators, since it usually impossible to attribute shifts in
-    national-level data on views and behaviors to project activities, separate from the multitude
-    of other influences.
+appropriate for use as outcome indicators, since it usually impossible to attribute shifts in
 
-16. Content reach is not a strong outcome indicator and should be coupled with other
-    strategies for assessing audience impact, when possible. Many activities use audience
-    reach indicators as evidence of program effects. While reach is important, it is only the first
-    step in achieving meaningful effects related to project goals in many cases. To complement
-    indicators that measure reach, activities should consider both qualitative and quantitative
-    approaches that track impact.
+national-level data on views and behaviors to project activities, separate from the multitude
+
+of other influences.
+
+16.Content reach is not a strong outcome indicator and should be coupled with other
+
+strategies for assessing audience impact, when possible. Many activities use audience
+
+reach indicators as evidence of program effects. While reach is important, it is only the first
+
+step in achieving meaningful effects related to project goals in many cases. To complement
+
+indicators that measure reach, activities should consider both qualitative and quantitative
+
+approaches that track impact.
 
 2. INTRODUCTION
+
 As part of the Democracy, Human Rights, and Governance Learning, Evaluation, and Research
+
 (DRG-LER) II Activity, USAID asked NORC at the University of Chicago to carry out a program
+
 review of USAID’s information integrity and resilience programming. This review aims to inform
+
 USAID’s Democracy, Resilience, and Innovation Team’s efforts to identify promising
+
 approaches, develop tools and trainings for USAID staff and to inform potential program design
+
 and USAID activities. This study will also help improve USAID’s MERL strategies.
 
 Goals and Research Questions
 
 The goal of the program review is to examine a representative set of USAID-funded activities
+
 related to information integrity and resilience. This review does not serve as an evaluation of
+
 USAID-funded activities; rather, it aims to take stock of USAID programming and examine
+
 TOCs, approaches to cross-cutting issues, monitoring and evaluation strategies, and evidence
+
 of effectiveness. The review is guided by a set of research questions (RQs) initially presented in
+
 the Concept Note for this task and subsequently refined with input from USAID after project
+
 launch:
 
-    (RQ1) Theories of Change. How do USAID projects define information integrity and
-    resilience and conceptualize the harms associated with MDM? What types of theories of
-    change are being used by projects seeking to prevent or address these harms? Are there
-    ways to improve TOCs for USAID’s activities?
+(RQ1) Theories of Change. How do USAID projects define information integrity and
 
-    (RQ2) Stocktaking of Activities. What approaches are USAID and its implementing
-    partners using to build information integrity and resilience and to counter MDM? How are
-    these related to the above theories of change? What is the appropriate typology for
-    information integrity and resilience projects and adjacent activities? Are there types of
-    activities that are over- or under-represented?
+resilience and conceptualize the harms associated with MDM? What types of theories of
+| change are being used by projects | seeking | to prevent or address these harms? Are there |
+| --- | --- | --- |
+| ways to improve TOCs for USAID’s activities? |  |  |
 
-    (RQ3) Stocktaking of Approaches Related to Cross-Cutting Issues. What share of
-    projects are addressing issues related to gender and marginalized groups (e.g., immigrants,
-    minorities, LGBTQI+ communities, etc.)? What strategies are being used?
+(RQ2) Stocktaking of Activities. What approaches are USAID and its implementing
+| partners using to | build |  | information integrity |  | and resilience | and to counter MDM | ? How are |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| these related to the |  | above |  | theories of change? What is the appropriate typology |  |  |  |
 
-USAID.GOV            PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENCE ACTIVITIES     | 17
+information integrity and resilience projects and adjacent activities? Are there types of
+
+activities that are over- or under-represented?
+
+(RQ3) Stocktaking of Approaches Related to Cross-Cutting Issues. What share of
+
+projects are addressing issues related to gender and marginalized groups (e.g., immigrants,
+
+minorities, LGBTQI+ communities, etc.)? What strategies are being used?
+
+USAID.GOV PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENCE ACTIVITIES | 17
 
 [page 18]
 GS-10F-0033M / 7200AA18M00016, Tasking N088
 
-    (RQ4) Stocktaking of MERL Approaches. What MERL strategies (and indicators) are
-    currently being used by USAID and its implementing partners? Are TOCs being used to
-    inform MERL strategies?
+|  | What MERL strategies (and indicators) are |  |
+| --- | --- | --- |
+| currently being used by USAID and its implementing partners? |  | Are TOCs being used to |
+| inform MERL strategies? |  |  |
 
-    (RQ5) Analysis of Impact. Which of the current approaches seem to be working best to
-    increase information integrity and resilience and to address MDM? Which of the current
-    approaches have the most evidence to support their effectiveness? What contextual factors
-    affect the impact of these approaches?
+|  |  | Which of the current approaches seem to be working best to |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| increase information | integrity and |  | resilience and to | address MDM? | W | hich of the current |
+| approaches have the most evidence to support their effectiveness? What contextual factors |  |  |  |  |  |  |
+| affect the impact of these approaches? |  |  |  |  |  |  |
 
-    (RQ6) Recommendations. Which approaches appear to be most promising? What
-    approaches are missing in USAID’s current activities? What indicators should USAID use to
-    track program effectiveness? What additional MERL approaches should be considered?
+[Table 4 as CSV](../tables/publication-018-4.csv)
+
+| (RQ | 6 | ) | Recommendation | s. | Which approaches appear to be most promisi |  |  |  | ng | ? | What |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| approaches are missing in USAID’s current |  |  |  |  |  | activities | ? | What indicators should USAID use to |  |  |  |
+| track program effectiveness? |  |  |  |  |  |  |  |  |  |  |  |
+
+[Table 5 as CSV](../tables/publication-018-5.csv)
 
 Methodology
 
 Document review. The research team compiled and examined more than 200 program
+
 documents provided by USAID related to 23 activities. The set of 23 activities was chosen by
+
 USAID from a list of more than 70 projects to provide a representative sample of the types of IIR
+
 activities supported by USAID and the contexts in which they are implemented.7 Documents
+
 included: (1) program work plans, (2) quarterly and annual reports, (3) MERL plans, and (4)
+
 evaluation/research reports (see Annex G for a complete list of documents). Based on this
+
 material, the team catalogued activities by type, refined the typology of USAID information
+
 integrity and resilience programming, and analyzed information related to the core research
+
 questions, focusing on TOCs, MERL strategies, cross-cutting issues, and evidence of impact.
 
 Key Informant Interviews. The study team conducted 23 KIIs with a total of 45 participants.
+
 This included interviews with headquarters personnel from USAID and Implementing Partners.
+
 The team also conducted interviews with USAID Mission staff and IPs in six case study
+
 countries: Ukraine, Georgia, Serbia, Libya, Nicaragua, and Indonesia.8 The KIIs for the case
+
 studies were designed to complement information obtained through the document review and
+
 allow for further exploration of core topics. The set of case study countries was chosen in
+
 collaboration with USAID to ensure the inclusion of multiple project types and implementing
+
 partners, and to cover multiple regions and political regime types. The study team conducted all
+
 KIIs remotely between May 12 and July 14, 2023.
 
 Limitations
 
 This program review encountered five main limitations.
 
-    1. The program review does not include all types of USAID-funded IIR activities.
-       While the 23 activities included in this review cover many of the IIR interventions and
+1. The program review does not include all types of USAID-funded IIR activities.
 
-7
-  As noted under Limitations, some activities are under-represented in this review, particularly those
+While the 23 activities included in this review cover many of the IIR interventions and
+
+7 As noted under Limitations, some activities are under-represented in this review, particularly those
 related to elections and conflict settings.
-8
-  The set of case study countries also included Tanzania, though the research team was not able to
+8 The set of case study countries also included Tanzania, though the research team was not able to
 arrange an interview with relevant personnel in time for this report.
 
-USAID.GOV            PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENCE ACTIVITIES             | 18
+USAID.GOV PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENCE ACTIVITIES | 18
 
 [page 19]
 GS-10F-0033M / 7200AA18M00016, Tasking N088
@@ -1079,52 +1127,73 @@ USAID.GOV            PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENC
 GS-10F-0033M / 7200AA18M00016, Tasking N088
 
 follow project description implies a TOC in which regional hubs spur strategic responses to
+
 context-specific challenges:
 
-       The network is founded on the idea that regional hubs are the drivers of change and
-        creators of innovations that address their civic space challenges. Over the years, the
-        resources, innovation processes, research, workshops, and campaigns developed
-        and used by each regional hub have flowed across the network and spread from one
-        regional hub to another. (Civil Society Innovation Initiative)
+| The network is founded on the idea that regional hubs are the drivers of change and |  |  |  |
+| --- | --- | --- | --- |
+| creators of innovations that address their civic space challenges. Over the years, the |  |  |  |
+| resources, innovation processes, research, workshops, and campaigns developed |  |  |  |
+| and used by each regional hub have flowed across the network and spread from one |  |  |  |
+| regional hub to another. | ( | Civil Society Innovation Initiative | ) |
+
 
 4. Research and media monitoring. Other activities focused on understanding narratives
+
 within the media environment and how they spread. Interviewees said this was crucial for
+
 designing better interventions that effectively target context-specific sources of MDM,
+
 particularly in countries where assumptions about the sources of MDM and their influence have
+
 not been rigorously tested. But no project was primarily or solely devoted to researching,
+
 monitoring, or exposing MDM. Hub activities like the GIIP often included a research component.
+
 In fact, the GIIP was one of the few to mention a research tool in its TOC, shown below.
 
 5. Strategic communications. The GIIP was also one of the few activities with a TOC in the
+
 final category: the use of strategic communications to offer alternatives to disinformation
+
 narratives. Its full TOC reads:
 
-       IF the USAID GIIP is able to map the actors, vectors, channels and audiences within
-        the disinformation ecosystem in Georgia; AND IF: the project can bring together a
-        diverse network of private and public sector actors across Georgia, building their
-        capacity to work collectively to develop and test responses to disinformation
-        identified through the ecosystem map, THEN: Network Partners can develop
-        evidence-based, effective, scalable initiatives to counter disinformation in Georgia,
-        sharing learnings throughout the network; AND IF: stakeholders can understand the
-        impact of scalable solutions on target audiences, enabling the identification of
-        sustainable responses to disinformation, and using learnings to drive advocacy for
-        policy change at government level; THEN: vulnerable audiences in Georgia will
-        develop and awareness of and response to disinformation, increasing societal
-        resilience to misinformation and malign influence. (Georgia Information Integrity
-        Project)
+|  | IF the USAID GIIP is able to map the actors, vectors, channels and audiences within |  |
+| --- | --- | --- |
+|  | the disinformation ecosystem in Georgia; AND IF: the project can bring together a |  |
+|  | diverse network of private and public sector actors across Georgia, building their |  |
+|  | capacity to work collectively to develop and test responses to disinformation |  |
+|  | identified through the ecosystem map, THEN: Network Partners can develop |  |
+|  | evidence-based, effective, scalable initiatives to counter disinformation in Georgia, |  |
+|  | sharing learnings throughout the network; AND IF: stakeholders can understand the |  |
+|  | impact of scalable solutions on target audiences, enabling the identification of |  |
+|  | sustainable responses to disinformation, and using learnings to drive advocacy for |  |
+|  | policy change at government level; THEN: vulnerable audiences in Georgia will |  |
+|  | develop and awareness of and response to disinformation, increasing societal |  |
+|  | resilience to misinformation and malign influence. | (Georgia Information Integrity |
+|  | Project) |  |
 
 The alternative narratives offered by the GIIP were not intended to fact-check false claims.
+
 Rather, they can be seen as serving both a supply and a demand function: they supply
+
 narratives that reframe social issues for audiences in ways that lower the demand for MDM and
+
 reduce its effects. For example, the “Fruits of Heroism” social media campaign developed by the
+
 GIIP and its Georgian partners was designed to promote cohesion within Georgia and weaken
+
 disinformation narratives targeting anxieties about Georgia’s relationship with Europe and
+
 NATO. It encouraged consumers in Georgia’s capital city, Tbilisi, to buy produce from farmers
+
 living near occupied territories as a show of support. Individuals associated with this program
+
 said that communities in those areas often feel cut off, neglected by Tbilisi, and vulnerable to
+
 Russian hostility. This campaign recast them as patriotic heroes on the front line and
 
-USAID.GOV            PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENCE ACTIVITIES     | 25
+USAID.GOV PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENCE ACTIVITIES | 25
 
 [page 26]
 GS-10F-0033M / 7200AA18M00016, Tasking N088
@@ -3089,51 +3158,70 @@ USAID.GOV            PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENC
 [page 67]
 GS-10F-0033M / 7200AA18M00016, Tasking N088
 
-       activities produce durable shifts in skills or behaviors in the Global South. Fourth, we are
-       unaware of any RCT-based research on alternative narratives.
+activities produce durable shifts in skills or behaviors in the Global South. Fourth, we are
 
-                         Table 3. Suitability for RCT-based Impact Evaluations
+unaware of any RCT-based research on alternative narratives.
 
-                                                                                   Weak / mixed
-                                                                  Amenable to       evidence
-         Project Type                                               RCTs              base
-         Media development
-         Legal and regulatory
-         Support for independent high-quality content
-         Media literacy and public education
-         Fact checking
-         Research
-         Media Monitoring
-         Trust and Safety Strengthening
-         Alternative Narratives
-          Information Resilience Hubs
-       We suggest two strategies for increasing RCT-based research to expand the evidence base
-       for information resilience and integrity programming. First, USAID could make provision for
-       impact evaluations in current or new activities. Because RCTs require significant buy-in from
-       Missions and IPs, USAID would need to be opportunistic in identifying suitable activities
-       where there is considerable interest in supporting an RCT-based evaluation. Second,
-       USAID could provide support to a learning partner to implement a set of linked studies that
-       examine a particular project type. One useful model to consider is the Metaketa approach
-       that Evidence of Government in Politics (EGAP) has used to study interventions related to
-       information and accountability, taxation, policing, women’s inclusion in politics, and others.36
-       In this model, the learning partner would collaborate with academics and implementing
-       organizations to conduct a set of related studies on a single topic in multiple countries,
-       providing a strong evidence base for determining whether the intervention works overall and
-       across contexts.
+Table 3. Suitability for RCT-based Impact Evaluations
 
-14. USAID and IPs should track how activities affect women and people from
-    marginalized groups as part of routine project monitoring. Activities should do more to
-    monitor their GESI impact throughout the project life cycle with a combination of indicator
-    data and qualitative data. Currently, most project indicators only track inclusion in activities
-    (e.g., the number of women included in training sessions), rather than follow-on outcomes.
-    Some activities also assess GESI impact in mid-term and final evaluations, but often there is
-    little data available for external evaluators. For indicators, activities should consider
-    disaggregating their outcome and output indicators by gender and other marginalized
+| Project Type | Amenable to RCTs | Weak / mixed evidence base |
+| --- | --- | --- |
+| Media development |  |  |
+| Legal and regulatory |  |  |
+| Support for independent high-quality content |  |  |
+| Media literacy and public education |  |  |
+| Fact checking |  |  |
+| Research |  |  |
+| Media Monitoring |  |  |
+| Trust and Safety Strengthening |  |  |
+| Alternative Narratives |  |  |
+| Information Resilience Hubs |  |  |
 
-36
-     https://egap.org/our-work/the-metaketa-initiative/
+We suggest two strategies for increasing RCT-based research to expand the evidence base
 
-USAID.GOV               PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENCE ACTIVITIES       | 67
+for information resilience and integrity programming. First, USAID could make provision for
+
+impact evaluations in current or new activities. Because RCTs require significant buy-in from
+
+Missions and IPs, USAID would need to be opportunistic in identifying suitable activities
+
+where there is considerable interest in supporting an RCT-based evaluation. Second,
+
+USAID could provide support to a learning partner to implement a set of linked studies that
+
+examine a particular project type. One useful model to consider is the Metaketa approach
+
+that Evidence of Government in Politics (EGAP) has used to study interventions related to
+
+information and accountability, taxation, policing, women’s inclusion in politics, and others.36
+
+In this model, the learning partner would collaborate with academics and implementing
+
+organizations to conduct a set of related studies on a single topic in multiple countries,
+
+providing a strong evidence base for determining whether the intervention works overall and
+
+across contexts.
+
+14.USAID and IPs should track how activities affect women and people from
+
+marginalized groups as part of routine project monitoring. Activities should do more to
+
+monitor their GESI impact throughout the project life cycle with a combination of indicator
+
+data and qualitative data. Currently, most project indicators only track inclusion in activities
+
+(e.g., the number of women included in training sessions), rather than follow-on outcomes.
+
+Some activities also assess GESI impact in mid-term and final evaluations, but often there is
+
+little data available for external evaluators. For indicators, activities should consider
+
+disaggregating their outcome and output indicators by gender and other marginalized
+
+36 https://egap.org/our-work/the-metaketa-initiative/
+
+USAID.GOV PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENCE ACTIVITIES | 67
 
 [page 68]
 GS-10F-0033M / 7200AA18M00016, Tasking N088
@@ -6294,39 +6382,24 @@ GS-10F-0033M / 7200AA18M00016, Tasking N088
 
 ANNEX F. INITIAL TYPOLOGY OF INFORMATION RESILIENCE AND
 
- Activity Type                      Definition
-                                    Fact-checking is a process that seeks to verify sometimes
-                                    factual information, in order to promote the veracity and
-                                    correctness of reporting. Fact-checking can be conducted
- Fact Checking                      before or after the text is published or otherwise disseminated.
-                                    Investigative journalism is a form of journalism in which
-                                    reporters deeply investigate a single topic of interest, such as
- Investigative Journalism           serious crimes, political corruption, or corporate wrongdoing.
-                                    Support to Government or Civil Society to ensure international
-                                    and democratic norms and principles of FoE, FoAssociation,
- Legal and Regulatory               FoAI, and HR are respected
-                                    Communications efforts that seeks to help audiences find
-                                    common ground independently from fact/counter-fact debates
- Alternative Narratives             that overwhelm the political and social dialogues.
- Media Literacy/Public              Media literacy encompasses the practices that allow people to
- Education                          access, critically evaluate, and create or manipulate media.
-                                    Actions to compel social media platforms to take responsibility
-                                    and be accountable for their own actions to manipulate, rank,
- Platform Accountability            filter, moderate and take down content or user accounts.
-                                    Undertaken to understand the prevalence, networks, dynamics
-                                    or perceptions of information disorder, or to independently
- Research                           inform MEL of interventions
-                                    Complex support to independent media (includes legal and
-                                    regulatory, newsroom support, safety / security, participation,
- Media Development                  etc.)
-                                    Support for the establishment or operations of units or
-                                    coordination functions coordinating government, civil society,
- Disinformation Hubs                and industry activities
-                                     Any activity relevant to MDM which cannot be sorted into the
- Other                              categories above.
+| Activity Type | Definition |
+| --- | --- |
+| Fact Checking | Fact-checking is a process that seeks to verify sometimes factual information, in order to promote the veracity and correctness of reporting. Fact-checking can be conducted before or after the text is published or otherwise disseminated. |
+| Investigative Journalism | Investigative journalism is a form of journalism in which reporters deeply investigate a single topic of interest, such as serious crimes, political corruption, or corporate wrongdoing. |
+| Legal and Regulatory | Support to Government or Civil Society to ensure international and democratic norms and principles of FoE, FoAssociation, FoAI, and HR are respected |
+| Alternative Narratives | Communications efforts that seeks to help audiences find common ground independently from fact/counter-fact debates that overwhelm the political and social dialogues. |
+| Media Literacy/Public Education | Media literacy encompasses the practices that allow people to access, critically evaluate, and create or manipulate media. |
+| Platform Accountability | Actions to compel social media platforms to take responsibility and be accountable for their own actions to manipulate, rank, filter, moderate and take down content or user accounts. |
+| Research | Undertaken to understand the prevalence, networks, dynamics or perceptions of information disorder, or to independently inform MEL of interventions |
+| Media Development | Complex support to independent media (includes legal and regulatory, newsroom support, safety / security, participation, etc.) |
+| Disinformation Hubs | Support for the establishment or operations of units or coordination functions coordinating government, civil society, and industry activities |
+| Other | Any activity relevant to MDM which cannot be sorted into the categories above. |
+
+[Table 9 as CSV](../tables/publication-018-9.csv)
+
 INTEGRITY ACTIVITIES DEVELOPED BY USAID
 
-USAID.GOV            PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENCE ACTIVITIES           | 136
+USAID.GOV PROGRAM REVIEW OF USAID INFORMATION INTEGRITY AND RESILIENCE ACTIVITIES | 136
 
 [page 137]
 GS-10F-0033M / 7200AA18M00016, Tasking N088

@@ -7,51 +7,47 @@
 [page 1]
 Internal USAID Only - For Discussion Purposes
 
-   Information Resilience Council Preliminary Discussion Document to Address MDM
+Information Resilience Council Preliminary Discussion Document to Address MDM
 
 EXECUTIVE SUMMARY
 
 With misinformation, disinformation, and malinformation (MDM) becoming more ubiquitous,
+
 USAID leadership has tasked the Information Resilience Council Working Group with
+
 developing an agency-wide approach to address this growing threat quickly and nimbly. Clearly
+
 delivering our message and telling our story gets us ahead of the false narratives and
+
 misleading stories that tarnish the Agency’s reputation. To achieve this and related MDM core
+
 functions for USAID, the Information Resilience Council Working Group recommends a strategic
+
 approach that elevates communications, is informed by data and analytics, and provides
+
 learning opportunities for staff.
 
 Based on our initial presentation to Deputy Administrator Colleman, below are preliminary
+
 budget requests for DC-based staff and resources to respond immediately to MDM. Obtaining
+
 some resources sooner also responds to DA Coleman’s principal concern with our nascent
+
 MDM efforts - the imperative to speed up USAID response capacity now.
 
-    Description                                                               Amount
+| Description | Amount |
+| --- | --- |
+| LPA-led global public opinion polling to understand USAID’s reputation vis-a-vis malign actors (to begin and repeat annually) (PROG) | $3 million |
+| LPA-led reputation management and crisis communications staffing (contract mechanism that hires three permanent, full-time communications professionals in LPA to help identify MDM trends, execute corporate campaigns, and manage additional surge capacity staff to Missions with severe MDM issues, and add additional DOCs where needed) (PROG) | $4 million |
+| LPA-led communications training for all USAID staff on addressing disinformation (OE) | $1.5 million |
+| Travel support for senior external engagement (bilateral, multilateral, missions, private sector, etc.) for CDDRO + direct hire staff (OE) / separate from DRG or other B/IO OE requests. | $90,000 |
+| Counter-MDM technology development (OE) | $1 million |
+| OSINT analytics pilot (12 months) (OE) | $450,000 |
+| TOTAL | $10,040,000 |
 
-    LPA-led global public opinion polling to understand USAID’s               $3 million
-    reputation vis-a-vis malign actors (to begin and repeat annually)
-    (PROG)
+[Table 1 as CSV](../tables/batch-2-204-1.csv)
 
-    LPA-led reputation management and crisis communications staffing          $4 million
-    (contract mechanism that hires three permanent, full-time
-    communications professionals in LPA to help identify MDM trends,
-    execute corporate campaigns, and manage additional surge capacity
-    staff to Missions with severe MDM issues, and add additional DOCs
-    where needed) (PROG)
-
-    LPA-led communications training for all USAID staff on addressing         $1.5 million
-    disinformation (OE)
-
-    Travel support for senior external engagement (bilateral, multilateral,   $90,000
-    missions, private sector, etc.) for CDDRO + direct hire staff (OE) /
-    separate from DRG or other B/IO OE requests.
-
-    Counter-MDM technology development (OE)                                   $1 million
-
-    OSINT analytics pilot (12 months) (OE)                                    $450,000
-
-    TOTAL                                                                     $10,040,000
-
-                                                                                             1
+1
 
 [page 2]
 Internal USAID Only - For Discussion Purposes
@@ -204,28 +200,44 @@ MDM threats in countries where USAID operates. These capabilities include the ab
 [page 5]
 Internal USAID Only - For Discussion Purposes
 
-   ●   Understand the impact of MDM campaigns on diverse segments of the population and
-       conduct audience segmentation;
-   ●   Produce open source investigations as needed;
-   ●   Access regional and local media networks (main stream and social media), and;
-   ●   Report risks as they arise to the private sector and governments where USAID operates
-       overseas.
+● Understand the impact of MDM campaigns on diverse segments of the population and
+
+conduct audience segmentation;
+
+● Produce open source investigations as needed;
+
+● Access regional and local media networks (main stream and social media), and;
+
+● Report risks as they arise to the private sector and governments where USAID operates
+
+overseas.
 
 ADDENDUM
 
 The budget requests outlined above are initial prioritized requests from the Information
+
 Resilience Council Working Group. As we build out our approach and conduct further
+
 consultations with stakeholders including Agency leadership, external partners, and field staff,
+
 we will put together a more complete strategy and budget. Based on the work the Council has
+
 undertaken thus far, some of the additional asks will include:
 
-   ●   Increase communications capacity at Missions
-           ○ Establish a precedent for a minimum of four DOCs at Missions
-           ○ Professionalize communications roles by creating an official backstop
-           ○ Establish Regional Mission hubs for MDM monitoring and reputation
-               management
-   ●   Establish a minimum level of communications activity-specific funding at all Missions (1-
-       3% of the total program budget)
-   ●   Implement proactive reputation management and crisis communications campaigns
+● Increase communications capacity at Missions
 
-                                                                                                   5
+○ Establish a precedent for a minimum of four DOCs at Missions
+
+○ Professionalize communications roles by creating an official backstop
+
+○ Establish Regional Mission hubs for MDM monitoring and reputation
+
+management
+
+| ● | Establish a minimum level of communications activity-specific funding at all Missions (1- |
+| --- | --- |
+|  | 3% of the total program budget) |
+
+● Implement proactive reputation management and crisis communications campaigns
+
+5

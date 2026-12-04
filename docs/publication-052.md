@@ -2635,65 +2635,82 @@ Pran, V and Merloe, P. 2007. NDI. Monitoring Electronic Technologies in Electora
 
 [page 55]
 Wagner, Ben. 2020. The Political Quarterly (vol. 91, is. 4). Digital Election Observation:
+
 Regulatory Challenges around Legal Online Content.
 
 E. Academic Literature
-Gambhir, R. K., & Karsten, J. 2019. Brookings Institution. Why Paper Is Considered State-of-the-
-Art Voting Technology.
 
-Norden, L., Cordova McCadney, A. 2019. Brennan Center for Justice at New York University
-School of Law. Voting Machines at Risk: Where We Stand Today.
+| Gambhir, R. K., & Karsten, J. 2019. Brookings Institution. |  | Why Paper Is Considered State-of-the- |
+| --- | --- | --- |
+| Art Voting Technology | . |  |
 
-Feldman, A., Halderman, J., Felten, E. 2007. Conference Paper: USENIX/ACCURATE Electronic
-Voting Technology Workshop (EVT’07). Security Analysis of the Diebold AccuVote-TS Voting
-Machine.
+| Norden | , L., Cordova McCadney, A. 2019. Brennan Center for Justice at New York University |  |  |  |
+| --- | --- | --- | --- | --- |
+| School of Law. |  | Voting Machines at Risk: Where We Stand T | oday | . |
 
-Balzarotti, D. et al. 2010. IEEE Transactions on Software Engineering (Vol. 36, No. 4). An
-Experience in Testing the Security of Real-World Electronic Voting Systems.
+| Feldman, A., Halderman, J., Felten, E. 2007. Conference Paper: USENIX/ACCURATE Electronic |  |  |  |
+| --- | --- | --- | --- |
+| Voting Technology Workshop (EVT’07). |  | Security Anal | ysis of the Diebold AccuVote-TS Voting |
+| Machine | . |  |  |
 
-Wolchok, S., et al. 2010. Conference Paper: 17th ACM Conference on Computer and
-Communications Security. Security Analysis of India’s Electronic Voting Machines.
+| Balzarotti, D. et al. 2010. IEEE Transactions on Software Engineering (Vol. 36, No. 4). |  |  | An |
+| --- | --- | --- | --- |
+| Experience in Testing the Security of Real-World Elec | tronic Voting Systems | . |  |
 
-Gonggrijp, R., & Hengeveld, W. J. 2007. Conference Paper: USENIX/ACCURATE Electronic Voting
-Technology Workshop (EVT’07). Studying the Nedap/Groenendaal ES3B Voting Computer: A
-Computer Security Perspective.
+| Wolchok, S., et al. 2010. Conference Paper: 17th ACM Conference on Computer and |  |  |  |
+| --- | --- | --- | --- |
+| Communications Security. | S | ecurity Analysis of India’s Electronic Voting Machines | . |
+
+| Gonggrijp, R., & Hengeveld, W. J. 2007. Conference Paper: USENIX/ACCURATE Electronic Voting |  |  |
+| --- | --- | --- |
+| Technology Workshop (EVT’07). |  | Studying the Nedap/Groenendaal ES3B Voting Computer: A |
+| Computer Security Perspective | . |  |
 
 National Democratic Institute. Accessed 2021. Re-evaluation of the Use of Electronic Voting in
+
 the Netherlands.
 
 MIT Election Data + Science Lab. Accessed 2021. Voting Technology.
 
 Berger, M., et al. 2018. Harvard Kennedy School, Belfer Center. The State and Local Election
+
 Cyber-Security Playbook.
 
 Park, S., Specter, M., Narula, N., Rivest, L R. 2020. Journal of Cybersecurity (Vol 7, Iss 1).
+
 Going from Bad to Worse: From Internet Voting to Blockchain Voting.
 
 Haines, T., Lewis, S. J., Pereira, O., Teague, V. 2020. Conference Paper: IEEE Symposium on
+
 Security and Privacy. How Not to Prove Your Election Outcome.
 
 Springall, D., et al. 2014. Conference Paper: ACM SIGSAC Conference on Computer and
+
 Communications Security. Security Analysis of the Estonian Internet Voting System
 
-Wolchok S., Wustrow E., Isabel D., Halderman J.A. 2012. Attacking the Washington, D.C.
-Internet Voting System. In Keromytis, A.D. (ed). 2012. Lecture Notes in Computer Sinance (Vol
-7397) Financial Cryptography and Data Security. 2012. Lecture Notes in Computer Science (Vol
-7397). (Springer: Berlin, Heidelberg).
+| Wolchok S., Wustrow E., Isabel D., Halderman J.A. 201 |  |  | 2. | Attacking the Washington, D.C. |
+| --- | --- | --- | --- | --- |
+| Internet Voting System | . In Keromytis, A.D. (ed). 2012. Lecture Notes in Computer Sinance (Vol |  |  |  |
+| 7397) Financial Cryptography and Data Securi |  | ty. 2012. Lecture Notes in Computer Science (Vol |  |  |
+| 7397). (Springer: Berlin, Heidelberg). |  |  |  |  |
 
-                                                                                                 55
+55
 
 [page 56]
 Kshetri, N., & Voas, J. 2018. IEEE Software (Vol 35, Iss 4). Blockchain-Enabled E-Voting.
 
-Specter, M. A., Koppel, J., & Weitzner, D. 2020. Conference Paper: 29th USENIX Security
-Symposium. The Ballot is Busted Before the Blockchain: A Security Analysis of Voatz, the First
-Internet Voting Application Used in U.S. Federal Elections.
+| Specter, M. A., Koppel, J., & Weitzner, D. 2020. Conference Paper: 29 |  |  | th | USENIX Security |
+| --- | --- | --- | --- | --- |
+| Symposium. | The Ballot is Busted Before the Blockchain: A Security Analysis of Voatz, the First |  |  |  |
+| Internet Voting Application Used in U.S. Federal Elections |  | . |  |  |
 
-Gaudry, P., & Golovnev, A. 2020. Conference Paper: International Conference on Financial
-Cryptography and Data Security. Breaking the Encryption Scheme of the Moscow Internet
-Voting System.
+| Gaudry, P., & Golovnev, A. 2020. Conference Paper: International Conference on Financial |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Cryptography and |  |  | Data Security. | Breaking the Encryption Scheme of the Moscow Internet |
+| Voting | System | . |  |  |
 
 F. Jurisprudence
+
 Odinga v. IEBC et al., (2017) (S.C.K) (Kenya).
 
 Swamy v. Election Commission of India (SC) (2009) (India).
@@ -2709,7 +2726,9 @@ Curling, et al. v. Raffensperger, et al., 403 F. Supp. 3d 1311 (N.D. Ga. 2019).
 Tuggle, et al. v. Ala. Sec’y of State John Merrill, No. 1170216, May 18, 2018, (Ala.).
 
 G. Other Reports
+
 US Department of Justice, Office of the Deputy Attorney General. 2018. Report of the Attorney
+
 General’s Cyber Digital Task Force.
 
-                                                                                                 56
+56

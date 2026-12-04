@@ -937,48 +937,70 @@ human rights. This human rights framework incorporates political and civil right
 [page 22]
 General:
 
-  ●​ Kendall-Taylor, A., Frantz, E., Wright, J. (2020) The Digital Dictators: How Technology
-     Strengthens Autocracy. Foreign Affairs.
-     This article focuses on the new apparatus of authoritarian regimes: technology. New
-     technologies, including the Internet and the cell phone, are widely perceived as
-     promising which can ease the ways in which individuals create new connections and
-     build communities through information. However, the authors contend this view, and
-     illustrate how rulers use novel methods for their very survival. For example,, artificial
-     intelligence (AI) allows authoritarians to advance techniques of monitoring and tracking
-     of opposition. These digital tools enable authoritarian regimes to control a wider net by
-     using fewer resources. Moreover, they conclude, this digital control is normalized in
-     people’s minds so that their resistance capacity to the system diminishes.
+| ● Kendall-Taylor, A., Frantz, E., Wright, J. (2020) The Digital Dictators: How Technology |  |
+| --- | --- |
+| Strengthens Autocracy. Foreign Affairs. |  |
+|  | This article focuses on the new apparatus of authoritarian regimes: technology. New |
+|  | technologies, including the Internet and the cell phone, are widely perceived as |
+|  | promising which can ease the ways in which individuals create new connections and |
+|  | build communities through information. However, the authors contend this view, and |
+|  | illustrate how rulers use novel methods for their very survival. For example,, artificial |
+|  | intelligence (AI) allows authoritarians to advance techniques of monitoring and tracking |
+|  | of opposition. These digital tools enable authoritarian regimes to control a wider net by |
+|  | using fewer resources. Moreover, they conclude, this digital control is normalized in |
+|  | people’s minds so that their resistance capacity to the system diminishes. |
 
-  ●​ Eileen Donahoe, Just Security, Summit for Democracy and the Digital Agenda, April
-     2021
-     Argues that the agenda for the Summit for Democracy should include 5 themes related
-     to digital technology: democracies need to get their own technology “houses” in order;
-     democracies need to compete and win the technology battle; technological changes
-     require government innovation; democracies need to cooperate on these issues; states
-     need to reclaim technology for citizens.
+● Eileen Donahoe, Just Security, Summit for Democracy and the Digital Agenda, April
 
-  ●​ China’s Digital Silk Road—CFR
-     Blog post that outlines 4 aspects of China’s digital BRI—Chinese investment in digital
-     infrastructure abroad; domestic focus on developing technology; PRC values economic
-     interdependence; the PRC is using diplomacy to construct international governance and
-     norms in its favor.
+2021
 
-  ●​ V-Dem, Digital Repression in Autocracies, March 2020
-     Using data from the Digital Society Project they discover several interesting trends about
-     digital repression in autocracies. 1) digital repression has increased; 2) the use of digital
-     repression corresponds with a lower risk of anti-government protests in dictatorships; 3)
-     dictators use digital repression and offline high intensity repression (violence,
-     imprisonment, etc.); 4) there is some preliminary evidence to suggest that digital
-     repression correlates with more durable dictatorships, but the data is inconclusive.
+Argues that the agenda for the Summit for Democracy should include 5 themes related
 
-  ●​ Brookings, Exporting Digital Authoritarianism, 2020
-     Describes in detail the different Russian and the PRC government’s models of digital
-     authoritarianism. Russia uses limited censorship and instead uses legal restrictions (e.g.,
-     requiring all digital information on Russians be located in Russia), attacks on civil
-     society, and disinformation campaigns as part of its digital authoritarianism. This is a
-     relatively low-cost model for other states to follow. In contrast, the PRC, with its Great
+to digital technology: democracies need to get their own technology “houses” in order;
 
-                                                                                               22
+democracies need to compete and win the technology battle; technological changes
+
+require government innovation; democracies need to cooperate on these issues; states
+
+need to reclaim technology for citizens.
+
+● China’s Digital Silk Road—CFR
+
+Blog post that outlines 4 aspects of China’s digital BRI—Chinese investment in digital
+
+infrastructure abroad; domestic focus on developing technology; PRC values economic
+
+interdependence; the PRC is using diplomacy to construct international governance and
+
+norms in its favor.
+
+● V-Dem, Digital Repression in Autocracies, March 2020
+
+Using data from the Digital Society Project they discover several interesting trends about
+
+digital repression in autocracies. 1) digital repression has increased; 2) the use of digital
+
+repression corresponds with a lower risk of anti-government protests in dictatorships; 3)
+
+dictators use digital repression and offline high intensity repression (violence,
+
+imprisonment, etc.); 4) there is some preliminary evidence to suggest that digital
+
+repression correlates with more durable dictatorships, but the data is inconclusive.
+
+● Brookings, Exporting Digital Authoritarianism, 2020
+
+Describes in detail the different Russian and the PRC government’s models of digital
+
+authoritarianism. Russia uses limited censorship and instead uses legal restrictions (e.g.,
+
+requiring all digital information on Russians be located in Russia), attacks on civil
+
+society, and disinformation campaigns as part of its digital authoritarianism. This is a
+
+relatively low-cost model for other states to follow. In contrast, the PRC, with its Great
+
+22
 
 [page 23]
 Firewall has high levels of censorship, surveillance, and repression. PRC, more so than

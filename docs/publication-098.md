@@ -43,64 +43,97 @@ Facebook offers or can offer LMIC governments include:
               health authorities.
 
 [page 2]
-○​ Delivery of ad credits and media space to Ministries of Health or other public health
-          organizations that are putting out health messaging. So far, Facebook has given more
-          than $30 million in ad credits to help governments, NGOs, and other organizations reach
-          people with COVID-19 vaccine information and other important messages. These
-          information campaigns resulted in an estimated 10 billion ad impressions globally.
-               ■​ A sample COVID-19 vaccine campaign structure for a country can include several
-                  stages, beginning with awareness:
-                       ●​ Phase 1: Build vaccine confidence amongst the general public by
-                          distributing the national vaccine rollout plan, facts about vaccine safety,
-                          ingredients, and population prioritization
-                       ●​ Phase 2: Alert high-risk group 60+ in four regions by sending information
-                          about vaccine availability, registration sites, and vaccination locations
-                       ●​ Phase 3: Register priority group for vaccinations by driving registrations
-                          on MoH or other website
-                       ●​ Phase 4: Remind and reinforce behavior by sending reminders about
-                          registrations, vaccination dates, and locations
-       ○​ Facebook can work with a country to tailor messages for the citizens of that country,
-          such as encouraging vaccine registrations, social distancing, wearing masks, etc. This
-          approach is similar to what Facebook has done in the past for certain countries by
-          reminding individuals in a country to vote around the time of elections.
+○ Delivery of ad credits and media space to Ministries of Health or other public health
 
-●​ Conducting M&E to help drive decision-making and policy-making in LMICs:
-       ○​ Facebook can support ad evaluations to help decision-makers see how effective their
-          advertisement campaigns and messages are at encouraging individuals to display
-          health-seeking behavior such as mask-wearing or vaccine registrations.
-       ○​ Facebook’sData for Good program has been implementing a COVID survey for over a
-          year now with over 200 countries, collecting incredibly valuable information around the
-          key drivers of vaccine hesitancy, mask usage, and uptake of behaviors. See visualizations
-          here.
-       ○​
+organizations that are putting out health messaging. So far, Facebook has given more
 
-●​ Leveraging WhatsApp for push messaging:
-       ○​ Given the ubiquity of WhatsApp in LMICs, Facebook has worked with the WHO and
-          governments to access their API, working with developer partners to create chatbots for
-          governments to promote health-related content.
-               ■​ For example, Facebook worked with the Ministry of Health in Buenos Aires,
-                  Argentina to create a chatbot around COVID testing availability and COVID
-                  vaccines, so users receive a notification that gives them a phone number to get
-                  MoH information on WhatsApp and a number to text to receive information.
-                  This approach enables user-initiated messaging and empowers citizens to take
-                  control over their own health in a secured and end-to-end encrypted platform.
+than $30 million in ad credits to help governments, NGOs, and other organizations reach
+
+people with COVID-19 vaccine information and other important messages. These
+
+information campaigns resulted in an estimated 10 billion ad impressions globally.
+
+■ A sample COVID-19 vaccine campaign structure for a country can include several
+
+stages, beginning with awareness:
+
+● Phase 1: Build vaccine confidence amongst the general public by
+
+distributing the national vaccine rollout plan, facts about vaccine safety,
+
+ingredients, and population prioritization
+
+● Phase 2: Alert high-risk group 60+ in four regions by sending information
+
+about vaccine availability, registration sites, and vaccination locations
+
+● Phase 3: Register priority group for vaccinations by driving registrations
+
+on MoH or other website
+
+● Phase 4: Remind and reinforce behavior by sending reminders about
+
+registrations, vaccination dates, and locations
+
+| ○ Facebook can work with a country to tailor messages for the citizens of that country, |  |
+| --- | --- |
+|  | such as encouraging vaccine registrations, social distancing, wearing masks, etc. This |
+|  | approach is similar to what Facebook has done in the past for certain countries by |
+|  | reminding individuals in a country to vote around the time of elections. |
+
+● Conducting M&E to help drive decision-making and policy-making in LMICs:
+
+○ Facebook can support ad evaluations to help decision-makers see how effective their
+
+advertisement campaigns and messages are at encouraging individuals to display
+
+health-seeking behavior such as mask-wearing or vaccine registrations.
+
+○ Facebook’sData for Good program has been implementing a COVID survey for over a
+
+year now with over 200 countries, collecting incredibly valuable information around the
+
+key drivers of vaccine hesitancy, mask usage, and uptake of behaviors. See visualizations
+
+here.
+
+○
+
+● Leveraging WhatsApp for push messaging:
+
+○ Given the ubiquity of WhatsApp in LMICs, Facebook has worked with the WHO and
+
+governments to access their API, working with developer partners to create chatbots for
+
+governments to promote health-related content.
+
+■ For example, Facebook worked with the Ministry of Health in Buenos Aires,
+
+Argentina to create a chatbot around COVID testing availability and COVID
+
+vaccines, so users receive a notification that gives them a phone number to get
+
+MoH information on WhatsApp and a number to text to receive information.
+
+This approach enables user-initiated messaging and empowers citizens to take
+
+control over their own health in a secured and end-to-end encrypted platform.
 
 [page 3]
-○​ Since the start of the pandemic, WhatsApp has partnered with more than 150 national,
-                state, and local governments, and with organizations like WHO and UNICEF, on COVID-19
-                helplines to connect over 2 billion users to accurate information and resources. Over 3
-                billion messages have been sent across these global helplines in the past year.
-
-            ○​ As the pandemic enters a new phase in many countries, governments are using these
-                helplines to connect citizens privately to accurate vaccine information and registration,
-                in countries such as Indonesia, South Africa, Argentina, Brazil, and India. In Indonesia,
-                500,000 medical workers registered for their vaccine appointments on this service in its
-                first 5 days.
-
-            ○​ WhatsApp wants to help governments and international organizations connect as many
-                people around the world to vaccine information and services as possible, especially
-                those in hard-to-reach places or in marginalized groups. They have also waived the fees
-                that come from sending messages through the WhatsApp Business API.
+| ○ Since the start of the pandemic, WhatsApp has partnered with more than 150 national, |  |
+| --- | --- |
+|  | state, and local governments, and with organizations like WHO and UNICEF, on COVID-19 |
+|  | helplines to connect over 2 billion users to accurate information and resources. Over 3 |
+| billion messages have been sent across these global helplines in the past year. | billion messages have been sent across these global helplines in the past year. |
+| ○ As the pandemic enters a new phase in many countries, governments are using these |  |
+|  | helplines to connect citizens privately to accurate vaccine information and registration, |
+|  | in countries such as Indonesia, South Africa, Argentina, Brazil, and India. In Indonesia, |
+|  | 500,000 medical workers registered for their vaccine appointments on this service in its |
+| first 5 days. | first 5 days. |
+| ○ WhatsApp wants to help governments and international organizations connect as many |  |
+|  | people around the world to vaccine information and services as possible, especially |
+|  | those in hard-to-reach places or in marginalized groups. They have also waived the fees |
+|  | that come from sending messages through the WhatsApp Business API. |
 
 Timeline and Cost
 

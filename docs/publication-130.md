@@ -7,44 +7,70 @@
 
 [page 1]
 Notes from USG Meeting with YouTube on Violence and Atrocity Prevention
-                                  Pilot re: Bangladesh/Burma
-                                          April 20, 2023
+
+Pilot re: Bangladesh/Burma
+
+April 20, 2023
 
 (SBU) Draft Agenda
+
 (SBU) Engagement Framework
 
 Attendees from USAID:
-    ●​ DRG: Vera Zakem
-    ●​ ITR/DRG: Garth Willis
-    ●​ CPS: Amy Malessa
-    ●​ Asia Bureau: ?
-Other USG Attendees:
-    ●​ State Department and National Security Council
+|  | ● DRG: Vera Zakem |
+| --- | --- |
+|  | ● ITR/DRG: Garth Willis |
+|  | ● CPS: Amy Malessa |
+|  | ● Asia Bureau: ? |
+| Other USG Attendees: |  |
+
+● State Department and National Security Council
 
 Background from State Department, USAID and National Security Council:
-   ●​ Recapped the same toplines from Meta call
-   ●​ Importance of proactive approach to violence and atrocity prevention, intersects with human
-       rights and information integrity
-   ●​ Importance of empowering USAID staff and partners on-the-ground to prevent and respond to
-       violence
-   ●​ WH emphasized that State/USAID will take the lead on this initiative moving forward - the goal is
-       to make these engagements more intentional and consistent
-   ●​ Hope to consolidate our response across the USG so that RFIs/asks do not fall through the cracks
-       moving forward
-   ●​ Will start with Burma and then move into Bangladesh as pilots - political toplines provided on
-       the context from unclassified reporting
+
+● Recapped the same toplines from Meta call
+
+● Importance of proactive approach to violence and atrocity prevention, intersects with human
+
+rights and information integrity
+
+● Importance of empowering USAID staff and partners on-the-ground to prevent and respond to
+
+violence
+
+● WH emphasized that State/USAID will take the lead on this initiative moving forward - the goal is
+
+to make these engagements more intentional and consistent
+
+● Hope to consolidate our response across the USG so that RFIs/asks do not fall through the cracks
+
+moving forward
+
+● Will start with Burma and then move into Bangladesh as pilots - political toplines provided on
+
+the context from unclassified reporting
 
 Presentation from YouTube - “How YouTube Works: Key Events Initiative” (see slides):
-    ●​ Government and Public Affairs Team across Google / YouTube - whole team dedicated to foreign
-       affairs and national security, including staff dedicated to Asia Pacific
-    ●​ YouTube provided toplines on the penetration of YouTube services - number of videos, channels,
-       etc.
-    ●​ YouTube has global, guiding principles (e.g. Community Guidelines) to remove, raise, and reward
-       users
-    ●​ YouTube has content moderation standards - apply equally to all speakers, in all languages, at all
-       times
-    ●​ Trust and Safety Teams across the globe - locations of staffing not disclosed
-    ●​ YouTube has a variety of policies to prevent offline harm…
+
+● Government and Public Affairs Team across Google / YouTube - whole team dedicated to foreign
+
+affairs and national security, including staff dedicated to Asia Pacific
+
+● YouTube provided toplines on the penetration of YouTube services - number of videos, channels,
+
+etc.
+
+● YouTube has global, guiding principles (e.g. Community Guidelines) to remove, raise, and reward
+
+users
+
+● YouTube has content moderation standards - apply equally to all speakers, in all languages, at all
+
+times
+
+● Trust and Safety Teams across the globe - locations of staffing not disclosed
+
+● YouTube has a variety of policies to prevent offline harm…
 
 [page 2]
 - We remove content that violates our policies,

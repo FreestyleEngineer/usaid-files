@@ -39,21 +39,15 @@ Group Requirements:
                 ■ OAA
 
 [page 2]
-Two Six Tech -   Logically      Zygnal
-                                       Pulse Platform   Intelligence
+|  | Two Six Tech - Pulse Platform | Logically Intelligence | Zygnal |
+| --- | --- | --- | --- |
+| Pros - Program WG |  |  |  |
+| Pros - Comms WG |  |  |  |
+| Pros - Inst. Risk WG |  |  |  |
+| Cons - Program WG |  |  |  |
+| Cons - Comms WG |  |  |  |
+| Cons - Inst. Risk WG |  |  |  |
+| Outstanding questions |  |  |  |
+| Estimated Cost (x users, x outcomes) |  |  |  |
 
-Pros - Program WG
-
-Pros - Comms WG
-
-Pros - Inst. Risk WG
-
-Cons - Program WG
-
-Cons - Comms WG
-
-Cons - Inst. Risk WG
-
-Outstanding questions
-
-Estimated Cost (x users, x outcomes)
+[Table 1 as CSV](../tables/batch-2-185-1.csv)

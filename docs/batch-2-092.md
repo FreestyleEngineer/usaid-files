@@ -281,15 +281,13 @@ XQ Ecosystem f
 Mission Responses WN
 
 [page 13]
-Is Disinformation a Problem in our Missions?
-e Yes but “it depends”
-°o 67% Missions viewed as a significant concern
-mu Ukraine effect - E&E region prioritizes heavily
-m_ EI Salvador, Indonesia, Iraq, Libya, Mali and the Philippines
-o 33% Missions viewed disinfo as only a general concern
-(compared to other problems)
-o For some, part of the Mission DNA (Serbia, Iraq, U
-Zimbabwe)
+| Is Disinformation a Problem in our Missions? ● Yes but “it depends” ○ 67% Missions viewed as a significant concern ■ Ukraine effect - E&E region prioritizes heavily ■ El Salvador, Indonesia, Iraq, Libya, Mali and the Philippines ○ 33% Missions viewed disinfo as only a general concern (compared to other problems) ○ For some, part of the Mission DNA (Serbia, Iraq, Ukraine, Zimbabwe) |  |  |
+| --- | --- | --- |
+|  | Is Disinformation a Problem in our Missions? |  |
+|  | ● Yes but “it depends” ○ 67% Missions viewed as a significant concern ■ Ukraine effect - E&E region prioritizes heavily ■ El Salvador, Indonesia, Iraq, Libya, Mali and the Philippines ○ 33% Missions viewed disinfo as only a general concern (compared to other problems) ○ For some, part of the Mission DNA (Serbia, Iraq, Ukraine, Zimbabwe) |  |
+|  |  | ine, |
+
+[Table 1 as CSV](../tables/batch-2-092-1.csv)
 
 [page 14]
 Is Disinformation a Problem in our Missions?
@@ -305,20 +303,12 @@ Is Disinformation a Problem in our Missions?
 ● Context is Everything for Threats and Response
 
 [page 15]
-Programming
-●   Over 71 programs working in 38 countries and 3
-    regional missions on information integrity;
-    majority integrated
+| Programming ● Over 71 programs working in 38 countries and 3 regional missions on information integrity; majority integrated ● Most Missions want technical support to design new or alter existing programming. ● Funding and programming is very uneven across missions/regions; heavily dependent on DRG budgets (except health) ● All are interested in practical tools, information on effective approaches. |  |  |
+| --- | --- | --- |
+|  |  | Programming |
+|  | ● Over 71 programs working in 38 countries and 3 regional missions on information integrity; majority integrated ● Most Missions want technical support to design new or alter existing programming. ● Funding and programming is very uneven across missions/regions; heavily dependent on DRG budgets (except health) ● All are interested in practical tools, information on effective approaches. |  |
 
-●   Most Missions want technical support to design
-    new or alter existing programming.
-
-●   Funding and programming is very uneven across
-    missions/regions; heavily dependent on DRG
-    budgets (except health)
-
-●   All are interested in practical tools, information
-    on effective approaches.
+[Table 2 as CSV](../tables/batch-2-092-2.csv)
 
 [page 16]
 Some programmatic successes
@@ -336,30 +326,11 @@ Afghanistan: BBC Media Action Women-led radio stations to train female
 journalists and USIP to provide Afghans with independent source of media
 
 [page 17]
-Kaleidoscope of Approaches
-    IGNITE TALKS: Information Resilience Learning Retreat, January 31, 2023
+| Kaleidoscope of Approaches IGNITE TALKS: Information Resilience Learning Retreat, January 31, 2023 ▪ Zinc Network, USAID Information Integrity Program in ▪ Carnegie Endowment for International Peace, The Georgia Best Way for Researchers to Overcome Problems ▪ Internews, Rooted in Trust, COVID-19 and Health and Challenges Of MDM Misinformation ▪ NDI, How NDI Developed a Regional Approach to ▪ Notre Dame, Department of Computer Science and Combating Information Disorder Trends in Eurasia Engineering, Promoting Media Literacy in Indonesia ▪ BBC Media Action, Inoculation Theory and approaches to ▪ IFES, The Chain of Harm Framework for MDM Building Resilience to MDM ▪ ICFJ, Jan8 x Jan 6 - Brazil and U.S. ▪ Article 19, Overview of research on state-aligned ▪ Alliance for Securing Democracy, The information operations and AI Disinformation Laundromat: How can we deploy ▪ DT Institute, Approaches to Countering Foreign Disinformation Narratives and Promoting Positive Attitudes digital forensic techniques to detect mirror, proxy, Towards Democracy and Democratic Values: and other malicious news sites ▪ University of Maryland, When the Nerds Go Marching In: ▪ RNW Media, Mali and RNW Media approaches to Opportunities and Challenges for Academics to Address supporting community driven information resilience MDM ▪ IREX, Learn to Discern – Reflections and Lessons ▪ National Endowment for Democracy, Lessons from Civil Society in Countering Authoritarian Disinformation ▪ Meedan, Messaging Spaces as the Final Frontier for ▪ MDM |  |  |
+| --- | --- | --- |
+| ▪ ▪ Zinc Network, USAID Information Integrity Program in Georgia ▪ Internews, Rooted in Trust, COVID-19 and Health Misinformation ▪ ▪ Notre Dame, Department of Computer Science and Engineering, Promoting Media Literacy in Indonesia ▪ BBC Media Action, Inoculation Theory and approaches to ▪ Building Resilience to MDM ▪ ▪ Article 19, Overview of research on state-aligned ▪ information operations and AI ▪ DT Institute, Approaches to Countering Foreign Disinformation Narratives and Promoting Positive Attitudes Towards Democracy and Democratic Values: ▪ University of Maryland, When the Nerds Go Marching In: ▪ Opportunities and Challenges for Academics to Address MDM ▪ ▪ National Endowment for Democracy, Lessons from Civil Society in Countering Authoritarian Disinformation ▪ ▪ | ▪ ▪ ▪ ▪ ▪ s ▪ ▪ ▪ | Carnegie Endowment for International Peace, The Best Way for Researchers to Overcome Problems and Challenges Of MDM NDI, How NDI Developed a Regional Approach to Combating Information Disorder Trends in Eurasia IFES, The Chain of Harm Framework for MDM ICFJ, Jan8 x Jan 6 - Brazil and U.S. Alliance for Securing Democracy, The Disinformation Laundromat: How can we deploy digital forensic techniques to detect mirror, proxy, and other malicious news sites RNW Media, Mali and RNW Media approaches to supporting community driven information resilience IREX, Learn to Discern – Reflections and Lessons Meedan, Messaging Spaces as the Final Frontier for MDM |
 
-▪   Zinc Network, USAID Information Integrity Program in         ▪   Carnegie Endowment for International Peace, The
-    Georgia                                                          Best Way for Researchers to Overcome Problems
-▪   Internews, Rooted in Trust, COVID-19 and Health                  and Challenges Of MDM
-    Misinformation                                               ▪   NDI, How NDI Developed a Regional Approach to
-▪   Notre Dame, Department of Computer Science and
-    Engineering, Promoting Media Literacy in Indonesia               Combating Information Disorder Trends in Eurasia
-▪   BBC Media Action, Inoculation Theory and approaches to       ▪   IFES, The Chain of Harm Framework for MDM
-    Building Resilience to MDM                                   ▪   ICFJ, Jan8 x Jan 6 - Brazil and U.S.
-▪   Article 19, Overview of research on state-aligned            ▪   Alliance for Securing Democracy, The
-    information operations and AI
-▪   DT Institute, Approaches to Countering Foreign                   Disinformation Laundromat: How can we deploy
-    Disinformation Narratives and Promoting Positive Attitudes       digital forensic techniques to detect mirror, proxy,
-    Towards Democracy and Democratic Values:                         and other malicious news sites
-▪   University of Maryland, When the Nerds Go Marching In:       ▪   RNW Media, Mali and RNW Media approaches to
-    Opportunities and Challenges for Academics to Address
-                                                                     supporting community driven information resilience
-    MDM
-▪   National Endowment for Democracy, Lessons from Civil         ▪   IREX, Learn to Discern – Reflections and Lessons
-▪
-    Society in Countering Authoritarian Disinformation           ▪   Meedan, Messaging Spaces as the Final Frontier for
-                                                                     MDM
+[Table 3 as CSV](../tables/batch-2-092-3.csv)
 
 [page 18]
 + DOCS are critical and needed. DOCs coordinate closely with Embassy,
@@ -393,20 +364,12 @@ Operational Risk and Reputation
    investigation is needed
 
 [page 20]
-External Engagement
-e Inter-agency
-© Cooperation and coordination differs widely
-o DOCS work closely with Public Affairs in particular
-o GEC training/ research is underutilized and most missions have
-little awareness of what GEC offers
-e Big Tech
-o Some (Bangladesh, Philippines, Ukraine, Moldova, El Salvador)
-have exciting and dynamic partnerships with regional/ local Big
-Tech offices
-o Allinterested in engagement with tech companies and social
-media platforms; seeking a coordinated approach for pursuing
-these partnerships
-e Donor Coordination
+| External Engagement ● Inter-agency ○ Cooperation and coordination differs widely ○ DOCS work closely with Public Affairs in particular ○ GEC training/ research is underutilized and most missions have little awareness of what GEC offers ● Big Tech ○ Some (Bangladesh, Philippines, Ukraine, Moldova, El Salvador) have exciting and dynamic partnerships with regional/ local Big Tech offices ○ All interested in engagement with tech companies and social media platforms; seeking a coordinated approach for pursuing these partnerships ● Donor Coordination |  |
+| --- | --- |
+|  | External Engagement |
+| ● Inter-agency ○ Cooperation and coordination differs widely ○ DOCS work closely with Public Affairs in particular ○ GEC training/ research is underutilized and most missions have little awareness of what GEC offers ● Big Tech ○ Some (Bangladesh, Philippines, Ukraine, Moldova, El Salvador) have exciting and dynamic partnerships with regional/ local Big Tech offices ○ All interested in engagement with tech companies and social media platforms; seeking a coordinated approach for pursuing these partnerships ● Donor Coordination |  |
+
+[Table 4 as CSV](../tables/batch-2-092-4.csv)
 
 [page 21]
 USAID Information Resilience Framework Disinformation Primer Update planned
@@ -429,16 +392,12 @@ Research, trends analysis, relevant easy to DRI Information Integrity Learning R
 read reports on disinfo threats with GEC to improve actionable research
 
 [page 22]
-Final Reflections
-e “Yes/And” Problem: Threat Actor Aware & Neutral is needed
-e Metrics: What is our goal & how do we know we are achieving it?
-e Need field-applicable media analytics and crisis comms/ PR support
-e Guidance on what social media to use and how to mount better social media
-campaigns
-e Peer to peer support is needed; more regional convening/engagement
-e Mission- Driven is key and requires more TA resources
-e Unearmarked, flexible funding is important to support wider info
-and also be responsive if an info integrity issues emerge in a
+| Final Reflections |  |  |
+| --- | --- | --- |
+| ● “Yes/And” Problem: Threat Actor Aware & Neutral is needed ● Metrics: What is our goal & how do we know we are achieving it? ● Need field-applicable media analytics and crisis comms/ PR support ● Guidance on what social media to use and how to mount better social media campaigns ● Peer to peer support is needed; more regional convening/engagement ● Mission- Driven is key and requires more TA resources ● Unearmarked, flexible funding is important to support wider information ecosystem and also be responsive if an info integrity issues emerge in a new sector. |  |  |
+|  | ation ecos ector. | ystem |
+
+[Table 5 as CSV](../tables/batch-2-092-5.csv)
 
 [page 23]
 Next Steps
@@ -637,51 +596,47 @@ Ignite Talks
 Internal USAID Only - For Discussion Purposes
 Tab 3
 
-        Information Resilience Council Preliminary Discussion Document to Address MDM
+Information Resilience Council Preliminary Discussion Document to Address MDM
 
-    EXECUTIVE SUMMARY
+EXECUTIVE SUMMARY
 
-    With misinformation, disinformation, and malinformation (MDM) becoming more ubiquitous,
-    USAID leadership has tasked the Information Resilience Council Working Group with
-    developing an agency-wide approach to address this growing threat quickly and nimbly. Clearly
-    delivering our message and telling our story gets us ahead of the false narratives and
-    misleading stories that tarnish the Agency’s reputation. To achieve this and related MDM core
-    functions for USAID, the Information Resilience Council Working Group recommends a strategic
-    approach that elevates communications, is informed by data and analytics, and provides
-    learning opportunities for staff.
+With misinformation, disinformation, and malinformation (MDM) becoming more ubiquitous,
 
-    Based on our initial presentation to Deputy Administrator CoLPAleman, below are preliminary
-    budget requests for DC-based staff and resources to respond immediately to MDM. Obtaining
-    some resources sooner also responds to DA Coleman’s principal concern with our nascent
-    MDM efforts - the imperative to speed up USAID response capacity now.
+USAID leadership has tasked the Information Resilience Council Working Group with
 
-        Description                                                               Amount
+developing an agency-wide approach to address this growing threat quickly and nimbly.Clearly
 
-        LPA-led global public opinion polling to understand USAID’s               $3 million
-        reputation vis-a-vis malign actors (to begin and repeat annually)
-        (PROG)
+delivering our message and telling our story gets us ahead of the false narratives and
 
-        LPA-led reputation management and crisis communications staffing          $4 million
-        (contract mechanism that hires three permanent, full-time
-        communications professionals in LPA to help identify MDM trends,
-        execute corporate campaigns, and manage additional surge capacity
-        staff to Missions with severe MDM issues, and add additional DOCs
-        where needed) (PROG)
+misleading stories that tarnish the Agency’s reputation. To achieve this and related MDM core
 
-        LPA-led communications training for all USAID staff on addressing         $1.5 million
-        disinformation (OE)
+functions for USAID, the Information Resilience Council Working Group recommends a strategic
 
-        Travel support for senior external engagement (bilateral, multilateral,   $90,000 (OE)
-        missions, private sector, etc.) for CDDRO + direct hire staff (OE) /
-        separate from DRG or other B/IO OE requests.
+approach that elevates communications, is informed by data and analytics, and provides
 
-        Counter-MDM technology development (OE)                                   $1 million
+learning opportunities for staff.
 
-        OSINT analytics pilot (12 months) (OE)                                    $450,000
+Based on our initial presentation to Deputy Administrator CoLPAleman, below are preliminary
 
-        TOTAL                                                                     $10,040,000
+budget requests for DC-based staff and resources to respond immediately to MDM. Obtaining
 
-                                                                                                  1
+some resources sooner also responds to DA Coleman’s principal concern with our nascent
+
+MDM efforts - the imperative to speed up USAID response capacity now.
+
+| Description | Amount |
+| --- | --- |
+| LPA-led global public opinion polling to understand USAID’s reputation vis-a-vis malign actors (to begin and repeat annually) (PROG) | $3 million |
+| LPA-led reputation management and crisis communications staffing (contract mechanism that hires three permanent, full-time communications professionals in LPA to help identify MDM trends, execute corporate campaigns, and manage additional surge capacity staff to Missions with severe MDM issues, and add additional DOCs where needed) (PROG) | $4 million |
+| LPA-led communications training for all USAID staff on addressing disinformation (OE) | $1.5 million |
+| Travel support for senior external engagement (bilateral, multilateral, missions, private sector, etc.) for CDDRO + direct hire staff (OE) / separate from DRG or other B/IO OE requests. | $90,000 (OE) |
+| Counter-MDM technology development (OE) | $1 million |
+| OSINT analytics pilot (12 months) (OE) | $450,000 |
+| TOTAL | $10,040,000 |
+
+[Table 6 as CSV](../tables/batch-2-092-6.csv)
+
+1
 
 [page 31]
 Internal USAID Only - For Discussion Purposes

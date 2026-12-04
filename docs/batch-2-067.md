@@ -6,11 +6,9 @@
 - Note: Pages without a usable text layer were recognized by OCR.
 
 [page 1]
-Information Resilience Council Briefing
-
-December 6, 2022
-
-                                          1
+| Information Resilience Council Briefing December 6, 2022 1 |  |
+| --- | --- |
+|  | 1 |
 
 [page 2]
 Agenda
@@ -46,9 +44,9 @@ Mali is Russia’s Number One Target for Disinformation in Africa
                                                                                             4
 
 [page 5]
-The Current State of Communications at Missions
-
-                                                  5
+| The Current State of Communications at Missions 5 |  |
+| --- | --- |
+|  | 5 |
 
 [page 6]
 Communication Needs at Mission Outweigh Agency Capacity
@@ -73,21 +71,13 @@ DOC Responsibilities
                                                              6
 
 [page 7]
-Funding Needs for Communications Surpass Mission Allocations
+| Funding Needs for Communications Surpass Mission Allocations Convince Mission Directors on the importance of budget for DOCs and continuous training. In the last few years, we went from no social media to Facebook, Twitter, Instagram, video production and each of them has so many changes on (a) monthly basis. It's hard to catch up when there are so many other things. DOCs reported that 59% of Missions have a communications budget of $25,000 or less 7 |  |  |  |
+| --- | --- | --- | --- |
+|  | Funding Needs for Com | munications Surpass Mission Allocations |  |
+|  |  | Convince Mission Directors on the importance of budget for DOCs and continuous training. In the last few years, we went from no social media to Facebook, Twitter, Instagram, video production and each of them has so many changes on (a) monthly basis. It's hard to catch up when there are so many other things. 7 |  |
+|  |  |  | 7 |
 
-                                        Convince Mission Directors on the
-                                      importance of budget for DOCs and
-                                     continuous training. In the last few years,
-                                     we went from no social media to Facebook,
-                                       Twitter, Instagram, video production and
-                                       each of them has so many changes on (a)
-                                       monthly basis. It's hard to catch up when
-DOCs reported that 59% of Missions
-                                           there are so many other things.
-have a communications budget of
-         $25,000 or less
-
-                                                                                   7
+[Table 3 as CSV](../tables/batch-2-067-3.csv)
 
 [page 8]
 Communications Is Not Prioritized as a Core Function
@@ -119,20 +109,12 @@ Structure at USAID
                                                                 9
 
 [page 10]
-Increase Communications Capacity at Missions
-•    Establish a precedent for a minimum of four DOCs at Missions.
-      – Hire qualified comms specialists to fill distinct roles at each Mission
+| Increase Communications Capacity at Missions • Establish a precedent for a minimum of four DOCs at Missions. – Hire qualified comms specialists to fill distinct roles at each Mission • Professionalize communications roles by creating an official backstop. • Establish Regional Mission hubs for MDM monitoring and reputation management. – Expert communications teams specializing in threat monitoring, alliance building, and implementing reputation-building campaigns • Conduct global public perception polling to understand USAID’s reputation vis-à-vis malign actors. 10 |  |  |
+| --- | --- | --- |
+|  | • Establish a precedent for a minimum of four DOCs at Missions. – Hire qualified comms specialists to fill distinct roles at each Mission • Professionalize communications roles by creating an official backstop. • Establish Regional Mission hubs for MDM monitoring and reputation management. – Expert communications teams specializing in threat monitoring, alliance building, and implementing reputation-building campaigns • Conduct global public perception polling to understand USAID’s reputation vis-à-vis malign actors. |  |
+|  |  | 10 |
 
-• Professionalize communications roles by creating an official backstop.
-
-•    Establish Regional Mission hubs for MDM monitoring and reputation
-     management.
-      – Expert communications teams specializing in threat monitoring, alliance
-         building, and implementing reputation-building campaigns
-
-•    Conduct global public perception polling to understand USAID’s
-     reputation vis-à-vis malign actors.
-                                                                                  10
+[Table 4 as CSV](../tables/batch-2-067-4.csv)
 
 [page 11]
 Fill-in Funding Gaps for Communications Activities at Missions
@@ -211,26 +193,17 @@ drought « aS
 \(Z% crisis. % x
 
 [page 16]
-Information Resilience Council Briefing:
-Programming Working Group
-
-                                           16
+| Information Resilience Council Briefing: Programming Working Group 16 |  |
+| --- | --- |
+|  | 16 |
 
 [page 17]
-Programs: Context and Emerging Themes
-1.   Every Mission is dealing with Disinformation - Fast-moving, fluid problem requires
-     Mission-level and led responses.
-     a. State backed, state sponsored AND Non-state
-     b. Challenge is taking a do-no-harm approach
+| Programs: Context and Emerging Themes 1. Every Mission is dealing with Disinformation - Fast-moving, fluid problem requires Mission-level and led responses. a. State backed, state sponsored AND Non-state b. Challenge is taking a do-no-harm approach 1. “Christmas Tree” Approach - All ornaments and few trees (i.e. strategy) 1. A Few Common Myths: b. Its new. c. It is solvable (versus manageable!) d. Disinformation is just a social media problem. 17 |  |  |
+| --- | --- | --- |
+|  | 1. Every Mission is dealing with Disinformation - Fast-moving, fluid problem requires Mission-level and led responses. a. State backed, state sponsored AND Non-state b. Challenge is taking a do-no-harm approach 1. “Christmas Tree” Approach - All ornaments and few trees (i.e. strategy) 1. A Few Common Myths: b. Its new. c. It is solvable (versus manageable!) d. Disinformation is just a social media problem. |  |
+|  |  | 17 |
 
-1.   “Christmas Tree” Approach -
-     All ornaments and few trees (i.e. strategy)
-
-1.   A Few Common Myths:
-     b. Its new.
-     c. It is solvable (versus manageable!)
-     d. Disinformation is just a social media problem.
-                                                                                          17
+[Table 6 as CSV](../tables/batch-2-067-6.csv)
 
 [page 18]
 Programming: Current Efforts
@@ -242,20 +215,17 @@ Moldova and Indonesia
 ¢ Systemic vs. Issue-Specific approaches (such as elections, Covid)
 
 [page 19]
-no "“@~ & “en ne
-INFORMATION INTEGRITY
-COALITION COMMUNICATIONS HUB INVESTIGATIONS DESIGN SPRINTS
-Supporting a coalition of A mechanism to help Ongoing mapping of actors A co-creation process to
-13 civic organizations to partners increase the reach spreading disinformation to bring stakeholders together
-respond to disinformation and impact of their work, and identify their partners, arounda disinformation
-challenges strategically to build their capacity funders and supporters challenge and ideate solutions
-SS
-@BUSAID ZN BSorx ————
+| Georgia Information Integrity Program 19 |  |  |
+| --- | --- | --- |
+|  | 19 |  |
+|  |  | 19 |
+
+[Table 7 as CSV](../tables/batch-2-067-7.csv)
 
 [page 20]
-Indonesia: Advancing Media Literacy to New Digital Arrivals
-
-                                                              20
+| Indonesia: Advancing Media Literacy to New Digital Arrivals 20 |  |
+| --- | --- |
+|  | 20 |
 
 [page 21]
 Programming: Recommended Next Steps & Needs
@@ -275,10 +245,9 @@ communications and security efforts - pending funding)
 6. Explore MDM Support Mechanism (pending FY 23+ funding)
 
 [page 22]
-Information Resilience Council Briefing:
-Operational Risk Working Group
-
-                                           22
+| Information Resilience Council Briefing: Operational Risk Working Group 22 |  |
+| --- | --- |
+|  | 22 |
 
 [page 23]
 Operational Risk
@@ -316,28 +285,17 @@ Operational Risk (Cont)
                                                                           24
 
 [page 25]
-Information Resilience Council Briefing:
-External Engagement Working Group
-
-                                           25
+| Information Resilience Council Briefing: External Engagement Working Group 25 |  |
+| --- | --- |
+|  | 25 |
 
 [page 26]
-External Engagement
-1.   Context and purpose: expand and build on Agency external engagement on information
-     integrity and resilience.
+| External Engagement 1. Context and purpose: expand and build on Agency external engagement on information integrity and resilience. 1. Current Efforts: a. Interagency engagement at senior and working levels (State, DOD, NSC) b. implementing and local partner community c. multilateral and bilateral engagements (nascent) d. Tech and private sector engagement 1. Next Steps: b. Interagency: IIR IPC + other senior level engagements coming up! c. Expand bilateral and multilateral engagement through S4D and other mechanisms d. Prioritize and expand engagement with tech companies with focus on concrete asks e. Host MDM conference in Spring (AFTER S4D2) 26 |  |  |
+| --- | --- | --- |
+|  | 1. Context and purpose: expand and build on Agency external engagement on information integrity and resilience. 1. Current Efforts: a. Interagency engagement at senior and working levels (State, DOD, NSC) b. implementing and local partner community c. multilateral and bilateral engagements (nascent) d. Tech and private sector engagement 1. Next Steps: b. Interagency: IIR IPC + other senior level engagements coming up! c. Expand bilateral and multilateral engagement through S4D and other mechanisms d. Prioritize and expand engagement with tech companies with focus on concrete asks e. Host MDM conference in Spring (AFTER S4D2) 26 |  |
+|  |  | 26 |
 
-1.   Current Efforts:
-      a. Interagency engagement at senior and working levels (State, DOD, NSC)
-      b. implementing and local partner community
-      c. multilateral and bilateral engagements (nascent)
-      d. Tech and private sector engagement
-
-1.   Next Steps:
-      b. Interagency: IIR IPC + other senior level engagements coming up!
-      c. Expand bilateral and multilateral engagement through S4D and other mechanisms
-      d. Prioritize and expand engagement with tech companies with focus on concrete asks
-      e. Host MDM conference in Spring (AFTER S4D2)
-                                                                                            26
+[Table 11 as CSV](../tables/batch-2-067-11.csv)
 
 [page 27]
 | 1

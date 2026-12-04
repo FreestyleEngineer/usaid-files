@@ -6,11 +6,9 @@
 - Note: Pages without a usable text layer were recognized by OCR.
 
 [page 1]
-IRC: Kenya Food Security Digital Ad Pilot and Beyond
-
-February 1, 2022
-
-                                                       1
+| IRC: Kenya Food Security Digital Ad Pilot and Beyond February 1, 2022 1 |  |
+| --- | --- |
+|  | 1 |
 
 [page 2]
 Agenda
@@ -25,20 +23,12 @@ Agenda
                                                         2
 
 [page 3]
-Kenya Digital Ad Pilot Overview
+| Kenya Digital Ad Pilot Overview Primary Goal • Launch and test a digital ad campaign to raise awareness of USAID's water, food security, and nutrition in Kenya and improve public perception of U.S. assistance to Kenya. Secondary Goal • Build USAID reputation through a positive, fact-based campaign so Kenyans will be more aware of USAID programming and more resilient against mis/dis/mal-information. Budget and Timeline • December 2- January 23 • Total budget: $50,000 3 |  |  |
+| --- | --- | --- |
+|  | Primary Goal • Launch and test a digital ad campaign to raise awareness of USAID's water, food security, and nutrition in Kenya and improve public perception of U.S. assistance to Kenya. Secondary Goal • Build USAID reputation through a positive, fact-based campaign so Kenyans will be more aware of USAID programming and more resilient against mis/dis/mal-information. Budget and Timeline • December 2- January 23 • Total budget: $50,000 |  |
+|  |  | 3 |
 
-Primary Goal
- •   Launch and test a digital ad campaign to raise awareness of USAID's water, food
-     security, and nutrition in Kenya and improve public perception of U.S. assistance to
-     Kenya.
-Secondary Goal
- •   Build USAID reputation through a positive, fact-based campaign so Kenyans will be
-     more aware of USAID programming and more resilient against mis/dis/mal-information.
-Budget and Timeline
- •   December 2- January 23
- •   Total budget: $50,000
-
-                                                                                            3
+[Table 2 as CSV](../tables/batch-2-138-2.csv)
 
 [page 4]
 fox,
@@ -66,11 +56,13 @@ ONE week worth of Facebook ads reached more users
                                                     5
 
 [page 6]
-ONE week worth of Facebook ads earned 775% more engagement
-                   than an entire year’s worth of organic content in 2021*
+|  | ONE week worth of Facebook ads earned 775% more engagement than an entire year’s worth of organic content in 2021* * From January 2022, organic post engagement metrics were no longer provided for free by Meta 6 |  |
+| --- | --- | --- |
+|  | * From January 2022, organic post engagement metrics were no longer provided for free by Meta |  |
+| * From January 2022, organic post engagement metrics were no longer provided for free by Meta | * From January 2022, organic post engagement metrics were no longer provided for free by Meta |  |
+|  |  | 6 |
 
-*
-    From January 2022, organic post engagement metrics were no longer provided for free by Meta   6
+[Table 3 as CSV](../tables/batch-2-138-3.csv)
 
 [page 7]
 USAID Online Sentiment
@@ -126,8 +118,9 @@ Only 12% of Kenyans rely on social media as their primary source for news
 and information
 
 [page 10]
-~~ Impacts for USAID
-@usaip
+| Impacts for USAID 10 |  |
+| --- | --- |
+|  | 10 |
 
 [page 11]
 Broader Agency Implications
@@ -143,5 +136,6 @@ Broader Agency Implications
                                                                                   11
 
 [page 12]
-~~ Thank You.
-@usaip
+| Thank You. 12 |  |
+| --- | --- |
+|  | 12 |

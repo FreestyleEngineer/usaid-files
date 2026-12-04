@@ -8,134 +8,161 @@
 Possible Q&A for 2/1/23 Kenya Ad Pilot and Strat Comms IRC WG Presentation
 
 Q. What is the budget’s DOCs have a missions for comms?
-   A. More than half of MIssions report having less than $25K to for communications.
-          a. Answer is ad hoc, it depends on Mission will and leadership to get a greater
-              budget, it is not standard. Some Missions may have a reasonable amoung and
-              some have zero.
+A. More than half of MIssions report having less than $25K to for communications.
+| a | . | Answer is ad hoc, it depends on Mission will and leadership to get a greater |
+| --- | --- | --- |
+|  |  | budget, it is not standard. Some Missions may have a reasonable amoung and |
+|  |  | some have zero. |
 
 Q. What is the budget breakdown for the Kenya digital ad pilot?
-   B. Total campaign budget was $50,000
-          ○ Digital ad buy: $20,000
-          ○ Research, social listening, etc. made up the remaining $30,000
-          ○ Campaign repurposed existing creative assets
+B. Total campaign budget was $50,000
+| ○ | Digital ad buy: $20,000 |
+| --- | --- |
+| ○ | Research, social listening, etc. made up the remaining $30,000 |
+| ○ | Campaign repurposed existing creative assets |
 
 Q. Why no influencers?
-   A. The campaign design included influencers outreach, but because of the time of year
-      (holiday season), we were unable to make those connections. Therefore, we just
-      increased the ad buys.
+| A. | The campaign design included influencers outreach, but because of the time of year |
+| --- | --- |
+|  | (holiday season), we were unable to make those connections. Therefore, we just |
+|  | increased the ad buys. |
 
 Q. What happened with WhatsApp?
-   A. We did send some of the ads through the whatsapp groups that we have, but we do not
-      have a way of measuring that. Using whatsapp will require a different strategy. Not
-      possible to measure due to end-to-end encryption.
+| A. | We did send some of the ads through the whatsapp groups that we have, but we do not |
+| --- | --- |
+|  | have a way of measuring that. Using whatsapp will require a different strategy. Not |
+|  | possible to measure due to end-to-end encryption. |
 
 Q. Why Facebook? Doesn’t it reach an older demographic?
-   A. Facebook is still the #1 social media platform in Kenya.
+
+A. Facebook is still the #1 social media platform in Kenya.
 
 Q. What did the survey demographics look like?
-   A. The online sample skewed younger, more male, more educated, and more urban than
-      the national average. This is in line with the expected discrepancy of the online
-      population.
+
+A. The online sample skewed younger, more male, more educated, and more urban than
+
+the national average. This is in line with the expected discrepancy of the online
+
+population.
 
 Q. Why aren’t we already doing this?
-   A. We are and have in many places, but DOCs want to do more of this, but Missions need
-      to make this a priority. DOCs understand that maintaining a steady drumbeat of
+
+| A. | We are and have in many places, but DOCs want to do more of this, but Missions need |
+| --- | --- |
+|  | to make this a priority. DOCs understand that maintaining a steady drumbeat of |
 
 [page 2]
 reputational campaigns to get ahead of the narrative is more effective than one-off,
-       short-term campaigns, but the realities on the ground prevent them from doing so.
 
-       Social media algorithms and what kind of content social media platforms prioritize are
-       constantly changing - we need to free DOCs up to learn about this environment in their
-       own countries combined with the LPA courses we give them.
+short-term campaigns, but the realities on the ground prevent them from doing so.
+
+Social media algorithms and what kind of content social media platforms prioritize are
+
+constantly changing - we need to free DOCs up to learn about this environment in their
+
+own countries combined with the LPA courses we give them.
 
 Q. Based on the results and lessons learned, what would you have done differently?
-   A. Run baseline measurement with the same or greater sample size as baseline setting.
+A. Run baseline measurement with the same or greater sample size as baseline setting.
 
-       Run research post campaign turnoff.
+Run research post campaign turnoff.
 
-       Limit attrition between the baseline and endline sample size - this campaign expected to
-       have a 25% attrition rate. It ended up being closer to 40%, likely because there was not
-       enough time between baseline and endline surveys.
+Limit attrition between the baseline and endline sample size - this campaign expected to
+have a 25% attrition rate. It ended up being closer to 40%, likely because there was not
+enough time between baseline and endline surveys.
 
 Q. How much would the IDIQ cost? Do we have the funding needed to do this?
-   A. We’re still in the market research phase - if you’re interested we can research price
-      proposals. do not know how much this would cost We’ve only had one discovery
-      meeting with the vendor, but we can certainly get more information on how much a
-      contract like this could cost.
+A. We’re still in the market research phase - if you’re interested we can research price
+proposals. do not know how much this would cost We’ve only had one discovery
+meeting with the vendor, but we can certainly get more information on how much a
+contract like this could cost.
 
-       In December, this team submitted a funding request with preliminary asks to address the
-       communications recommendations we presented to you at our last meeting. This was
-       done before we met with potential campaign vendors so we did not include this ask with
-       our funding request.
+In December, this team submitted a funding request with preliminary asks to address the
+communications recommendations we presented to you at our last meeting. This was
+done before we met with potential campaign vendors so we did not include this ask with
+our funding request.
 
-       We put a $2 million and we can potentially try this in a few countries to make sure it is
-       the right option to use at USAID to scale this capability.
+We put a $2 million and we can potentially try this in a few countries to make sure it is
+the right option to use at USAID to scale this capability.
 
-       Notes from Two Six Technologies discussion
+Notes from Two Six Technologies discussion
 
 Q. What are the toplines from the MENA campaign(s)?
-   A. This was a 2-month regional awareness raising campaign across Egypt, Jordan,
-      Lebanon, Morocco, and West Bank and Gaza focused on showing the impact of USAID
-      projects on everyday lives of individuals and highlighting their successes.
+| A. | This was a 2-month regional awareness raising campaign across Egypt, Jordan, |
+| --- | --- |
+|  | Lebanon, Morocco, and West Bank and Gaza focused on showing the impact of USAID |
+|  | projects on everyday lives of individuals and highlighting their successes. |
 
-       The campaign reached 15.8 million people on Facebook.
-       Audience growth: 85,000 new followers across five Facebook mission pages
-       Interaction: 3.3 million people interacted with Facebook content
-       Engagement: 2.92% average engagement rate on Facebook
-       Posts viewed: 141 million
-       Number of video views: 4.4 million
+| The campaign reached 15.8 million people on Facebook. |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- |
+| Audience growth: |  |  |  | 85,000 new followers across five Facebook mission pages |  |
+| Interaction | : 3.3 million people interacted with Facebook content |  |  |  |  |
+| Engagement |  | : 2.92% average engagement rate on Facebook |  |  |  |
+| Posts viewed: |  |  | 141 million |  |  |
+| Number of video views |  |  |  |  | : 4.4 million |
+
+[Table 7 as CSV](../tables/batch-2-172-7.csv)
 
 Q. LPA involvement in the Kenya pilot?
-   A. We were involved in helping to find a mission and connect Vera and DA Coleman with a
-      missions that had the bandwidth and ability to run this campaign. We stepped away
-      once it went into contracting and campaign design, as Kenya mission has the local
-      expertise and context to appropriately set up and run the campaign.
+| A. | We were involved in helping to find a mission and connect Vera and DA Coleman with a |
+| --- | --- |
+|  | missions that had the bandwidth and ability to run this campaign. We stepped awa |
+|  | once it went into contracting and campaign design, as Kenya mission has the local |
+|  | expertise and context to appropriately set up and run the campaign. |
 
 [page 3]
 Q: Why should the campaign run for longer?
-         A. Anecdotal evidence on experience running campaigns targeting behavior change
-            and public perception (worked on some of VA’s mental health and Suicide
-            prevention work)
-         B. Here's a study about how repetition affects truth perception. They found that the
-            largest increases in truth perception happened the first few times you hear a
-            message (i.e. between 1st and 2nd, 2nd and 3rd), but there's still increase with
-            frequency up to 9 times.
-
-                 00301-5
-            C.
-
-            D. The other key context that brings up is the frequency of anti-US/USAID
-               messaging people may have heard before that, and if that's a high number,
-               people will have a high truth perception of it
+| A. | Anecdotal evidence on experience running campaigns targeting behavior change |
+| --- | --- |
+|  | and public perception (worked on some of VA’s mental health and Suicide |
+|  | prevention work) |
+| B. | Here's a study about how repetition affects truth perception. They found that the |
+|  | largest increases in truth perception happened the first few times you hear a |
+|  | message (i.e. between 1st and 2nd, 2nd and 3rd), but there's still increase with |
+|  | frequency up to 9 times. |
+|  | 00301-5 |
+| C. |  |
+| D. | The other key context that brings up is the frequency of anti-US/USAID |
+|  | messaging people may have heard before that, and if that's a high number, |
+|  | people will have a high truth perception of it |
 
 Notes from Dec 6 meeting
 
 Did it make people more aware of USAID?
 
-                           Possible Q&A for 12/6/22 IRC Presentation
+Possible Q&A for 12/6/22 IRC Presentation
 
 SLIDE 10:
 
 Q. Are we using Capacity correctly?
-   A. We see capacity as long-term capacity of USAID to do communications and
-       outreach work effectively, not short-term skills building.
+
+A. We see capacity as long-term capacity of USAID to do communications and
+
+outreach work effectively, not short-term skills building.
 
 Q. What do you mean by qualified comms specialists to fill distinct roles at each Mission? What
+
 would that look like?
-   A. Director, Deputy, Social media/traditional media specialist or a creative director,
-       writer, etc.
+
+A. Director, Deputy, Social media/traditional media specialist or a creative director,
+
+writer, etc.
 
 Q. Why can’t the regional hubs be in Washington with the regional Bureaus?
-   A. They need to be closer to the Missions they support, they can monitor effectively,
-      deploy quickly, and understand the local and cultural context.
+
+A. They need to be closer to the Missions they support, they can monitor effectively,
+
+deploy quickly, and understand the local and cultural context.
 
 SLIDE 11:
 
 Q. Where did the 1-3 % estimate come from?
-   A. Justification from the Policy Paper in 2022:
-   B. To counter “the ideological threats that emanate from radical Islamist groups and
-      competitor nations,” the NSS calls for direct and coherent communications
+
+A. Justification from the Policy Paper in 2022:
+
+B. To counter “the ideological threats that emanate from radical Islamist groups and
+
+competitor nations,” the NSS calls for direct and coherent communications
 
 [page 4]
 campaigns that “advance American influence” and “expose adversary

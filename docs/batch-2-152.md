@@ -6,51 +6,71 @@
 - Note: Pages without a usable text layer were recognized by OCR.
 
 [page 1]
-AA Schiffer’s Participation in an internal USAID webinar on:
-   “Building Resilience Against Disinformation as Foreign Malign
-                           Influence (FMI):
-                      Focus on E&E and Asia”
-                      March 27, 10-11:00 a.m.
-                             Link to Zoom
+|  | AA Schiffer’s Participation in an internal USAID webinar on: |
+| --- | --- |
+| “ | Building Resilience Against Disinformation as Foreign Malign |
+
+Influence (FMI):
+Focus on E&E and Asia”
+March 27, 10-11:00 a.m.
+Link to Zoom
 
 Context:
+
 This meeting is an internal webinar to (1) explore the nature of the
+
 disinformation environment in E&E and Asia, including the primary
+
 instigators, the strategies they utilize, and the impact and (2) detail USAID
+
 approaches to addressing disinformation in both regions and beyond. It is
+
 done in partnership by E&E with the Asia Bureau and the Information
+
 Resilience Council in the Democracy, Human Rights, and Governance Center.
+
 This is the second Agency webinar organized by E&E with key AID/W
+
 stakeholders to explore elements of FMI in the countries where USAID works.
+
 The first such webinar was in November 2022 with ACTF and the Africa
+
 Bureau on FMI and corruption. During these FMI webinars, E&E also shares
+
 analysis from its new Malign Influence Resilience Index (MIRI).
 
 Desired Outcomes:
-  ● Explore the nature, including similarities and differences, of the
-     disinformation environment in E&E and Asia, including the actors,
-     behaviors, and impact.
-  ● Share with webinar participants from AID/W and the Missions, best
-     practices on addressing efforts to address disinformation. E&E, Asia
-     Bureau, and the Chair of the Information Resilience Council (IRC)
-     convey lessons and best practices that could be applied in settings
-     where USAID operates.
+
+● Explore the nature, including similarities and differences, of the
+
+disinformation environment in E&E and Asia, including the actors,
+
+behaviors, and impact.
+
+● Share with webinar participants from AID/W and the Missions, best
+
+practices on addressing efforts to address disinformation. E&E, Asia
+
+Bureau, and the Chair of the Information Resilience Council (IRC)
+
+convey lessons and best practices that could be applied in settings
+
+where USAID operates.
 
 Run-of-Show
-  ● Opening/ Welcome by USAID/Moldova’s Roman Purici, moderator (3
-     minutes)
-  ● Discussion with AA/Asia Michael Schiffer, AA/E&E Erin McKee, and DDI’s
-     Chief Digital Democracy and Rights Officer Vera Zakem the
-     disinformation landscape (10 Minutes)
-  ● Panelists’ discussion on how USAID is addressing MDM (10 minutes)
-  ● Discussion of examples of USAID innovations to address MDM (20
-     minutes)
-  ● Q&A Session (15 minutes, moderated by Roman Purici)
-  ● Wrap-up (1 minute, led by Roman Purici)
 
-Participants
+|  | ● Opening/ Welcome by USAID/Moldova’s Roman Purici, moderator (3 minutes) |
+| --- | --- |
+|  | ● Discussion with AA/Asia Michael Schiffer, AA/E&E Erin McKee, and DDI’s Chief Digital Democracy and Rights Officer Vera Zakem the disinformation landscape (10 Minutes) |
+|  | ● Panelists’ discussion on how USAID is addressing MDM (10 minutes) |
+|  | ● Discussion of examples of USAID innovations to address MDM (20 minutes) |
+|  | ● Q&A Session (15 minutes, moderated by Roman Purici) |
+|  | ● Wrap-up (1 minute, led by Roman Purici) |
+| Participants |  |
 
-                                                                            1
+[Table 2 as CSV](../tables/batch-2-152-2.csv)
+
+1
 
 [page 2]
 DRAFT
@@ -323,76 +343,107 @@ media literacy to counter disinformation.
 [page 10]
 DRAFT
 
-   ● Participants will be able to more effectively report on
-     platform content moderation failures as well as on significant
-     enforcement events such as Coordinated Inauthentic
-     Behavior (CIB) network takedowns.
-   ● A key goal of the program is to improve the overall standard
-     of reporting on mis- and disinformation issues in Southeast
-     Asia, particularly as it relates to democracy, human rights,
-     and governance.
-   ● This program is part of a broader USAID effort to build and
-     strengthen transnational networks bringing together and
-     empowering champions of more democratic, inclusive, and
-     accountable governance across Asia.
+● Participants will be able to more effectively report on
+
+platform content moderation failures as well as on significant
+
+enforcement events such as Coordinated Inauthentic
+
+Behavior (CIB) network takedowns.
+
+● A key goal of the program is to improve the overall standard
+
+of reporting on mis- and disinformation issues in Southeast
+
+Asia, particularly as it relates to democracy, human rights,
+
+and governance.
+
+● This program is part of a broader USAID effort to build and
+
+strengthen transnational networks bringing together and
+
+empowering champions of more democratic, inclusive, and
+
+accountable governance across Asia.
 
 Red Flags
-   ● N/A
+
+● N/A
 
 Background
 
-The Information Resilience Council:
-In October 2022, the DRG Center stood up the internal Information Resilience
-Council, which comprises experts from various geographic and functional
-bureaus focusing on how MDM affects their and the Agency’s work. The
-Council has four working groups, including on external engagement,
-reputational/operational risk, strategic communications, and programs. The
-Council was stood up after a strategic planning workshop in May 2022, to
-gather feedback on how USAID approaches MDM. Participants in the
-workshop concluded that the Agency is not well equipped to deal with MDM
-from a bureaucratic, operational, or programmatic perspective. Internally,
-USAID needs to take a more strategic approach, including through
-programming, sharing information through more formal channels and
-structures, and clarifying staff roles/leads. Externally, USAID needs to
-establish more strategic and meaningful partnerships with interagency leads
-on MDM, the technology sector, and academia, among others.
+| The Information Resilience Council: |  |
+| --- | --- |
+| In October 2022, the DRG Center stood up the internal Information Resilience |  |
+| Council, which comprises experts from various geographic and functional |  |
+| bureaus focusing on how MDM affects their and the Agency’s work. The |  |
+| Council has four working groups, including on external engagement, |  |
+| reputational/operational risk, strategic communications, and programs. The |  |
+| Council was stood up after a strategic planning workshop in May 2022, to |  |
+| gather feedback on how USAID approaches MDM. | Participants in the |
+| workshop concluded that the Agency is not well equipped to deal with MDM |  |
+| from a bureaucratic, operational, or programmatic perspective. Internally, |  |
+| USAID needs to take a more strategic approach, including through |  |
+| programming, sharing information through more formal channels and |  |
+| structures, and clarifying staff roles/leads. Externally, USAID needs to |  |
+| establish more strategic and meaningful partnerships with interagency leads |  |
+| on MDM, the technology sector, and academia, among others. |  |
 
 The Information Resilience Council is the first step in responding to these
+
 needs and challenges. In the coming months, the Council will prepare
 
-                                                                              10
+10
 
 [page 11]
 DRAFT
 
 additional learning and programmatic resources, and host learning
+
 workshops with outside partners as well as internally.
 
 First FMI Webinar on Corruption:
+
 Our first FMI webinar was held in November 2022. For that event, E&E
+
 partnered with AFR, and the ACTF to hold an agency-wide webinar attended
+
 by 450 staff to discuss the nexus between foreign malign influence and
+
 endemic corruption. The panelists and audience shared feedback on
+
 strategies, best practices, and knowledge gaps relevant to USAID
+
 programming on these complex and cross-cutting issues. Additionally, the
+
 panelists highlighted several recent USAID endeavors aimed at better
+
 understanding these challenges, and helping our partners implement
+
 targeted programming in response, including E&E’s Malign Influence
+
 Resilience Index (MIRI) and associated FY 2022 Country Profiles and ACTF’s
+
 publishing of the Dekleptification Guide and the Guide to Countering
+
 Corruption Across Sectors. AFR also provided corruption perception
+
 highlights from the latest Afrobarometer survey focused on the USG Africa
+
 Strategy and African Leaders Summit.
 
 Attachments:
-    TAB 1: Possible Q&A
-    TAB 2: Concept Paper for Event
-    TAB 3: Agency Invitation for the Event
-    TAB 4: Malign Influence Resilience Index
-    TAB 5: Asia MDM/Information Environment Program Examples
-    TAB 6: E&E Programmatic Examples Working on MDM
 
-                                                                         11
+| TAB 1: | Possible Q&A |
+| --- | --- |
+| TAB 2: | Concept Paper for Event |
+| TAB 3: | Agency Invitation for the Event |
+| TAB 4: | Malign Influence Resilience Index |
+| TAB 5: | Asia MDM/Information Environment Program Examples |
+|  | E&E Programmatic Examples Working on MDM |
+
+11
 
 [page 12]
 DRAFT
@@ -445,41 +496,53 @@ Q: How is USAID supporting independent media and countering
 [page 14]
 DRAFT
 
-  ● Example: In Tajikistan, USAID partnered with a prominent
-    local civil society organization and the Bureau of Human
-    Rights and Rule of Law to conduct a workshop for lawyers
-    across the country, covering international best practices on
-    defamation law and skills and research techniques, to
-    develop effective defense strategies and protect journalists
-    against defamation lawsuits. As a result, participants noted
-    that they would be more comfortable defending the media in
-    defamation cases.
+| ● | Example: In Tajikistan, USAID partnered with a prominent |
+| --- | --- |
+|  | local civil society organization and the Bureau of Human |
+|  | Rights and Rule of Law to conduct a workshop for lawyers |
+|  | across the country, covering international best practices on |
+|  | defamation law and skills and research techniques, to |
+|  | develop effective defense strategies and protect journalists |
+|  | against defamation lawsuits. As a result, participants noted |
+|  | that they would be more comfortable defending the media in |
+|  | defamation cases. |
 
 Q: What role does the U.S. private sector play in achieving our
+
 objectives toward greater transparency and veracity of
+
 information accessible to the public?
 
-  ● A: US Technology and media companies have a large role to
-    play in improving the information environment and access to
-    information. In many countries Facebook, for example, is
-    the main access point for the internet. Through their user
-    and moderation policies and processes such as tracking and
-    addressing disinformation campaigns, addressing online
-    harassment they can greatly improve the information
-    environment.
+| ● | A: | US Technology and media companies have a large role to |
+| --- | --- | --- |
+|  | play in improving the information environment and access to |  |
+|  | information. In many countries Facebook, for example, is |  |
+|  | the main access point for the internet. Through their user |  |
+
+and moderation policies and processes such as tracking and
+
+addressing disinformation campaigns, addressing online
+
+harassment they can greatly improve the information
+
+environment.
 
 Q: How do you navigate exceptionally closed spaces? Some of our
+
 partner countries, for example, wouldn’t even allow us to
+
 acknowledge the presence of COVID-19 - which served as a major
+
 inhibitor to our implementing partners.
 
-  ● A: Access to information is just one of many problems in
-    closed spaces that are part of a larger problem. Developing
-    and sustaining effective approaches to democracy
-    assistance in countries with severe restrictions on civil
-    liberties and political rights is one of the most difficult
+| ● | A: | Access to information is just one of many problems in |
+| --- | --- | --- |
+|  | closed spaces that are part of a larger problem. Developing |  |
+|  | and sustaining effective approaches to democracy |  |
+|  | assistance in countries with severe restrictions on civil |  |
+|  | liberties and political rights is one of the most difficult |  |
 
-                                                                  14
+14
 
 [page 15]
 DRAFT

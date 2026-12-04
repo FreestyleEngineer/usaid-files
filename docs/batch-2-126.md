@@ -76,50 +76,39 @@ Attachments:
                                                                                10/01/2024 2
 
 [page 3]
-Additional learnings and impact from Kenya’s strategic communication campaigns since food
-security pilot
-Impressions from Vera’s visit to Kenya with data provided by USAID / Kenya DOC team
-While USAID / Kenya has conducted many strategic communication campaigns, since the food
-security communications campaign pilot in Summer 2022, USAID / Kenya has run six campaigns
-in various complexities and lengths as depicted by the table below.
+AdditionallearningsandimpactfromKenya’s strategiccommunicationcampaignssincefood
 
-Flood response - Campaign reached 765 times more people, boosted video views
+securitypilot
 
-January 1,652-fold, and increased engagement by 489x compared to
-organic performance.
+ImpressionsfromVera’svisittoKenyawithdataprovidedbyUSAID/KenyaDOCteam
 
-WASH Campaign Campaign increased reach by 171 times, video views increased
-172 times, and engagement increased 28x compared to organic
-performance.
+WhileUSAID/Kenyahasconductedmanystrategiccommunicationcampaigns,sincethefood
 
-AMCHAM Plenary Campaign amplified reach by 1,257 times, boosted video views
-671-fold, and increased engagement by 321x compared to
-organic performance.
+securitycommunicationscampaignpilotinSummer2022,USAID/Kenyahasrunsixcampaigns
 
-Menstrual Hygiene Campaign amplified reach by 463 times, boosted video views
-691 times, and increased engagement by 169x compared to
-organic performance.
+invariouscomplexitiesandlengthsasdepictedbythetablebelow.
 
-Flood response - May Campaign reached 737 times more people, video views by
-1,709-fold, and engagement by 395x compared to organic
-performance.
+| USAID/KenyaCampaign | Comparisonwithorganicperformance |
+| --- | --- |
+| Floodresponse- January | Campaignreached765timesmorepeople,boostedvideoviews 1,652-fold,andincreasedengagementby489xcomparedto organicperformance. |
+| WASHCampaign | Campaignincreasedreachby171times,videoviewsincreased 172times,andengagementincreased28xcomparedtoorganic performance. |
+| AMCHAMPlenary | Campaignamplifiedreachby1,257times,boostedvideoviews 671-fold,andincreasedengagementby321xcomparedto organicperformance. |
+| MenstrualHygiene | Campaignamplifiedreachby463times,boostedvideoviews 691times,andincreasedengagementby169xcomparedto organicperformance. |
+| Floodresponse-May | Campaignreached737timesmorepeople,videoviewsby 1,709-fold,andengagementby395xcomparedtoorganic performance. |
+| InternationalYouthDay –YALIAlumnifeature | Campaignreached34timesmorepeople,boostedvideoviews 81times,andincreasedengagementby17xcomparedto organicperformance. |
+| KenyanProsperity-Job Creationw/Private SectorPartnerships | Campaignreachedover18millionpeople,andourvideoshave beenviewedmorethan8milliontimes! |
 
-International Youth Day | Campaign reached 34 times more people, boosted video views
+[Table 1 as CSV](../tables/batch-2-126-1.csv)
 
-— YALI Alumni feature 81 times, and increased engagement by 17x compared to
-organic performance.
+Theimpactfromthesecampaignsandadbuysissignificant,especiallygiventhestrategic
 
-Kenyan Prosperity -Job | Campaign reached over 18 million people, and our videos have
+importanceKenyaplaysinAfrica,andtheglobalstage(includingprovidingregionalstabilityand
 
-Creation w/ Private been viewed more than 8 million times!
+peacekeepingforcestoHaiti).Kenyaalsofindsitselfinadelicatebalanceinaddressinginternal
 
-Sector Partnerships
+challengessuchascorruption,goodgovernance,andeconomicopportunity,whilealso
 
-The impact from these campaigns and ad buys is significant, especially given the strategic
-importance Kenya plays in Africa, and the global stage (including providing regional stability and
-peace keeping forces to Haiti). Kenya also finds itself in a delicate balance in addressing internal
-challenges such as corruption, good governance, and economic opportunity, while also
-addressing external foreign malign influence.
+addressingexternalforeignmaligninfluence.
 
 [page 4]
 Given the success of the food security pilot, USAID/Kenya has allocated $60,000 for FY25 to

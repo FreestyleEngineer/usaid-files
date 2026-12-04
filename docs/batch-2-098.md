@@ -6,11 +6,9 @@
 - Note: Pages without a usable text layer were recognized by OCR.
 
 [page 1]
-IRC: Kenya Food Security Digital Ad Pilot and Beyond
-
-February 1, 2023
-
-                                                       1
+| IRC: Kenya Food Security Digital Ad Pilot and Beyond February 1, 2023 1 |  |
+| --- | --- |
+|  | 1 |
 
 [page 2]
 Agenda
@@ -51,29 +49,20 @@ Blue = Phase |
 Red = Phase 2 4
 
 [page 5]
-~~ Phase |: Pre-Campaign Research
-@usaip
+| Phase 1: Pre-Campaign Research 5 |  |
+| --- | --- |
+|  | 5 |
 
 [page 6]
 Research - Survey Demographics
-The online sample skewed younger, more male, more educated, and more urban than the
-national average. This is in line with the expected discrepancy of the online population.
-Age and Gender of Respondents o
-g P Oks Ono Om,
-60% ‘a ooln
-rsh wry
-g 50%
-o 27% 28% 45%
-840% Rural Area Peri-Urban Area Urban Area
-5 Gender
-5 30% || Male CT
-é IB Fence —
-20% —
-5 10% Am Se
-0% | | __ 2% 28% 68%
-18-24 25-34 35-44 45-54 55 and above Primary School” Secondary School” —_—_University*
-Age
-(started and/or completed) 6
+
+| The online sample skewed younger, more male, more educated, and more urban than the national average. This is in line with the expected discrepancy of the online population. 27% 28% 45% Rural Area Peri-Urban Area Urban Area 2% 28% 68% Primary School* Secondary School* University* |  |  |  |
+| --- | --- | --- | --- |
+|  | 2% Primary School* | 28% Secondary School* | 68% University* |
+
+[Table 3 as CSV](../tables/batch-2-098-3.csv)
+
+*(started and/or completed) 6
 
 [page 7]
 Reflections on the Research Findings
@@ -121,8 +110,9 @@ government is helping Kenya feed itself in the long run?
  • Younger respondents did not change their opinion.
 
 [page 10]
-~~ Phase 2: Digital Ad Awareness Campaign
-@usaip
+| Phase 2: Digital Ad Awareness Campaign 10 |  |
+| --- | --- |
+|  | 10 |
 
 [page 11]
 @usaip tee
@@ -145,62 +135,35 @@ ree
 
 [page 12]
 Performance Breakdown: Paid Ads
-Ads were geo-targeted to Kenya ran on Facebook, Instagram,YouTube and Eskimi as follows:
 
-                                      Reach                      Engagements                                                         CPM
-                                                  Impression
-                                    (Number of                   (shares, likes,      Views                             CPV        (Cost per         CPE
-                                                   (number of                                     View   Engagement
- Channel    Targeting objective     people who                       loves,        (Thruplay)                         (Cost per       1000         (Cost per     Spend
-                                                   times ad is                                    rate      rate
-                                     see your                     comments         12 sec views                         View)     impressions /   engagement)
-                                                    displayed)
-                                        ad)                           etc)                                                           reach)
+Ads were geo-targeted to Kenya ran on Facebook, Instagram, YouTube and Eskimi as follows:
 
-            Video views: to
-YouTube     promote views on the      3,135,741      5,194,562         2,782,384     1,637,657     32%          54%     $0.003           $0.96          $0.002     $4,990
-            video content
+| Channel | Targeting objective | Reach (Number of people who see your ad) | Impression (number of times ad is displayed) | Engagements (shares, likes, loves, comments etc) | Views (Thruplay) 12 sec views | View rate | Engagement rate | CPV (Cost per View) | CPM (Cost per 1000 impressions / reach) | CPE (Cost per engagement) | Spend |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| YouTube | Video views: to promote views on the video content | 3,135,741 | 5,194,562 | 2,782,384 | 1,637,657 | 32% | 54% | $0.003 | $0.96 | $0.002 | $4,990 |
+| Eskimi | Impressions and reach | 3,294,751 | 6,666,674 | 8,209 | 0 | 0 | 0 | 0 | $0.60 | $0.49 | $4,000 |
+| Instagram | Video views: to promote views on the USAID video content on Instagram | 815,371 | 3,818,262 | 1,210,571 | 282,294 | 7% | 32% | $0.008 | $0.56 | $0.002 | $2,146 |
+| Facebook | Reach and awareness: Using videos to promote reach and awareness for the campaign | 6,538,275 | 15,907,507 | 1,329,480 | 166,784 | 1% | 8% | $0.02 | $0.22 | $0.003 | $3,453.45 |
+| Facebook | Video views: to promote views on Facebook on the video content | 1,267,504 | 3,074,655 | 1,377,147 | 878,158 | 29% | 45% | $0.002 | $0.60 | $0.001 | $1,847.62 |
+| Facebook | Sponsored posts: To promote engagement on the video content. We have promoted 3 videos so far | 1,603,336 | 4,587,889 | 1,871,235 | 790,781 | 17% | 41% | $0.003 | $0.57 | $0.001 | $2,598.93 |
 
-            Impressions and
-Eskimi                                3,294,751      6,666,674             8,209              0      0            0           0         $0.60            $0.49     $4,000
-            reach
-
-            Video views: to
-            promote views on the
-Instagram                              815,371       3,818,262         1,210,571       282,294      7%          32%     $0.008           $0.56          $0.002     $2,146
-            USAID video content
-            on Instagram
-
-            Reach and
-            awareness: Using
-Facebook    videos to promote         6,538,275    15,907,507          1,329,480       166,784      1%           8%       $0.02         $0.22           $0.003   $3,453.45
-            reach and awareness
-            for the campaign
-            Video views: to
-            promote views on
-Facebook                              1,267,504      3,074,655         1,377,147       878,158     29%          45%     $0.002           $0.60          $0.001   $1,847.62
-            Facebook on the video
-            content
-            Sponsored posts: To
-            promote engagement
-Facebook    on the video content.     1,603,336      4,587,889         1,871,235       790,781     17%          41%     $0.003           $0.57         $0.001    $2,598.93
-            We have promoted 3
-            videos so far
+[Table 5 as CSV](../tables/batch-2-098-5.csv)
 
 [page 13]
-ONE week worth of Facebook ads reached more users
-                         than an entire year’s worth of organic content*
+| ONE week worth of Facebook ads reached more users than an entire year’s worth of organic content* * There was only one week of paid Facebook content in 2022 (in dark blue), which outperformed all organic Facebook content in 2021. There was no paid content in 2021, and Meta stopped providing free analytics on organic content in 2022. 13 |  |
+| --- | --- |
+| * There was only one week of paid Facebook content in 2022 (in dark blue), which outperformed all organic Facebook content in 2021. There was no paid content in 2021, and Meta stopped providing free analytics on organic content in 2022. |  |
+|  | 13 |
 
-*
- There was only one week of paid Facebook content in 2022 (in dark blue), which outperformed all organic Facebook content in 2021.
-There was no paid content in 2021, and Meta stopped providing free analytics on organic content in 2022.                             13
+[Table 6 as CSV](../tables/batch-2-098-6.csv)
 
 [page 14]
-ONE week worth of Facebook ads earned 775% more engagement
-                    than an entire year’s worth of organic content in 2021*
+|  | ONE week worth of Facebook ads earned 775% more engagement than an entire year’s worth of organic content in 2021* * From January 2022, organic post engagement metrics were no longer provided for free by Meta. There was no paid Facebook content in 2021. 14 |  |
+| --- | --- | --- |
+| * From January 2022, organic post engagement metrics were no longer provided for free by Meta. There was no paid Facebook content in 2021. | * From January 2022, organic post engagement metrics were no longer provided for free by Meta. There was no paid Facebook content in 2021. |  |
+|  |  | 14 |
 
-*
-    From January 2022, organic post engagement metrics were no longer provided for free by Meta. There was no paid Facebook content in 2021.   14
+[Table 7 as CSV](../tables/batch-2-098-7.csv)
 
 [page 15]
 Facebook: Comments Ecosystem and Community Engagement
@@ -253,5 +216,6 @@ Key Lessons Learned from Kenya Digital Ad Pilot
                                                                                   17
 
 [page 18]
-~~ Thank You.
-@usaip
+| Thank You. 18 |  |
+| --- | --- |
+|  | 18 |

@@ -548,6 +548,7 @@ By adding these measures to the internal security and safety rules of organizati
 are safe and protected, and that they can perform their important role without fear of harm or harassment.
 
 Tracking Online Contents
+
 With the rapid growth of information and communication technologies, social media tracking tools have become
 increasingly user-friendly. [7] Most of these trackers offer assorted data, comprehensive analysis, and visualization
 capabilities that provide context to the systematically collected information. [6] However, tracking social media posts
@@ -560,6 +561,7 @@ number of likes, shares, comments, reactions, views, retweets, and quotes. In so
 media forms, including links, images and videos is also retrieved along with the date and time of posting.
 
 Data collection
+
 Social media data collection can be accomplished within the premises of two major categories: direct and indirect
 access. [22] Collecting information directly from the web page’s source code, commonly known as “web scraping”,
 provides direct access to the available data. Accessing data via third-party tools is an indirect way of collecting data
@@ -578,12 +580,14 @@ platforms insist is due to wanting to manage the large volume of these requests 
 [20] Twitter, for example, has set a cap on the volume of collection depending on five access levels – from ‘Essential
 Access’ to ‘Enterprise Access’. [30]
 
-                   Historical API available     Streaming API available       Third-party data collection tools
- Twitter                      Yes                          Yes                     CrowdTangle (extension)
- Facebook                     No                           No                            CrowdTangle
- YouTube                      Yes                          No                                 NA
+|  | Historical API available | Streaming API available | Third-party data collection tools |
+| --- | --- | --- | --- |
+| Twitter | Yes | Yes | CrowdTangle (extension) |
+| Facebook | No | No | CrowdTangle |
+| YouTube | Yes | No | NA |
 
 Steps to Collecting Data
+
 R is a software environment and statistical programming language built for data analysis. Its capabilities can broadly
 be summarized into three categories: manipulating data, statistical analysis, and visualizing data. It is considered one
 of the easiest programming languages to learn, as anyone with little to no knowledge and experience can perform the
@@ -594,7 +598,7 @@ a step-by-step guide on how to use this programming tool to collect data from th
 
 Step 1: Download and install R and R-Studio for Desktop
 
-                                                          11
+11
 
 [page 12]
 Choose a version of R and R-Studio from their websites that matches your computer’s operating system. The software

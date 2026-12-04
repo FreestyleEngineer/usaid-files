@@ -5,121 +5,96 @@
 - Filename: C_AID Trip Report May 2023_Redacted.pdf
 
 [page 1]
-Trip Report to Brussels and the Middle East
+TripReporttoBrusselsandtheMiddleEast
 
-  Counselor White’s Trip with Chief Digital Democracy and Rights Officer Vera Zakem, Acting
-  Assistant Administrator for the Middle East Bureau Andrew Plitt, and ES Analyst Mia Levy
+CounselorWhite’sTripwithChiefDigitalDemocracyandRightsOfficerVeraZakem,Acting
 
-Dates of travel: May 7-17, 2023
+AssistantAdministratorfortheMiddleEastBureauAndrewPlitt,andESAnalystMiaLevy
 
-Mission facts:
+Datesoftravel:May7-17,2023
+
+Missionfacts:
 
 Brussels
 
 Staffing
- Type            Number
-
- USDH            2
-
- USPSC           1
-
- EFM             1
+| Type | Number |
+| --- | --- |
+| USDH | 2 |
+| USPSC | 1 |
+| EFM | 1 |
 
 Libya
 
- Type            Number
-
- USDH            4
-
- USPSC           2
-
- NSDD 38s        6
-
- ISC             5
-
- FSNs            3
+| Type | Number |
+| --- | --- |
+| USDH | 4 |
+| USPSC | 2 |
+| NSDD38s | 6 |
+| ISC | 5 |
+| FSNs | 3 |
 
 [page 2]
 Budget
-*The below bilateral budget figures do not include ESF - Prevention and Stabilization Funds
-(PSF) for FY 2022.
-             FY 22      FY 23 CBJ FY 24 CBJ
-             OP         Request Request
-             (‘000)     (‘000)    (‘000)
 
- DRG         14,000     19,500     8,700
+*ThebelowbilateralbudgetfiguresdonotincludeESF-PreventionandStabilizationFunds
 
- EG          800        15,000     3,800
+(PSF)forFY2022.
+|  | FY22 OP (‘000) | FY23CBJ Request (‘000) | FY24CBJ Request (‘000) |
+| --- | --- | --- | --- |
+| DRG | 14,000 | 19,500 | 8,700 |
+| EG | 800 | 15,000 | 3,800 |
+| Peace and Security |  | 5,500 |  |
+| PSF* |  |  |  |
+| Total | 14,800 | 40,000 | 12,500 |
 
- Peace                  5,500
- and
- Security
+Tunisia(basedoncurrenthires)
 
- PSF*
-
- Total       14,800     40,000     12,500
-
-Tunisia (based on current hires)
-
- Type           Number
-
- USDH           4
-
- USPSC          0
-
- FSN            9
-
- ISC            4
+| Type | Number |
+| --- | --- |
+| USDH | 4 |
+| USPSC | 0 |
+| FSN | 9 |
+| ISC | 4 |
 
 Budget
-             FY 22      FY 23 CBJ FY 24 CBJ
-             OP         Request Request
-             (‘000)     (‘000)    (‘000)
-
- DRG         9,975      20,227     10,000
-
- Health                 3,000
+|  | FY22 OP (‘000) | FY23CBJ Request (‘000) | FY24CBJ Request (‘000) |
+| --- | --- | --- | --- |
+| DRG | 9,975 | 20,227 | 10,000 |
+| Health |  | 3,000 |  |
 
 [page 3]
-ES           1,150     2,905
-
- EG           11,375    18,868      4,500
-
- Total        22,500    45,000      14,500
+| ES | 1,150 | 2,905 |  |
+| --- | --- | --- | --- |
+| EG | 11,375 | 18,868 | 4,500 |
+| Total | 22,500 | 45,000 | 14,500 |
 
 Jordan
 
- Type           Number
-
- USDH           35
-
- USPSC          11
-
- FSN            108
-
- EFM            6
+| Type | Number |
+| --- | --- |
+| USDH | 35 |
+| USPSC | 11 |
+| FSN | 108 |
+| EFM | 6 |
 
 Budget
-               FY 22 OP      FY 23 CBJ      FY 24 CBJ
-               (‘000)        Request        Request
-                             (‘000)         (‘000)
+|  | FY22OP (‘000) | FY23CBJ Request (‘000) | FY24CBJ Request (‘000) |
+| --- | --- | --- | --- |
+| DRG | 46,000 | 77,000 | 77,000 |
+| Economic Growth* | 837,423 | 678,300 | 680,800 |
+| Education* | 147,353 | 90,500 | 87,000 |
+| Health* | 55,781 | 39,500 | 38,500 |
+| Water | 120,844 | 155,500 | 154,500 |
+| Total | 1,207,400 | 1,040,800 | 1,037,800 |
 
- DRG                46,000        77,000        77,000
+*InFY2022,the$845.1millioncashtransferwasattributedunderEconomicGrowth,Education,
 
- Economic        837,423         678,300       680,800
- Growth*
+andHealth.FortheFY2023andFY2024request,thecashtransferwasrequestedunder
 
- Education*      147,353          90,500        87,000
+EconomicGrowthfortheagreed-uponamountintheUSG-GOJMemorandumofUnderstanding
 
- Health*            55,781        39,500        38,500
-
- Water           120,844         155,500       154,500
-
- Total          1,207,400     1,040,800      1,037,800
-*In FY 2022, the $845.1 million cash transfer was attributed under Economic Growth, Education,
-and Health. For the FY 2023 and FY 2024 request, the cash transfer was requested under
-Economic Growth for the agreed-upon amount in the USG-GOJ Memorandum of Understanding
-($350 million in FY 2023 and $610 million in FY 2024).
+($350millioninFY2023and$610millioninFY2024).
 
 [page 4]
 USAID/Tunisia renovated youth center and discussion with young leaders
@@ -421,39 +396,58 @@ DOC to address the reputational risks posed by disinformation campaigns, but the
 hire a full-time position in the coming months.
 
 [page 12]
-USAID/Brussels: EU DG INTPA - meeting with DDG Martin Seychell
+USAID/Brussels:EUDGINTPA-meetingwithDDGMartinSeychell
 
-How did the trip advance the Administration’s goals?
+HowdidthetripadvancetheAdministration’sgoals?
 
 Brussels
 
-         Meetings with our EU partners promoted institutional cooperation on shared priorities,
-in particular on elevating our digital democracy and information-resilience agenda. We brought
-attention to the impact of shared priorities and investments by emphasizing communications
-coordination with USAID headquarters, Brussels EU, the USEU Mission, and USNATO. We
-coordinated with Brussels stakeholders on Women, Peace, and Security issues. We also
-socialized USAID’s ongoing work on digital democracy and information integrity to key
-civil-society and emerging tech stakeholders in Europe and gleaned relevant insights that we
-can incorporate into our work.
+|  | MeetingswithourEUpartnerspromotedinstitutionalcooperationon | sharedpriorities, |  |
+| --- | --- | --- | --- |
+| inparticularonelevatingourdigitaldemocracyandinformation-resilienceagenda.Webrought |  |  |  |
+| attentiontotheimpactofsharedprioritiesandinvestmentsbyemphasizingcommunications |  |  |  |
+| coordinationwithUSAIDheadquarters,BrusselsEU,theUSEUMission,andUSNATO.We |  |  |  |
+| coordinatedwithBrusselsstakeholdersonWomen,Peace,andSecurityissues.W |  |  | ealso |
+| socializedUSAID’songoingworkondigitaldemocracyandinformationintegritytokey |  |  |  |
+| civil-societyandemergingtechstakeholdersinEuropeandgleanedrelevantinsightsthatwe |  |  |  |
+| canincorporateintoourwork. |  |  |  |
+
+[Table 9 as CSV](../tables/batch-2-166-9.csv)
 
 Libya
-         This visit allowed Washington leadership to understand how – despite Libya’s political
-impasse – USAID’s targeted technical assistance is catalyzing meaningful progress in Libya, both
-at the national and municipal levels. The trip allowed USAID/Libya to highlight how
-anti-corruption and public financial management programming has successfully improved
-transparency and accountability, thus bolstering public confidence in state institutions such as
-the Libya Audit Bureau (LAB) and Central Bank of Libya (CBL). The Mission was also able to
-amplify USAID’s work on information manipulation, and we strategized how to further support
-this critical work given limited resources. Finally, we assessed how to strengthen support for
-Libya as a GFA country.
+
+ThisvisitallowedWashingtonleadershiptounderstandhow–despiteLibya’spolitical
+
+impasse–USAID’stargetedtechnicalassistanceiscatalyzingmeaningfulprogressinLibya,both
+
+atthenationalandmunicipallevels.ThetripallowedUSAID/Libyatohighlighthow
+
+anti-corruptionandpublicfinancialmanagementprogramminghassuccessfullyimproved
+
+transparencyandaccountability,thusbolsteringpublicconfidenceinstateinstitutionssuchas
+
+theLibyaAuditBureau(LAB)andCentralBankofLibya(CBL).TheMissionwasalsoableto
+
+amplifyUSAID’sworkoninformationmanipulation,andwestrategizedhowtofurthersupport
+
+thiscriticalworkgivenlimitedresources.Finally,weassessedhowtostrengthensupportfor
+
+LibyaasaGFAcountry.
 
 Tunisia
-         This visit provided an opportunity for our senior Washington officials to gain a more
-nuanced understanding of the evolving operating environment in Tunisia. While democratic
-backsliding and growing authoritarianism remain a key concern, Tunisians are overwhelmingly
-disenchanted by the economic realities and food-security issues they face on a daily basis. It’s
-essential that USAID continues to promote both democratic governance and economic growth
-activities, as democratic governance cannot succeed without economic security. They go
+
+ThisvisitprovidedanopportunityforourseniorWashingtonofficialstogainamore
+
+nuancedunderstandingoftheevolvingoperatingenvironmentinTunisia.Whiledemocratic
+
+backslidingandgrowingauthoritarianismremainakeyconcern,Tunisiansareoverwhelmingly
+
+disenchantedbytheeconomicrealitiesandfood-securityissuestheyfaceonadailybasis.It’s
+
+essentialthatUSAIDcontinuestopromotebothdemocraticgovernanceandeconomicgrowth
+
+activities,asdemocraticgovernancecannotsucceedwithouteconomicsecurity.Theygo
+
 hand-in-hand.
 
 [page 13]

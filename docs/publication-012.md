@@ -57,14 +57,17 @@ Multistakeholder Internet governance and standard setting processes have been
 disputed by the concerted actions of both governments and private actors that seek
 
 [page 2]
-DELIBERATIVE DRAFT – FOR INTERNAL GOVERNMENT USE ONLY                     29 November 2021
+DELIBERATIVE DRAFT – FOR INTERNAL GOVERNMENT USE ONLY 29 November 2021
 
 to abuse the openness of these processes to advance a closed vision. The once
 decentralized Internet economy has become highly concentrated, while individuals
 have legitimate concerns about the privacy and security of personal data collected
 and stored online. Online platforms have enabled an increase in the spread of illegal
-and harmful content, including terrorist and violent extremist content, that threatens
-the safety of individuals and contributes to radicalization to violence. Disinformation
+| , including terrorist and violent extremist content |  |
+| --- | --- |
+|  | and contributes to radicalization to violence. |
+and harmful content, that threatens
+the safety of individuals Disinformation
 is used to sow division and conflict between individuals or groups in society,
 undermining the respect and protection of human rights and democratic forms of
 government.
@@ -83,8 +86,11 @@ helping societies thrive.
 
 We affirm our commitment to promote and sustain an Internet that is open,
 interoperable, reliable, and secure; to ensure that the Internet is trustworthy, and
-that it reinforces democratic principles and universal human rights and fundamental
-freedoms. An Internet that offers opportunities for collaborative research and
+|  | and fundamental |
+| --- | --- |
+| collaborative research and |  |
+that it reinforces democratic principles and universal
+freedoms. An Internet that offers opportunities for
 commerce. An Internet that is developed, governed, and deployed in an inclusive
 way so that underserved communities, particularly those coming online for the first
 time, can navigate it safely and with personal data privacy and protections in place.
@@ -93,30 +99,36 @@ Internet that can deliver on the promise of connecting humankind and helping
 societies and democracies to thrive.
 
 VISION: The Internet should operate as a single, decentralized network of networks
--- with global reach and governed through the multi-stakeholder approach, where
-governments work with academics, civil society, private sector, technical community
-and others. Digital technologies, including the Internet, will yield the greatest
+|  |  | , where |
+| --- | --- | --- |
+| governments work with academics, civil society, private sector, technical community |  |  |
+| and others | . |  |
+
 dividends when they operate as interoperable, reliable, and secure systems. Digital
 technologies should also enable trustworthy, free, and fair commerce; avoid unfair
 discrimination between individual users, allow for competition between businesses;
 promote and protect universal human rights; and, foster societies where:
 
-          Universally-held human rights, fundamental freedoms of all, and well-being
-           of all individuals are protected and promoted;
-          All can connect to the Internet, no matter where they are located, including
-           through increased access, affordability, and digital skills;
-          Individuals and businesses can trust they are safe online, their data is
-           secure and their privacy is protected;
-          Businesses of all sizes can innovate, compete, and thrive on their merits in
-           a fair and competitive ecosystem;
+ Universally-held human rights, fundamental freedoms of all, and well-being
+of all individuals are protected and promoted;
+
+ All can connect to the Internet, no matter where they are located, including
+through increased access, affordability, and digital skills;
+
+ Individuals and businesses can trust they are safe online, their data is
+secure and their privacy is protected;
+
+ Businesses of all sizes can innovate, compete, and thrive on their merits in
+a fair and competitive ecosystem;
 
 [page 3]
-DELIBERATIVE DRAFT – FOR INTERNAL GOVERNMENT USE ONLY                    29 November 2021
+DELIBERATIVE DRAFT – FOR INTERNAL GOVERNMENT USE ONLY 29 November 2021
 
-         Infrastructure is designed to be secure, interoperable, trustworthy, and
-          sustainable;
-         Technology is used to promote pluralism, sustainability, inclusive
-          economic growth, and the fight against global climate change.
+ Infrastructure is designed to be secure, interoperable, trustworthy, and
+sustainable;
+
+ Technology is used to promote pluralism, sustainability, inclusive
+economic growth, and the fight against global climate change.
 
 High-level principles to promote our Vision
 
@@ -129,102 +141,130 @@ reference for public policy makers, as well as citizens and businesses.
 
 Alliance members intend to work together, on a voluntary basis and in pursuit of the
 common vision, to refine our commitments develop a set of guidelines for a
-“Declaration for the Future of the Internet.” We believe that the principles for the
-future of the internet are universal in nature and as such we intend to welcome a
-broad range of additional members in the future who wish to join with us in affirming
-these principles demonstrate their willingness to implement this vision. The Alliance
-Declaration will take into account, and be mutually supportive of, existing processes
-in the UN, G7, G20, OECD, WTO, and other relevant fora. We also welcome and
-encourage the many civil society organizations and non-profit organizations that
-work to promote an open, interoperable, reliable and secure internet, and to defend
-fundamental freedoms and rights online, and intend to consult and work closely with
-civil society in carrying forward our vision.
+|  |  |  |  |  |  | We believe that the principles for the |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| future of the internet are universal in nature and as such we intend to welcome a |  |  |  |  |  |  |  |  |  |  |  |
+| broad range of | additional |  | members |  | in the future |  | who |  | wish to join with us in affirming |  |  |
+| these principles |  | demonstrate their willingness to |  |  |  |  |  | implement this vision |  |  | . The Alliance |
+| Declaration will t |  | ake into account |  | , and be mutually supportive of, existing processes |  |  |  |  |  |  |  |
+| in the UN, G7, G20, OECD, WTO, and other relevant fora. |  |  |  |  |  |  |  |  |  | We also welcome and |  |
+| encourage the many civil society organizations and non-profit organizations that |  |  |  |  |  |  |  |  |  |  |  |
+| work to promote an open, interoperable, reliable and secure internet, and to defend |  |  |  |  |  |  |  |  |  |  |  |
+| fundamental freedoms and rights online, and intend to consult and work closely with |  |  |  |  |  |  |  |  |  |  |  |
+| civil society in carrying forward our vision. |  |  |  |  |  |  |  |  |  |  |  |
+
+[Table 4 as CSV](../tables/publication-012-4.csv)
 
 As members, we are prepared to make a range of key commitments to each other
 and to the citizens of the world regarding the Internet and digital technologies,
 including:
 
-    Dedicate ourselves, in conducting our own government’s functions, to respect
-     human rights, including as reflected in the Universal Declaration of Human
-     Rights, as well as the principles of the rule of law, freedom of expression,
-     legitimate purpose, non-arbitrariness, effective oversight, and transparency,
-     both online and offline, and call upon others to do the same.
-    Promote affordable, inclusive, and reliable access to the Internet for
-     individuals where they need it and support efforts to close digital divides
-     around the world to ensure all citizens of the world are able to benefit from the
-     digital transformation.
-    Promote safe and equitable use of the open Internet for everyone, without
-     discrimination based on gender and gender identity, race, color, ethnic or
-     social origin, genetic features, language, religion or belief, political or any
-     other opinion, membership of a national minority or indigenous population,
-     property, birth, disability, age or sexual orientation.
-    Strengthen our work to combat gender-based violence online to make the
-     Internet a safe place for women and girls. Promote online safety for children
-     and teenagers
+ Dedicate ourselves, in conducting our own government’s functions, to respect
+human rights, including as reflected in the Universal Declaration of Human
+Rights, as well as the principles of the rule of law, freedom of expression,
+legitimate purpose, non-arbitrariness, effective oversight, and transparency,
+both online and offline, and call upon others to do the same.
+
+ Promote affordable, inclusive, and reliable access to the Internet for
+individuals where they need it and support efforts to close digital divides
+around the world to ensure all citizens of the world are able to benefit from the
+digital transformation.
+
+ Promote safe and equitable use of the open Internet for everyone, without
+discrimination based on gender and gender identity, race, color, ethnic or
+social origin, genetic features, language, religion or belief, political or any
+other opinion, membership of a national minority or indigenous population,
+property, birth, disability, age or sexual orientation.
+
+|  | Strengthen | our work to combat gender-based violence online to make the |  |
+| --- | --- | --- | --- |
+|  | Internet a safe place for women and girls. |  | Promote online safety for children |
+|  | and teenagers |  |  |
 
 [page 4]
-DELIBERATIVE DRAFT – FOR INTERNAL GOVERNMENT USE ONLY                      29 November 2021
+DELIBERATIVE DRAFT – FOR INTERNAL GOVERNMENT USE ONLY 29 November 2021
 
-    Reaffirm our commitment that actions taken by governments/ parties and
-     digital platforms to reduce illegal and harmful content and activities online are
-     firmly grounded in, and fully consistent with, international human rights norms,
-     while encouraging diversity of opinion and pluralism without fear of censorship
-     or intimidation.
-    Protect and respect universal human rights across the digital ecosystem,
-     while providing access to meaningful remedy for human rights violations and
-     abuses, in accordance with each nation’s human rights obligations.
-    Support digital literacy, skills acquisition, and development so that individuals
-     can overcome the digital divide, participate in the Internet safely, and realize
-     the economic and social potential of the digital economy.
-    Refrain from engaging in or enabling disproportionate or otherwise abusive
-     government access to personal data, in particular mass online surveillance.
-    Foster greater exposure to diverse cultural content, information, and news
-     online. Exposure to diverse content online should contribute to a healthier
-     public discourse, greater social inclusion within society, bolster resilience to
-     disinformation and misinformation, and increase our citizens’ ability to
-     participate in democratic processes.
+|  | Reaffirm |  | our commitment that actions taken by governments/ parties and |
+| --- | --- | --- | --- |
+|  | digital platforms to reduce illegal and harmful content and activities online are |  |  |
+|  | firmly grounded in, and fully consistent with, international human rights norms, |  |  |
+|  | while | encouraging diversity of opinion and pluralism without fear of censorship |  |
+|  | or intimidation. |  |  |
 
-    Jointly work to realize the benefits of free flows of data with trust based on our
-     shared values as like-minded, democratic, open and outward looking nations.
+ Protect and respect universal human rights across the digital ecosystem,
+while providing access to meaningful remedy for human rights violations and
+abuses, in accordance with each nation’s human rights obligations.
 
-    Refrain from shutting down or degrading Internet access, either entirely or
-     partially. Refrain from undermining the technical infrastructure essential to the
-     general availability and integrity of the internet or from unjustifiably blocking or
-     degrading access to our countries’ content, services, and applications on the
-     Internet, consistent with principles of Net Neutrality.
-    Protect the security, integrity and privacy of individuals’ personal data and
-     ensure the confidentiality of electronic communications and the protection of
-     information on end-users’ electronic devices.
+ Support digital literacy, skills acquisition, and development so that individuals
+can overcome the digital divide, participate in the Internet safely, and realize
+the economic and social potential of the digital economy.
 
-    Ensure the protection of consumers, in particular vulnerable consumers, from
-     online scams and other unfair practices online and from dangerous and
-     unsafe products sold online.
-    Promote and use trustworthy network infrastructure and services suppliers,
-     relying on a risk-based assessments that include technical and non-technical
-     factors for network security.
-    Foster contestable and fair online markets and ensure that firms and
-     entrepreneurs can compete on their merits.
-    Promote cooperation in research and innovation and standard setting,
-     encourage information sharing regarding security threats through relevant
-     international fora, and affirm responsible state behavior in cyberspace,
-     including to not knowingly allow their territory to be used for malicious cyber-
-     activity.
+|  | Refrain from |  | engaging in or enabling |  |  | dispro | portionate | or otherwise abusive |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | government | access to |  | personal | data, in particular mass online surveillance. |  |  |  |
+
+[Table 7 as CSV](../tables/publication-012-7.csv)
+
+|  | Foster | greater exposure to diverse cultural content, information, and news |
+| --- | --- | --- |
+|  | online. Exposure to diverse content online should contribute to a healthier |  |
+|  | public discourse, greater social inclusion within society, bolster resilience to |  |
+|  | disinformation and misinformation, and increase our citizens’ ability to |  |
+|  | participate in democratic processes. |  |
+
+|  | Jointly work to realize the benefits of | free flows of data with trust | based on our |
+| --- | --- | --- | --- |
+|  | shared values as like-minded, democratic, open and outward looking nations. |  |  |
+
+ Refrain from shutting down or degrading Internet access, either entirely or
+partially. Refrain from undermining the technical infrastructure essential to the
+general availability and integrity of the internet or from unjustifiably blocking or
+degrading access to our countries’ content, services, and applications on the
+Internet, consistent with principles of Net Neutrality.
+
+ Protect the security, integrity and privacy of individuals’ personal data and
+ensure the confidentiality of electronic communications and the protection of
+information on end-users’ electronic devices.
+
+|  | Ensure the protection of consumers, in particular vulnerable consumers, from |
+| --- | --- |
+|  | online scams and other unfair practices online and from dangerous and |
+|  | unsafe products sold online. |
+
+ Promote and use trustworthy network infrastructure and services suppliers,
+relying on a risk-based assessments that include technical and non-technical
+factors for network security.
+
+ Foster contestable and fair online markets and ensure that firms and
+entrepreneurs can compete on their merits.
+
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  | encourage information sharing |  | regarding security threats through relevant |
+|  | international fora, |  |  |
+|  | including to not knowingly allow their territory to be used for malicious cyber- |  |  |
+|  | activity | . |  |
 
 [page 5]
-DELIBERATIVE DRAFT – FOR INTERNAL GOVERNMENT USE ONLY                     29 November 2021
+DELIBERATIVE DRAFT – FOR INTERNAL GOVERNMENT USE ONLY 29 November 2021
 
-    Cooperate to maximize the enabling effects of technology for combatting
-     climate change and protecting the environment whilst reducing as much as
-     possible the environmental footprint of the Internet and digital technologies.
-    Refrain from misusing or abusing the Internet or algorithmic tools or
-     techniques for authoritarian surveillance and oppression, including
-     developing social score cards or other mechanisms of social control or pre-
-     crime detention and arrest.
-    Refrain from using the Internet to undermine the electoral infrastructure or
-     interfere with elections and political processes, including through covert
-     information disorder campaigns.
-    Refrain from undermining multistakeholder, governance of the Internet,
-     including deployment and management of its main technical protocols and
-     other related standards and protocols.
-We invite governments, the private sector, international organizations, and civil
-society worldwide to work in partnership to guarantee this vision for all.
+ Cooperate to maximize the enabling effects of technology for combatting
+climate change and protecting the environment whilst reducing as much as
+possible the environmental footprint of the Internet and digital technologies.
+
+ Refrain from misusing or abusing the Internet or algorithmic tools or
+techniques for authoritarian surveillance and oppression, including
+developing social score cards or other mechanisms of social control or pre-
+crime detention and arrest.
+
+ Refrain from using the Internet to undermine the electoral infrastructure or
+interfere with elections and political processes, including through covert
+information disorder campaigns.
+
+ Refrain from undermining multistakeholder, governance of the Internet,
+including deployment and management of its main technical protocols and
+other related standards and protocols.
+
+| We invite | governments, the private sector, international organizations, and civil |
+| --- | --- |
+| society worldwide to work in partnership to guarantee this vision for all. |  |

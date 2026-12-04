@@ -110,51 +110,59 @@ CURRENT MIS- DIS- AND MAL-INFORMATION ACTIVITIES, MECHANISMS AND TOOLS.
 [page 3]
 SENSITIVE BUT UNCLASSIFIED
 
-                                                                                                        3
-            needs in promoting democratic electoral and political processes. GEPT has supported a
-            wide range of activities to promote information integrity and to counter disinformation
-            efforts, particularly around elections. This includes adapting international and citizen
-            (domestic) election monitoring to focus on assessing and exposing disinformation;
-            building the capacity of election management bodies to plan for and mitigate
-            disinformation-related threats during elections; and increasing the supply of objective,
-            factual electoral information through voter education. In the coming year, GEPT will
-            support efforts to counter and mitigate disinformation for elections in Ethiopia, Zambia,
-            Honduras, Peru, Iraq, Armenia, Georgia, Kyrgyzstan, Moldova, and Ukraine, among
-            others.
+3
 
-●   USAID Tools. USAID/DRG has developed a number of tools currently available to cadre in the
-    field, implementing partners and/or other non governmental organizations working in this space.
-    (Note. this list is illustrative and is NOT an exhaustive compilation of all of USAID tools and
-    activities in this work stream)
+needs in promoting democratic electoral and political processes. GEPT has supported a
+wide range of activities to promote information integrity and to counter disinformation
+efforts, particularly around elections. This includes adapting international and citizen
+(domestic) election monitoring to focus on assessing and exposing disinformation;
+building the capacity of election management bodies to plan for and mitigate
+disinformation-related threats during elections; and increasing the supply of objective,
+factual electoral information through voter education. In the coming year, GEPT will
+support efforts to counter and mitigate disinformation for elections in Ethiopia, Zambia,
+Honduras, Peru, Iraq, Armenia, Georgia, Kyrgyzstan, Moldova, and Ukraine, among
+others.
 
-        ○   USAID’s Disinformation Primer, was published in 2021. The Disinformation Primer
-            presents an overview of the mis-dis and mal-information culture to give USAID staff and
-            partners a sense of key concepts, terminology, select case studies, and programmatic
-            design options.
-        ○   Countering Disinformation Guide was also launched in 2021. The interactive guide
-            provides a detailed look at programs and other methods of building information integrity
-            and resilience globally, including thematic sections on different approaches, as well as a
-            unique database of interventions and resources.
-        ○   Vibrant Information Barometer (VIBE) (Europe, Eurasia, Central Asia). VIBE
-            analyzes and scores countries in the Eastern Partnership, the Western Balkans, Russia,
-            and Central Asia, across the following areas: 1. Content that Matters: how both
-            professional and non-professional producers produce information (and what types of
-            information exist); content quality, content diversity, and the economic resources
-            available to produce content; 2. Multiple Channels: how formal and informal channels
-            yield the transmission or spread of information; looking at the legal framework for free
-            speech, protection of journalists, and access to diverse channels and types of information;
-            3. Dynamic Engagement: how users consume information; media and information
-            literacy, digital privacy and security, the relevance of information to consumers, as well
-            as public trust in media and information; and 4. Transformative Action: how
-            government, corporations, and civil society use information to inform decisions and
-            actions, whether information is spread across ideological lines, and whether individuals
-            or groups feel empowered to use information to enact change.
-        ○   Draft Digital Literacy Primer. Through USAID’s Digital Strategy, USAID has
-            emphasized the importance of building digital literacy and security of individuals in
-            order to promote strong digital ecosystems. USAID has developed a Draft Digital
-            Literacy Primer in order to provide staff with guidance on how to integrate digital
-            literacy into development programming, and will also be developing guidance on
-            resources and tools to help assess digital literacy.
+● USAID Tools. USAID/DRG has developed a number of tools currently available to cadre in the
+field, implementing partners and/or other non governmental organizations working in this space.
+(Note. this list is illustrative and is NOT an exhaustive compilation of all of USAID tools and
+activities in this work stream)
+
+○ USAID’s Disinformation Primer , was published in 2021. The Disinformation Primer
+presents an overview of the mis-dis and mal-information culture to give USAID staff and
+partners a sense of key concepts, terminology, select case studies, and programmatic
+design options.
+○
+| Countering Disinformation Guide |  |  |  |  | was also launched in 2021. The interactive guide |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| prov | ides a detailed look at programs and other methods of building information integrit |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| and | resilience globally, including thematic sections on different approaches, as well as a |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| unique |  | database of interventions and resources. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Vibrant Information Barometer (VIBE) |  |  |  |  |  | (Europe, Eurasia, Central Asia). |  |  |  |  |  |  |  |  |  |  |  | VIBE |
+| analyzes and scores countries in the Eastern |  |  |  |  |  |  | Partnership, the Western Balkans, Russia, |  |  |  |  |  |  |  |  |  |  |  |
+| and Central Asia, across the following areas: |  |  |  |  |  |  |  | 1. | Content that Matters: |  |  |  |  |  |  | how both |  |  |
+| professional and non-professional producers produce |  |  |  |  |  |  |  |  |  | information (and what types of |  |  |  |  |  |  |  |  |
+| information exist); content quality, content diversity, and |  |  |  |  |  |  |  |  |  |  | the economic resources |  |  |  |  |  |  |  |
+| available to produce content; |  |  |  | 2. Multiple Channels: |  |  |  |  |  | how formal |  |  |  | and informal channels |  |  |  |  |
+| yield the transmission or spread of information; looking at the |  |  |  |  |  |  |  |  |  |  |  |  | legal framework for free |  |  |  |  |  |
+| speech, protection of journalists, and access to diverse channels a |  |  |  |  |  |  |  |  |  |  |  |  |  | nd types of information; |  |  |  |  |
+| 3. Dynamic Engagement: |  |  | how users consume information; |  |  |  |  |  |  |  |  | media and information |  |  |  |  |  |  |
+| literacy, digital privacy and security, the relevance of information |  |  |  |  |  |  |  |  |  |  |  |  |  | to consumers, as well |  |  |  |  |
+| as public trust in media and information; and |  |  |  |  |  |  |  | 4. Transformative |  |  |  |  |  | Action: |  |  | how |  |
+| government, corporations, and civil society use information to inform |  |  |  |  |  |  |  |  |  |  |  |  |  |  | decisions and |  |  |  |
+| actions, whether information is spread across ideological lines, and whether |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | individuals |
+| or groups feel empowered to use information to enact change. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+[Table 1 as CSV](../tables/batch-2-171-1.csv)
+
+○
+
+○ Draft Digital Literacy Primer. Through USAID’s Digital Strategy, USAID has
+emphasized the importance of building digital literacy and security of individuals in
+order to promote strong digital ecosystems. USAID has developed a Draft Digital
+Literacy Primer in order to provide staff with guidance on how to integrate digital
+literacy into development programming, and will also be developing guidance on
+resources and tools to help assess digital literacy.
 
 [page 4]
 SENSITIVE BUT UNCLASSIFIED
@@ -190,7 +198,8 @@ CURRENT INTRA-AGENCY AND INTER-AGENCY ENGAGEMENT
 [page 5]
 SENSITIVE BUT UNCLASSIFIED
 
-                                                                                                         5
+5
+
 CURRENTS GAPS/CHALLENGES IN PROGRAMMING EFFORTS.
 
 1. Social Media Monitoring Tools. USAID lacks a rapid response and wide scale social media
@@ -200,62 +209,70 @@ analysis locally generated narratives that could impact develop progress across 
 sectors (e.g global health, democracy and governance, etc) or which could potentially rise to the level of
 conflict.
 
-   ●   USAID has explored interagency social media monitoring and/or media scraping analysis
-       products tools such as products developed by the Department of State’s Global Public Affairs
-       (GPA), Global Engagement Center and the Department of Defense; however many of these tools
-       and analysis are designed to directly support the needs of the agency (e.g. U.S. diplomatic
-       messaging, anti-sentiment toward the U.S. the U.S. military force posture, etc.) and lack a deeper
-       contextual understanding of impacts to the development sector. Furthermore, some tools such as
-       the GEC’s Insights Quantified (GEC-IQ) platform are restricted to USG access only. Also, the
-       GEC lacks the authority to monitor U.S. domestically generated mis- and dis-information which
-       is exported globally, much of which has significant impacts in vaccine hesitancy.
-   ●   USAID has had successes in decentralized programs which aim to build domestic capacity
-       among local actors to collect, analyze and visualize public media content across social media
-       platforms and websites to identify emerging disinformation threats that threaten the stability of a
-       country’s democracy, conflict dynamics, or public health. USAID encourages investment in
-       commercial or open source media monitoring tools that are tailored to recognize trends in local
-       languages and networks. This requires close collaboration among local researchers, data
-       scientists, web developers and end users. When conversation topics are sensitive in nature,
-       reports are anonymized to protect the identity of users.
-            ○ Example: In Indonesia, computer scientists from the University of Notre Dame work
-                with local groups to develop a “Misinformation Early Warning System” that scrapes
-                approximately 8500 images per day from Indonesian social media on Twitter,
-                Instagram, Facebook based on misinformation keywords identified by local partners.
-                Analysis is then shared with a consortium of journalists, media organizations, and fact-
-                checking agencies, which in turn raise public awareness, conduct media literacy
-                initiatives, and support deeper investigative reporting into disinformation,
-                disinformation actors, and malign influence in order to build greater societal resilience.
-   ●   USAID also has some capabilities in monitoring public facing messages and applies low-level
-       licensing social media tools, for example:
-            ○ Critical Mention is used by USAID/Global Health.
-            ○ NodeXL basic is used for stakeholder analysis as part of USAID/Cambodia's
-                strategy development.
-            ○ TweetDeck USAID OIG uses TweetDeck to monitor its twitter account and follows
-                relevant partners in the OIG community, the media, other departments and
-                agencies, and Congress. ● Vocus is used by USAID/LPA.
+● USAID has explored interagency social media monitoring and/or media scraping analysis
+products tools such as products developed by the Department of State’s Global Public Affairs
+(GPA), Global Engagement Center and the Department of Defense; however many of these tools
+and analysis are designed to directly support the needs of the agency (e.g. U.S. diplomatic
+messaging, anti-sentiment toward the U.S. the U.S. military force posture, etc.) and lack a deeper
+contextual understanding of impacts to the development sector. Furthermore, some tools such as
+the GEC’s Insights Quantified (GEC-IQ) platform are restricted to USG access only. Also, the
+GEC lacks the authority to monitor U.S. domestically generated mis- and dis-information which
+is exported globally, much of which has significant impacts in vaccine hesitancy.
+● USAID has had successes in decentralized programs which aim to build domestic capacity
+among local actors to collect, analyze and visualize public media content across social media
+platforms and websites to identify emerging disinformation threats that threaten the stability of a
+country’s democracy, conflict dynamics, or public health. USAID encourages investment in
+commercial or open source media monitoring tools that are tailored to recognize trends in local
+languages and networks. This requires close collaboration among local researchers, data
+scientists, web developers and end users. When conversation topics are sensitive in nature,
+reports are anonymized to protect the identity of users.
+○ Example: In Indonesia, computer scientists from the University of Notre Dame work
+with local groups to develop a “Misinformation Early Warning System” that scrapes
+approximately 8500 images per day from Indonesian social media on Twitter,
+Instagram, Facebook based on misinformation keywords identified by local partners.
+Analysis is then shared with a consortium of journalists, media organizations, and fact-
+checking agencies, which in turn raise public awareness, conduct media literacy
+initiatives, and support deeper investigative reporting into disinformation,
+disinformation actors, and malign influence in order to build greater societal resilience.
+● USAID also has some capabilities in monitoring public facing messages and applies low-level
+licensing social media tools, for example:
+○
+| Critical Mention |  |  |  | is used by USAID/Global Health. |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| NodeXL basic |  |  | is used for stakeholder analysis as part of USAID/Cambodia's |  |  |  |  |
+| strategy | development. |  |  |  |  |  |  |
+| TweetDeck |  | USAID OIG uses TweetDeck to monitor its twitter account and follows |  |  |  |  |  |
+| relevant | partners in the OIG community, the media, other departments and |  |  |  |  |  |  |
+| agencies, and Congress. |  |  |  |  | ● | Vocus | is used by USAID/LPA. |
+
+[Table 2 as CSV](../tables/batch-2-171-2.csv)
+○
+
+○
 
 2. Mechanisms
 
 [page 6]
 SENSITIVE BUT UNCLASSIFIED
 
-                                                                                                       6
-     ●   USAID lacks a dedicated mechanism or rapid response capability which specifically aims to
-         counter emerging or long term information ecosystem challenges. Existing mechanisms such as
-         INSPIRES, CSII, GEPT, etc. have served as the primary means to address mis- dis- and mal-
-         information issues.
+6
+
+● USAID lacks a dedicated mechanism or rapid response capability which specifically aims to
+counter emerging or long term information ecosystem challenges. Existing mechanisms such as
+INSPIRES, CSII, GEPT, etc. have served as the primary means to address mis- dis- and mal-
+information issues.
 
 3. Platform Engagement.
 
-     ●   USAID lacks a strategy to effectively engage social media and tech companies on information
-         disorder related issues. Additional clarity is also needed with how platform engagement is
-         managed within the interagency. USAID has had some exploratory conversations with social
-         media and tech companies to engage on information related concerns. These preliminary
-         conversations have focused on understanding each company’s organizational approach to
-         addressing information challenges in line with their unique user base, platform features,
-         community standards, and terms of service. These conversations are in line with USAID’s
-         Private Sector Engagement strategy and based on the U.S. Government’s strong commitment to
-         human rights, including freedom of speech, right to privacy and safety.
+● USAID lacks a strategy to effectively engage social media and tech companies on information
+disorder related issues. Additional clarity is also needed with how platform engagement is
+managed within the interagency. USAID has had some exploratory conversations with social
+media and tech companies to engage on information related concerns. These preliminary
+conversations have focused on understanding each company’s organizational approach to
+addressing information challenges in line with their unique user base, platform features,
+community standards, and terms of service. These conversations are in line with USAID’s
+Private Sector Engagement strategy and based on the U.S. Government’s strong commitment to
+human rights, including freedom of speech, right to privacy and safety.
 
 4.
 
@@ -264,16 +281,18 @@ a lack of understanding of effectiveness of current programs.
 
 4. Intra- and Inter-agency Organizations.
 
-            ○   GEC
-            ○   Department of Defense.
+○ GEC
+○ Department of Defense.
 
 5. USAID Mis- Dis- and Mal- Information Strategy?
-    ● USAID lacks a comprehensive agency wide strategy to address information disorder threats.
-    ● Countering Malign Kremlin Influence (CMKI) Development Framework . USAID created
-       the Countering Malign Kremlin Influence (CMKI) Development Framework to respond to an
-       open assault on democracies and market economies and to safeguard the development gains
-       that our partners have worked so hard to achieve.
-    ●
+| ● | USAID lacks a comprehensive agency wide strategy to address information disorder threats. |  |  |
+| --- | --- | --- | --- |
+|  | Countering Malign Kremlin Influence (CMKI) Development Framework . |  | USAID created |
+|  | the Countering Malign Kremlin Influence (CMKI) Development Framework to respond to an |  |  |
+|  | open assault on democracies and market economies and to safeguard the development gains |  |  |
+|  | that | our partners have worked so hard to achieve. |  |
+
+●
 
 OPPORTUNITIES AND RECOMMENDATIONS.
 

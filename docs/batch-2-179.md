@@ -5,54 +5,45 @@
 - Filename: IRC Meeting Cadence.docx - Google Docs.pdf
 
 [page 1]
-​IRC Meeting Cadence​
+IRC Meeting Cadence
 
-​Full IRC: Monthly (first Monday of every month)​
-         ​First 20 minutes for updates from committees (5 minutes each)​
-          ​Remaining 40 minutes for other items​
-           ​Quarterly meeting fully focused on OKRs​
+Full IRC: Monthly (first Monday of every month)
 
-I​RC leadership/​​planning (Vera, Chris, Andrea, Kayla): Monthly (last Tuesday of every month to​
- ​inform following week’s full IRC meeting)​
+First 20 minutes for updates from committees (5 minutes each)
 
-I​RC committee leads: Monthly (last Wednesday of every month to inform following week’s full​
- ​IRC meeting)​
+Remaining 40 minutes for other items
 
-​Senior leadership: Every two months​
+Quarterly meeting fully focused on OKRs
 
-​Committees:​
-   ​●​ ​Programming​
-    ​●​ ​Risk​
-     ​●​ ​Communications​
-      ​●​ ​External engagement​
+IRC leadership/ p lanning (Vera, Chris, Andrea, Kayla): Monthly (last Tuesday of every month to
 
-                     ​Full IRC​         ​IRC leadership​    I​RC committee​    ​ enior​
-                                                                               S
-                                                             ​leads​           ​leadership​
+inform following week’s full IRC meeting)
 
- ​January​           ​Jan 8​            ​Jan 30​            ​Jan 31​           ​N/​​A​
+IRC committee leads: Monthly (last Wednesday of every month to inform following week’s full
 
- ​February​          ​Feb 5​            ​Feb 27​            ​Feb 28​           ​ eb 6, meeting​
-                                                                               F
-                                                                               ​with Lutz, EEAS​
+IRC meeting)
 
- ​March​             ​ ar 4​
-                     M                  ​Mar 26​            ​Mar 27​           ​N/​​A​
-                     ​Potentially​
-                      ​hosting Andy​
-                       ​Pryce​
+Senior leadership: Every two months
 
- ​April​             ​April 1​          ​April 30​          ​May 1​            ​TBD​
+Committees:
 
-                     ​OKRs​
+● Programming
 
- ​May​               ​May 6​            ​May 28​            ​May 29​           ​N/​​A​
+● Risk
 
- ​June​              ​June 3​           ​June 25​           ​June 26​          ​TBD​
+● Communications
 
- ​July​              ​July 1​           ​July 30​           ​July 31​          ​N/​​A​
+● External engagement
 
-                     ​OKRs​
+|  | Full IRC | IRC leadership | IRC committee leads | Senior leadership |
+| --- | --- | --- | --- | --- |
+| January | Jan 8 | Jan 30 | Jan 31 | N/ A |
+| February | Feb 5 | Feb 27 | Feb 28 | Feb 6, meeting with Lutz, EEAS |
+| March | Mar 4 Potentially hosting Andy Pryce | Mar 26 | Mar 27 | N/ A |
+| April | April 1 OKRs | April 30 | May 1 | TBD |
+| May | May 6 | May 28 | May 29 | N/ A |
+| June | June 3 | June 25 | June 26 | TBD |
+| July | July 1 OKRs | July 30 | July 31 | N/ A |
 
 [page 2]
 ​August​   ​Aug 5​   ​Aug 27​   ​Aug 28​   ​TBD​

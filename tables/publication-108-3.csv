@@ -1,0 +1,15 @@
+Program Types,,,Program Public Nature,
+Title,Type,Definition,Title,Definition
+Content Moderation,Topic,Inform content moderation efforts.,Promoted,Program information and how to participate is easily found and actively promoted by the company.
+Policy Feedback,Mechanism,Provide feedback on company policies.,Public,Program information and how to participate is easily found but NOT actively promoted.
+Enforcement,Mechanism,Identify and report on violations to existing company policies.,Semi-Public,"Program is not conceiled. But, it not actively promoted or easy to find information about or to know if/how a group can participate."
+Incident Response,Mechanism,,Private,Information about program is not shared publicly. Participants may be asked to sign an NDA. Participation may be invite only.
+Guidance/Training,Mechanism,Support development of customized guidance/training for targeted HRD,Private (Sensitive),Company actively tries to limit information about the program from being shared publicly. Participants may be asked to sign an NDA. Participation is invite only.
+Attacks ON Platform,Topic,"Targeted attacks which compromise specific accounts (via account takeover, unauthorized access, coerced access, etc.) or the platform/service/application/device(s) itself (possibly due to known or unknown vulnerabilities) in service of repressive digital surveilance, censorship or further attacks against HRDs. (This includes working with civil society when vulnerabilities are identfieid which are being actively used against HRDs.)",,
+Attacks USING Platform,Topic,"Non-Content based attacks using the platform. (i.e. Mass reporting of content, sending malicious files/links to the victim using the platform, using geolocation to track down targets in physical spaces.)",Access Types,
+Social Engineering,Topic,"Content based attacks on a platform which are in service of further attacks against HRDs. (i.e. impersonation, fraudulent identities,",Title,Definition
+Abuse,Topic,"An attacker behaves in a hostile or offensive manner towards affected individual(s). (includes threats, intimidation, abusive behavior, bullying, exposure of sensitive/abusive information or content, etc.)",1-1 Partnership,One on One partnership between company and a single civil society organization
+General DigiSec,Topic,Digital Security information/knowledge which is not specifically related to protecting oneself using a specific companies platform.,Closed,Access is restricted to an group which has already been determined and is not accepting more members.
+Enhanced Protection,Mechanism,Additional protections/monitoring/services by a company for participating civil society organizations.,Open,New membership is open for more civil society to join.
+Product Design,Mechanism,Provide feedback on design of companies products.,,
+Human Rights by Design,Topic,"BSR Definition: A “human rights by design” approach would depend on the capability of three professional communities—business and human rights teams, research and design teams, and sales and marketing teams—to fully integrate human rights considerations into the development of products, services, and technologies.",,

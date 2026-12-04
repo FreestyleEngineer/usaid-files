@@ -7,59 +7,11 @@
 [page 1]
 Tuesday Group Planning
 
-                                                            Coordinator: Susan Abbott, Information Resilience
-Team-led event: I'll send out the invite and pester         and Tech Advisor, suabbott@usaid.gov
-you from time to time, but this should be a team-led
-event. Someone from the team should serve as the
-main coordinator, communicate with speakers, and
-moderate/chair the session. I do like to have a short
-touch base with the coordinator to go over this and
-answer any questions.
+| Team-led event: I'll send out the invite and pester you from time to time, but this should be a team-led event. Someone from the team should serve as the main coordinator, communicate with speakers, and moderate/chair the session. I do like to have a short touch base with the coordinator to go over this and answer any questions. | Coordinator: Susan Abbott, Information Resilience and Tech Advisor, suabbott@usaid.gov |
+| --- | --- |
+| Invite title/blurb/bio: Each talk should have a (1) Title, (2) short blurb, and (3) short bios of speakers at least 12 calendar days before the talk. As a default, E&L will send invites at least 10 calendar days before the talk and will send one reminder the day before, but let us know if you have other thoughts. | Title:What’s Working and Why: A Stocking Taking of USAID Information Integrity And Resilience Activities Blurb: Members of the Global Trends and Technology Team will share findings, including insights from case studies, from a recent in-depth Program Review carried out by a research team with NORC, University of Chicago. The Program Review draws on information from 23 USAID-funded projects implemented in 22 countries in all regions where USAID works, including three regional and global projects. The NORC team, in conjunction with representatives from USAID and some implementing partners, took stock of current activities and approaches, indicators being used for monitoring and evaluation (M&E), and the theories of change (TOCs) that guide activities. The NORC team research provides a stocktaking of USAID’s information integrity and resilience (IIR) activities around the world. It comes at a critical time for the agency and development partners. On the one hand, there is a growing sense that information manipulation poses serious threats to democratic institutions, health interventions, and broad foreign policy objectives related to peace and stability. In response, USAID and other partners have expanded support to projects that aim to increase the supply of high quality information from independent, credible sources and build societal resilience to information manipulation from malign actors, including anti- democratic leaders and foreign governments. Bios: Beatrice Reaud, Ph.D. is Senior Advisor Office of Global Trends and Technology, Democracy, Human Rights and Governance Bureau, USAID. Susan Abbott is the Information Resilience and Tech Advisor, also with the Global Trends and Technology Team Dr. Beatrice Reaud brings over twenty years of experience at federal, state, and local levels, working both in academia and with the non- profit community, starting her career |
 
-                                                            Title:What’s Working and Why: A Stocking Taking of
-Invite title/blurb/bio: Each talk should have a (1)         USAID Information Integrity And Resilience Activities
-Title, (2) short blurb, and (3) short bios of speakers at
-least 12 calendar days before the talk. As a default,       Blurb: Members of the Global Trends and
-E&L will send invites at least 10 calendar days before      Technology Team will share findings, including
-the talk and will send one reminder the day before,         insights from case studies, from a recent in-depth
-but let us know if you have other thoughts.                 Program Review carried out by a research team with
-                                                            NORC, University of Chicago. The Program Review
-                                                            draws on information from 23 USAID-funded projects
-                                                            implemented in 22 countries in all regions where
-                                                            USAID works, including three regional and global
-                                                            projects. The NORC team, in conjunction with
-                                                            representatives from USAID and some implementing
-                                                            partners, took stock of current activities and
-                                                            approaches, indicators being used for monitoring and
-                                                            evaluation (M&E), and the theories of change (TOCs)
-                                                            that guide activities.
-
-                                                            The NORC team research provides a stocktaking of
-                                                            USAID’s information integrity and resilience (IIR)
-                                                            activities around the world. It comes at a critical time
-                                                            for the agency and development partners. On the
-                                                            one hand, there is a growing sense that information
-                                                            manipulation poses serious threats to democratic
-                                                            institutions, health interventions, and broad foreign
-                                                            policy objectives related to peace and stability. In
-                                                            response, USAID and other partners have expanded
-                                                            support to projects that aim to increase the supply of
-                                                            high quality information from independent, credible
-                                                            sources and build societal resilience to information
-                                                            manipulation from malign actors, including anti-
-                                                            democratic leaders and foreign governments.
-
-                                                            Bios: Beatrice Reaud, Ph.D. is Senior Advisor
-                                                            Office of Global Trends and Technology,
-                                                            Democracy, Human Rights and Governance Bureau,
-                                                            USAID. Susan Abbott is the Information Resilience
-                                                            and Tech Advisor, also with the Global Trends and
-                                                            Technology Team
-
-                                                            Dr. Beatrice Reaud brings over twenty years of
-                                                            experience at federal, state, and local
-                                                            levels, working both in academia and with the non-
-                                                            profit community, starting her career
+[Table 1 as CSV](../tables/batch-2-056-1.csv)
 
 [page 2]
 as a grant writer for eleven childcare centers in public
@@ -175,113 +127,34 @@ era. She is the co-chair of the International
 Association of Media and Communication Media
 
 [page 4]
-Sector Development Working Group. In May 2024,
-                                                             she will teach Development Communications
-                                                             courses as part of Regis University’s Master of
-                                                             Development Practice.
+|  | Sector Development Working Group. In May 2024, she will teach Development Communications courses as part of Regis University’s Master of Development Practice. |
+| --- | --- |
+| Date/time: There is some flexibility on timing but it needs to be on a Tuesday from 9am-10am. Ideally, it is the 3rd Tuesday of the month. | Date: November 28, 2023 9-10 |
+| Prepping the speaker(s): Please share this information for presenters document and discuss. There should be at least one short meeting with the presenters prior to the Tuesday Group. Some groups may opt to do a dry run. Make sure they join 10 minutes early to test audio, video, and any screen sharing. Don’t forget to send a thank you afterwards. |  |
+| Audience: Talks are internal. The default invitee list is the DRG Center, Sector Council, and ACTF, but we can drop the Sector Council or add the DRG Cadre depending on your preferred audience. | Audience: All |
+| Recording: We do have the option to record the event for those that can't attend but it is entirely up to you. Recording is not recommended if you want a rich conversation about USAID strategy among participants but preferred if it is more of a presentation of publicly available information. If you do want to record, you just need to get consent from the speaker and you have to read a little statement at the beginning of the session (see run of show). |  |
+| KMOL: After the session, (1) I’m happy to send out a thank you note with any resources. Just write something up and I’ll send it along. (2) Please write up a blurb to include in the FO updates and submit through your regular team submission. (3) Please add your event to the DRG Center’s Event Registry. |  |
 
-                                                             Date: November 28, 2023 9-10
-Date/time: There is some flexibility on timing but it
-needs to be on a Tuesday from 9am-10am. Ideally, it
-is the 3rd Tuesday of the month.
+[Table 2 as CSV](../tables/batch-2-056-2.csv)
 
-Prepping the speaker(s): Please share this
-information for presenters document and discuss.
-There should be at least one short meeting with the
-presenters prior to the Tuesday Group. Some groups
-may opt to do a dry run. Make sure they join 10
-minutes early to test audio, video, and any screen
-sharing. Don’t forget to send a thank you afterwards.
+Tuesday Group Run of Show Template
 
-                                                             Audience: All
-Audience: Talks are internal. The default invitee list
-is the DRG Center, Sector Council, and ACTF, but
-we can drop the Sector Council or add the DRG
-Cadre depending on your preferred audience.
-
-Recording: We do have the option to record the
-event for those that can't attend but it is entirely up to
-you. Recording is not recommended if you want a
-rich conversation about USAID strategy among
-participants but preferred if it is more of a
-presentation of publicly available information. If you
-do want to record, you just need to get consent from
-the speaker and you have to read a little statement at
-the beginning of the session (see run of show).
-
-KMOL: After the session, (1) I’m happy to send out a
-thank you note with any resources. Just write
-something up and I’ll send it along. (2) Please write
-up a blurb to include in the FO updates and submit
-through your regular team submission. (3) Please
-add your event to the DRG Center’s Event Registry.
-
-                               Tuesday Group Run of Show Template
 Teams are welcome to use alternative formats; however, this is a standard run of show template that you are
-                                      welcome to use if it is helpful.
+
+welcome to use if it is helpful.
 
 [page 5]
-10-15 minutes Moderator and speakers log in and check audio, video, and screen sharing
-before start
+| 10-15 minutes before start | Moderator and speakers log in and check audio, video, and screen sharing |  |
+| --- | --- | --- |
+| Intro | Host: Welcome everyone, we’ll get started in just a few minutes Host: Hello everyone and welcome to this month’s Tuesday Group. Thanks to you all for joining today. I’m XXXX from the XXX Team, which is coordinating this month’s session. We are very excited to welcome X for a talk entitled Y. After the presentation we will have some time for questions and answers. We ask that you please use the Question and Answer function rather than the chat to pose questions. You can find this by clicking on the shapes icon in the bottom right of your screen. We also encourage you to upvote questions that you also would like to hear the answer to. Please feel free to use the chat for any comments. Today’s talk will be recorded and the links to recordings will be available in the calendar invite. I have a brief statement that I’m going to read verbatim NOTICE: The DRG Center advises participants that the meeting will be recorded and that the recording could be released to members of the public (e.g., if subject to a FOIA request). As a reminder to all participants, no internal Agency deliberations should be discussed in this talk and no classified, sensitive but unclassified (SBU), or procurement sensitive information should be shared. To avoid or minimize the collection of personally identifiable information (PII), participants are asked to refrain from providing PII when coming off mute to ask questions or make comments. Any PII shared will be handled in accordance with USAID’s Privacy and Security policies and applicable Federal law. Attendees who do not want to be recorded should remain muted. Attendees can also participate by posting any questions for the speakers in the Q&A feature. [Insert as applicable: There will also be an unrecorded question and answer session after the presentation where USAID staff can ask questions]. Host or other: HIT RECORD I want to welcome our speakers today ● Couple sentences on speaker S/he is going to be presenting today on Y. ● Couple of sentences on presentation and why it is important Without further ado let me turn it over to X | 5 min |
+| Presentation |  | 20 minutes |
+| Post- Presentation | Host: Many thanks…. | 30 minutes |
 
-Intro           Host: Welcome everyone, we’ll get started in just a few minutes                        5 min
-
-                Host: Hello everyone and welcome to this month’s Tuesday Group. Thanks to
-                you all for joining today. I’m XXXX from the XXX Team, which is coordinating
-                this month’s session. We are very excited to welcome X for a talk entitled Y.
-
-                After the presentation we will have some time for questions and answers. We
-                ask that you please use the Question and Answer function rather than the chat
-                to pose questions. You can find this by clicking on the shapes icon in the bottom
-                right of your screen. We also encourage you to upvote questions that you also
-                would like to hear the answer to. Please feel free to use the chat for any
-                comments.
-
-                Today’s talk will be recorded and the links to recordings will be available in the
-                calendar invite. I have a brief statement that I’m going to read verbatim
-
-                NOTICE: The DRG Center advises participants that the meeting will be
-                recorded and that the recording could be released to members of the public
-                (e.g., if subject to a FOIA request). As a reminder to all participants, no internal
-                Agency deliberations should be discussed in this talk and no classified, sensitive
-                but unclassified (SBU), or procurement sensitive information should be shared.
-                To avoid or minimize the collection of personally identifiable information (PII),
-                participants are asked to refrain from providing PII when coming off mute to ask
-                questions or make comments. Any PII shared will be handled in accordance
-                with USAID’s Privacy and Security policies and applicable Federal law.
-                Attendees who do not want to be recorded should remain muted. Attendees can
-                also participate by posting any questions for the speakers in the Q&A feature.
-                [Insert as applicable: There will also be an unrecorded question and answer
-                session after the presentation where USAID staff can ask questions].
-
-                Host or other: HIT RECORD
-
-                I want to welcome our speakers today
-                    ● Couple sentences on speaker
-
-                S/he is going to be presenting today on Y.
-                   ● Couple of sentences on presentation and why it is important
-
-                Without further ado let me turn it over to X
-
-Presentation                                                                                           20
-                                                                                                       minutes
-
-Post-           Host: Many thanks….                                                                    30
-Presentation                                                                                           minutes
+[Table 3 as CSV](../tables/batch-2-056-3.csv)
 
 [page 6]
-Q&A       We have some time remaining for questions, answers, and discussion. Just a
-          reminder to please use the Question and Answer function rather than the chat to
-          pose questions. You can find this by clicking on the shapes icon in the bottom
-          right of your screen. We also encourage you to upvote questions that you also
-          would like to hear the answer to. Please feel free to use the chat for any
-          questions.
+| Q&A | We have some time remaining for questions, answers, and discussion. Just a reminder to please use the Question and Answer function rather than the chat to pose questions. You can find this by clicking on the shapes icon in the bottom right of your screen. We also encourage you to upvote questions that you also would like to hear the answer to. Please feel free to use the chat for any questions. Let me start with an initial question …. ● Recommend having a question prepared in case there are not any immediate questions |  |
+| --- | --- | --- |
+| Wrap-up | Host: That brings us to time. Many thanks to X for joining us today sharing their knowledge and the learning that has come out of this work. The recording and materials will be linked to the invitation for those that couldn’t join. | 1 minute |
 
-          Let me start with an initial question ….
-              ● Recommend having a question prepared in case there are not any
-                 immediate questions
-
-Wrap-up   Host: That brings us to time. Many thanks to X for joining us today sharing their   1
-          knowledge and the learning that has come out of this work. The recording and        minute
-          materials will be linked to the invitation for those that couldn’t join.
+[Table 4 as CSV](../tables/batch-2-056-4.csv)

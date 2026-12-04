@@ -6,12 +6,10 @@
 - Note: Pages without a usable text layer were recognized by OCR.
 
 [page 1]
-Information Resilience
-Council Briefing
-
-December 6, 2022
-
-                   SENSITIVE BUT UNCLASSIFIED   1
+| Information Resilience Council Briefing December 6, 2022 |  |
+| --- | --- |
+| SENSITIVE BUT UNCLASSIFIED 1 |  |
+|  | 1 |
 
 [page 2]
 Agenda
@@ -51,10 +49,13 @@ Africa
                              SENSITIVE BUT UNCLASSIFIED                                 4
 
 [page 5]
-The Current State of Communications at
-Missions
+| The Current State of Communications at Missions |  |  |
+| --- | --- | --- |
+|  | The Current State of Communications at Missions |  |
+|  | SENSITIVE BUT UNCLASSIFIED 5 |  |
+|  |  | 5 |
 
-               SENSITIVE BUT UNCLASSIFIED   5
+[Table 2 as CSV](../tables/batch-2-122-2.csv)
 
 [page 6]
 Communication Needs at Mission Outweigh Agency Capacity
@@ -78,21 +79,15 @@ DOC Responsibilities
                                       SENSITIVE BUT UNCLASSIFIED   6
 
 [page 7]
-Funding Needs for Communications Surpass Mission
- Allocations
+| Funding Needs for Communications Surpass Mission Allocations Convince Mission Directors on the importance of budget for DOCs and continuous training. In the last few years, we went from no social media to Facebook, Twitter, Instagram, video production and each of them has so many changes on (a) monthly basis. It's hard to catch up when there are so many other things. DOCs reported that 59% of Missions have a communications budget of $25,000 or less SENSITIVE BUT UNCLASSIFIED 7 |  |  |  |  |
+| --- | --- | --- | --- | --- |
+|  |  |  | munications Surpass Mission Convince Mission Directors on the importance of budget for DOCs and continuous training. In the last few years, we went from no social media to Facebook, Twitter, Instagram, video production and each of them has so many changes on (a) monthly basis. It's hard to catch up when there are so many other things. NSITIVE BUT UNCLASSIFIED 7 |  |
+|  | DOCs reported that 59% of Missions have a communications budget of $25,000 or less |  |  |  |
+|  |  |  | NSITIVE BUT UNCLASSIFIED |  |
+|  |  | SE |  |  |
+|  |  |  |  | 7 |
 
-                                                Convince Mission Directors on the
-                                              importance of budget for DOCs and
-                                             continuous training. In the last few years,
-                                             we went from no social media to Facebook,
-                                               Twitter, Instagram, video production and
-                                               each of them has so many changes on (a)
-                                               monthly basis. It's hard to catch up when
-DOCs reported that 59% of Missions
-                                                   there are so many other things.
-have a communications budget of
-         $25,000 or less
-                                 SENSITIVE BUT UNCLASSIFIED                                7
+[Table 3 as CSV](../tables/batch-2-122-3.csv)
 
 [page 8]
 Communications Is Not Prioritized as a Core Function
@@ -200,17 +195,15 @@ Projected reach: 30.5 million impressions (opportunity to see)
                                                    SENSITIVE BUT UNCLASSIFIED                                                                   14
 
 [page 15]
-Kenya Food Security Digital Ad Pilot
-
-                                                   15
-                      SENSITIVE BUT UNCLASSIFIED
+| Kenya Food Security Digital Ad Pilot |  |
+| --- | --- |
+| SENSITIVE BUT UNCLASSIFIED 15 | 15 |
 
 [page 16]
-Information Resilience
-Council Briefing:
-Programming Working Group
-
-              SENSITIVE BUT UNCLASSIFIED   16
+| Information Resilience Council Briefing: Programming Working Group |  |
+| --- | --- |
+| SENSITIVE BUT UNCLASSIFIED 16 |  |
+|  | 16 |
 
 [page 17]
 Programs: Context and Emerging Themes
@@ -244,9 +237,12 @@ Moldova and Indonesia
 SENSITIVE BUT UNCLASSIFIED
 
 [page 19]
-Georgia Information Integrity Program
+| Georgia Information Integrity Program SENSITIVE BUT UNCLASSIFIED 19 |  |  |  |
+| --- | --- | --- | --- |
+|  | SENSITIVE BUT UNCLASSIFIED | 19 |  |
+|  |  |  | 19 |
 
-                    SENSITIVE BUT UNCLASSIFIED   19
+[Table 6 as CSV](../tables/batch-2-122-6.csv)
 
 [page 20]
 Indonesia: Advancing Media Literacy to New Digital Arrivals
@@ -273,12 +269,10 @@ communications and security efforts - pending funding)
 SENSITIVE BUT UMCLASSIFIED *
 
 [page 22]
-Information Resilience
-Council Briefing:
-Operational Risk Working
-Group
-
-               SENSITIVE BUT UNCLASSIFIED   22
+| Information Resilience Council Briefing: Operational Risk Working Group |  |
+| --- | --- |
+| SENSITIVE BUT UNCLASSIFIED 22 |  |
+|  | 22 |
 
 [page 23]
 Operational Risk
@@ -309,12 +303,10 @@ Preliminary Recommendations/ Next Steps/Asks
                                 SENSITIVE BUT UNCLASSIFIED               24
 
 [page 25]
-Information Resilience
-Council Briefing:
-External Engagement
-Working Group
-
-                SENSITIVE BUT UNCLASSIFIED   25
+| Information Resilience Council Briefing: External Engagement Working Group |  |
+| --- | --- |
+| SENSITIVE BUT UNCLASSIFIED 25 |  |
+|  | 25 |
 
 [page 26]
 External Engagement

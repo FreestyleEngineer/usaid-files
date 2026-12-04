@@ -402,31 +402,41 @@ FOR USAID INTERNAL USE ONLY - DO NOT FORWARD TO IMPLEMENTING PARTNERS
 
 Q #19: Where can I find additional guidance?
 
-    A. Please contact your GC or RLO and contact Chioma Ayogu (cayogu@usaid.gov),
-       Meghan Metcalf (mmetcalf@usaid.gov) and Jahn Olson (jolson@usaid.gov) for
-       additional guidance regarding specific scenarios or upcoming engagements.
+A. Please contact your GC or RLO and contact Chioma Ayogu (cayogu@usaid.gov),
 
-       Additional Resources
-         ● Agency Guidance on Information Integrity and Resilience (IIR) Guidance (New)
-         ● Interim White House Guidance on Tech Engagement
-                 ○ GC Summary
-         ● State Department Guidance and Resources
-                 ○ 24 STATE 27966 (Promoting Information Integrity and Resilience (New)
-                 ○ REFTEL A ( 23 STATE 79110) (State’s Guidance on compliance with the
-                    preliminary injunction (PI) issued in Missouri v. Biden)
-                 ○ REFTEL B ( 23 STATE 81494) (State’s guidance in light of the stay of the
-                    PI)
-                 ○ REFTEL C (21 STATE 35924) (Department Guidance Concerning
-                    Engaging Online Platforms Regarding the Removal or Retention of
-                    Content on Third Party Accounts)
-                 ○ REFTEL D ( 21 STATE 36050) (Department Guidance Concerning
-                    Engaging Online Platforms Regarding the Removal or Retention of
-                    Content on Third Party Accounts)
-                 ○ 23 STATE 108554 (Updated Guidance in Light of Fifth Circuit Decision in
-                    State of Missouri, et al. v. Joseph R. Biden Jr., et al.)
-                 ○ Guidance on Flagging Impersonation Accounts (10 FAM 184)
-                 ○ Guidance on flagging content that violates the social media company’s
-                    terms of use (10 FAM 185(d))
+Meghan Metcalf (mmetcalf@usaid.gov) and Jahn Olson (jolson@usaid.gov) for
+
+additional guidance regarding specific scenarios or upcoming engagements.
+
+Additional Resources
+
+● Agency Guidance on Information Integrity and Resilience (IIR) Guidance (New)
+
+● Interim White House Guidance on Tech Engagement
+
+○ GC Summary
+
+● State Department Guidance and Resources
+|  | 24 STATE 27966 (Promoting Information Integrity and Resilience (New) |  |  |  |
+| --- | --- | --- | --- | --- |
+|  | REFTEL A ( 23 STATE 79110) |  | (State’s Guidance on compliance with the |  |
+|  | preliminary injunction (PI) issued in Missouri v. Biden) |  |  |  |
+| ○ | REFTEL B ( 23 STATE 81494) |  | (State’s guidance in light of the stay of the |  |
+|  | PI) |  |  |  |
+| ○ | REFTEL C (21 STATE 35924) |  | (Department Guidance Concerning |  |
+|  | Engaging Online Platforms Regarding the Removal or Retention of |  |  |  |
+|  | Content on Third Party Accounts) |  |  |  |
+|  | REFTEL D ( 21 STATE 36050) |  |  | (Department Guidance Concerning |
+|  | Engaging Online Platforms Regarding the Removal or Retention of |  |  |  |
+|  | Content on Third Party Accounts) |  |  |  |
+| ○ | 23 STATE 108554 | (Updated Guidance in Light of Fifth Circuit Decision in |  |  |
+|  | State of Missouri, et al. v. Joseph R. Biden Jr., et al.) |  |  |  |
+|  | Guidance on Flagging Impersonation Accounts (10 FAM 184) |  |  |  |
+|  | Guidance on flagging content that violates the social media company’s |  |  |  |
+|  | terms of use (10 FAM 185(d)) |  |  |  |
+
+[Table 1 as CSV](../tables/publication-105-1.csv)
 
 9
-                                                               Last Updated: 09/27/2024
+
+Last Updated: 09/27/2024

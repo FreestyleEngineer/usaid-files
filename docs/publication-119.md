@@ -62,20 +62,21 @@ Our policy requires that any advertiser who wants to create or edit ads referenc
 through the authorization process, place "Paid for by" disclaimers on ads and have these ads enter the Ad Library. This
 includes any person creating, modifying, publishing or pausing electoral or political ads.
 
-To do this, advertisers must send a document to confirm their identity, verify their location and provide more information
-about the person or organization responsible for the ad. They should do this by placing the "Paid for" disclaimer on
-advertisements about elections or politics. These ads will be publicly available in the Ad Library for seven years.
+| To do this, advertisers must send a document to | confirm their identity, | verify their location and provide more information |  |  |
+| --- | --- | --- | --- | --- |
+| about the person or organization responsible for the ad. They should do this by placing the "Paid for" disclaimer on |  |  |  |  |
+| advertisements about elections or politics. These ads will be publicly available in the |  |  | Ad Library | for seven years. |
 
 This requirement applies to anyone who takes action on ads that reference the aforementioned categories such as
 starting or pausing ads, adjusting targeting or any other function related to ad management.
 
 Useful collection of resources:
 
-                                                               Getting Started with Ads about Elections or Politics
-                                                               Get Authorized to Run Ads about Social Issues, Elections or Politics
-                                                               Policy Education Guide: Ads About Social Issues, Elections or Politics
-                                                               Availability for Ads about Social Issues, Elections or Politics
-                                                               Manage Disclaimers
+Getting Started with Ads about Elections or Politics
+Get Authorized to Run Ads about Social Issues, Elections or Politics
+Policy Education Guide: Ads About Social Issues, Elections or Politics
+Availability for Ads about Social Issues, Elections or Politics
+Manage Disclaimers
 
 New “Page Name” Disclaimer Option:
 
@@ -94,15 +95,15 @@ Zloty. More information is available here.
 
 From: Amy Malessa <amalessa@usaid.gov>
 Sent: Wednesday, April 26, 2023 8:39 AM
-To: Molly Montgomery <        @meta.com>; Teddy Wilhite <       @meta.com>; Oskar Braszczyński
-<            @meta.com>
+To: Molly Montgomery < @meta.com>; Teddy Wilhite < @meta.com>; Oskar Braszczyński
+< @meta.com>
 Cc: Jenna Tajchman <jtajchman@usaid.gov>; Oksana Bedenko <obedenko@usaid.gov>; Shannon Maguire
 <smaguire@usaid.gov>
 Subject: Re: Thank you and next steps from today's call
 
-Hi Mol y I hope you e having a g eat week! hanks again o making the ime to chat w th us last week I have a e d ca l w th ou eam on   iday Is the e any n o ma ion that I might sha e w th them? A ong the l nes o the bu le s
+Hi Moly I hope youe having a geat week! hanks again o making the ime to chat wth us last week I have a ed cal wth ou eam on iday Is thee any nomaion that I might shae wth them? Aong the lnes o the bules
 
-                                                                                                                                                                                                                                2/4
+2/4
 
 [page 3]
 Pe ee

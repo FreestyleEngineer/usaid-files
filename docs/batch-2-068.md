@@ -50,47 +50,80 @@ Myanmar in 2017, which directly fueled the Rohingya genocide.
 
 [page 2]
 Reports have also noted that social media platforms tend to be overly responsive to content
+
 removal requests from governments, particularly in authoritarian contexts that are profitable for
+
 platforms. Content moderation in these situations in effect suppresses free expression and
+
 abets efforts to restrict civic space. In conflict contexts, governments and government-affiliated
+
 non-state actors are known to spuriously flag content for removal, such as videos or photos of
+
 war-time atrocities posted by independent journalists and human rights defenders. Platforms
+
 generally have not devoted sufficient resources to ensuring this content is appropriately
+
 moderated and preserved and archived for human rights documentation purposes.
 
 Trust, safety, and related information integrity issues increasingly impact USAID and its
+
 development programs and priorities throughout the world. These issues are particularly
+
 relevant for democracy, human rights, and governance programming and can include:
-    ●​ Targeted technology-facilitated defamation and harassment of civil society, journalists,
-        human rights defenders, and reform-minded politicians and government officials.
-    ●​ Government censorship and restrictions on the free flow of information, including efforts
-        aimed at influencing elections, limiting the ability of citizens to access a variety of
-        information and perspectives, and preventing organized non-violent collective action.
-    ●​ Information campaigns that mobilize anti-democratic actors by scapegoating racial or
-        ethnic minorities, LGBTQI+ communities, and other marginalized groups.
-    ●​ Flooding the information landscape with false, misleading, and/or conflicting information
-        in an organized effort to create confusion, sow distrust and division, and mute civic
-        activism.
+
+● Targeted technology-facilitated defamation and harassment of civil society, journalists,
+
+human rights defenders, and reform-minded politicians and government officials.
+
+● Government censorship and restrictions on the free flow of information, including efforts
+|  | aimed at influencing elections, limiting the ability of citizens to access a variety o |
+| --- | --- |
+|  | information and perspectives, and preventing organized non-violent collective action. |
+| ● Information campaigns that mobilize anti-democratic actors by scapegoating racial or |  |
+
+ethnic minorities, LGBTQI+ communities, and other marginalized groups.
+
+● Flooding the information landscape with false, misleading, and/or conflicting information
+
+in an organized effort to create confusion, sow distrust and division, and mute civic
+
+activism.
 
 To address trust and safety issues in their contexts, Missions can consider a variety of
+
 approaches and resources, including:
-    ●​ Programming that supports civil society, independent media, human rights defenders,
-       and reform-minded politicians and government officials. Depending on the context, this
-       may include:
-           ○​ civil society watchdog and advocacy activities;
-           ○​ content production and fact-checking from independent media outlets;
-           ○​ increased citizen digital literacy; and
-           ○​ increased protections for reformers to address the legal, digital, mental health,
-                and physical security risks they face.
-    ●​ Integrating trust, safety, and information integrity considerations as part of analytical
-       activities that inform Mission strategic planning.
-    ●​ Use development diplomacy and USAID’s convening power to organize interagency and
-       multilateral efforts.
-    ●​ Engage with relevant local and international private sector technology companies to
-       improve communication and coordination on trust and safety issues, in line with U.S.
-       policy and best practices.
-    ●​ Support from DRG Bureau mechanisms and funds. These resources may be able to
-       provide support on a variety of trust and safety issues relevant to Mission priorities.
+| ● Programming that supports civil society, independent media, human rights defenders, |  |
+| --- | --- |
+|  | and reform-minded politicians and government officials. Depending on the context, th |
+|  | may include: |
+
+○ civil society watchdog and advocacy activities;
+
+○ content production and fact-checking from independent media outlets;
+
+○ increased citizen digital literacy; and
+
+○ increased protections for reformers to address the legal, digital, mental health,
+
+and physical security risks they face.
+
+● Integrating trust, safety, and information integrity considerations as part of analytical
+
+activities that inform Mission strategic planning.
+
+● Use development diplomacy and USAID’s convening power to organize interagency and
+
+multilateral efforts.
+
+● Engage with relevant local and international private sector technology companies to
+
+improve communication and coordination on trust and safety issues, in line with U.S.
+
+policy and best practices.
+
+● Support from DRG Bureau mechanisms and funds. These resources may be able to
+
+provide support on a variety of trust and safety issues relevant to Mission priorities.
 
 [page 3]
 U.S. Government engagement with companies on issues of trust and safety, particularly social

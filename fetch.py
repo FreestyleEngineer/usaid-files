@@ -74,6 +74,7 @@ COLUMNS = [
     "filename",
     "sha256",
     "type",
+    "has_tables",
     "from",
     "to",
     "organizations",
@@ -627,11 +628,16 @@ def ocr_page(path: Path, page: int, directory: Path) -> str:
         shutil.rmtree(page_dir, ignore_errors=True)
 
 
-def extract_pdf(path: Path) -> tuple[str, str]:
+def extract_pdf(path: Path, doc_id: str | None = None) -> tuple[str, str, bool]:
+    from extract_tables import pdf_page_replacements
+
     pages = pdf_page_count(path)
+    table_pages = pdf_page_replacements(path, doc_id) if doc_id else {}
     extracted = [pdftotext_page(path, page) for page in range(1, pages + 1)]
     ocr_targets = []
     for page, text in enumerate(extracted, start=1):
+        if page in table_pages:
+            continue
         if not needs_ocr(text):
             continue
         if len([c for c in text if c.isalpha()]) < 40 and not page_has_image(path, page):
@@ -655,7 +661,9 @@ def extract_pdf(path: Path) -> tuple[str, str]:
     shutil.rmtree(work, ignore_errors=True)
     chunks = []
     for page, text in enumerate(extracted, start=1):
-        if page in ocr_text:
+        if page in table_pages:
+            text = table_pages[page]
+        elif page in ocr_text:
             text = ocr_text[page]
         chunks.append(text.strip())
     mode = "extracted"
@@ -666,10 +674,16 @@ def extract_pdf(path: Path) -> tuple[str, str]:
     body = "\n\n".join(
         f"[page {index}]\n{chunk}".rstrip() for index, chunk in enumerate(chunks, start=1) if chunk.strip()
     )
-    return normalize_text(body), mode
+    return normalize_text(body), mode, bool(table_pages)
 
 
-def extract_xlsx(path: Path) -> str:
+def extract_xlsx(path: Path, doc_id: str | None = None) -> tuple[str, bool]:
+    if doc_id:
+        from extract_tables import xlsx_body
+
+        body, has_tables = xlsx_body(path, doc_id)
+        if has_tables:
+            return body, True
     import openpyxl
 
     workbook = openpyxl.load_workbook(path, data_only=True, read_only=True)
@@ -694,7 +708,7 @@ def extract_xlsx(path: Path) -> str:
             sections.append(f"# Sheet: {sheet.title}\n" + "\n".join(rows))
     finally:
         workbook.close()
-    return normalize_text("\n\n".join(sections))
+    return normalize_text("\n\n".join(sections)), False
 
 
 def normalize_text(text: str) -> str:
@@ -1035,6 +1049,7 @@ def load_catalog_rows() -> dict[str, dict]:
             if isinstance(row.get(key), list):
                 row[key] = " | ".join(row[key])
         row["batch"] = str(row.get("batch") or "")
+        row["has_tables"] = "true" if row.get("has_tables") in (True, "true", "True") else "false"
         saved[row["id"]] = {column: row.get(column, "") for column in COLUMNS}
     return saved
 
@@ -1062,6 +1077,7 @@ def extract_and_catalog(records: list[dict], digests: dict[str, str], refresh_su
                 row["summary"] = previous.get((record["id"], ""), "") or (
                     "Video listed on the USAID Files page; the file was not downloaded."
                 )
+            row["has_tables"] = "false"
             rows.append(row)
             continue
         digest = digests[record["id"]]
@@ -1074,17 +1090,21 @@ def extract_and_catalog(records: list[dict], digests: dict[str, str], refresh_su
         ):
             row = saved
             row["batch"] = str(record["batch"])
+            if not row.get("has_tables"):
+                row["has_tables"] = "false"
             rows.append(row)
             log(f"keep {record['id']}")
             continue
         row["sha256"] = digest
         path = ORIGINALS / record["filename"]
         if record["type"] == "pdf":
-            text, mode = extract_pdf(path)
+            text, mode, has_tables = extract_pdf(path, record["id"])
             if mode != "extracted":
                 ocr_docs += 1
         else:
-            text, mode = extract_xlsx(path), "extracted"
+            text, has_tables = extract_xlsx(path, record["id"])
+            mode = "extracted"
+        row["has_tables"] = "true" if has_tables else "false"
         if not text.strip():
             empty_docs += 1
         sender, recipient = parties(text)
@@ -1116,6 +1136,7 @@ def write_catalogs(rows: list[dict]) -> None:
         for row in rows:
             payload = dict(row)
             payload["batch"] = int(row["batch"])
+            payload["has_tables"] = str(row.get("has_tables")).lower() == "true"
             for key in ("organizations", "people", "dollar_amounts"):
                 payload[key] = [part for part in row[key].split(" | ") if part] if row[key] else []
             handle.write(json.dumps(payload, ensure_ascii=False) + "\n")

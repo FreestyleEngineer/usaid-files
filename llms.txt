@@ -8,7 +8,7 @@ The records are U.S. government works. Read the catalog before opening individua
 
 - [catalog.jsonl](catalog.jsonl): one JSON object per record. List fields are arrays.
 - [catalog.csv](catalog.csv): the same rows. `organizations`, `people`, and `dollar_amounts` are joined with ` | `.
-- [docs/](docs/): `docs/<id>.md` has the title, date, source URL, filename, and extracted text. OCR is noted in the header when a page had no usable text layer.
+- [docs/](docs/): `docs/<id>.md` has the title, date, source URL, filename, and extracted text. Ruled tables are Markdown tables. Wide ones also link to [tables/](tables/). OCR is noted in the header when a page had no usable text layer. A scanned table has an HTML comment and blank cells where a character could not be read.
 - [originals/](originals/): unmodified PDFs and spreadsheets. Batch 1 filenames end in the first 12 hex digits of the file's SHA-256. Batch 2 filenames do not.
 - [fetch.py](fetch.py): rebuild. Internet Archive first, then the same filename on usaid.online. Videos are skipped.
 - [README.md](README.md): column definitions and how a row is built.
@@ -20,4 +20,4 @@ Batch 1 ids are `publication-001` through `publication-257`, with no records for
 
 ## Counts
 
-459 catalog rows. Batch 1: 248 records, 245 files (242 PDF, 3 XLSX), 245 docs, 147 docs with OCR, 3 videos not downloaded. Batch 2: 211 records, 211 PDFs, 211 docs, 58 docs with OCR, 0 videos. 0 docs are empty. The page does not state a batch 2 release date.
+459 catalog rows. Batch 1: 248 records, 245 files (242 PDF, 3 XLSX), 245 docs, 147 docs with OCR, 3 videos not downloaded. Batch 2: 211 records, 211 PDFs, 211 docs, 58 docs with OCR, 0 videos. 0 docs are empty. The page does not state a batch 2 release date. `has_tables` is true for 101 documents. Wide tables and the three spreadsheets also have CSVs in `tables/`. Seven scanned grids are marked low-confidence in the doc.

@@ -148,28 +148,17 @@ USAID/Solomon Islands: Lessons Learned
 
 [page 11]
 Keeping Momentum: Next Steps to Scale Campaigns
-Stakeholder            Point of Contact               Communications Product            Timeframe
 
-Interagency partners   DA Isobel Coleman              IRC Strategic Communications      November 2024
-                       and Vera Zakem                 Report
+| Stakeholder | Point of Contact | Communications Product | Timeframe |
+| --- | --- | --- | --- |
+| Interagency partners | DA Isobel Coleman and Vera Zakem | IRC Strategic Communications Report | November 2024 |
+| U.S. Ambassadors | DA Isobel Coleman and Vera Zakem | Cable featuring the IRC Strategic Communications Report | December 2024 |
+| USAID Mission Leadership | DA Isobel Coleman and Vera Zakem | Presentation on existing Global Mission Call | December 2024 |
+| Program Officers (Backstop 02) | LPA DOC Team | Presentation on existing Program Officer Monthly call | December 2024 |
+| Global DOC Network | LPA DOC Team | Community of Practice Case Study Call | December 2024 |
+| Global DOC Network | LPA DOC Team Sensitive B | Continued training for DOCs in ut2 U0nc2las5sifi eod n(S BcU)ampaign elements | January - December 2025 |
 
-U.S. Ambassadors       DA Isobel Coleman              Cable featuring the IRC Strategic December 2024
-                       and Vera Zakem                 Communications Report
-
-USAID Mission          DA Isobel Coleman              Presentation on existing Global   December 2024
-Leadership             and Vera Zakem                 Mission Call
-
-Program Officers       LPA DOC Team                   Presentation on existing          December 2024
-(Backstop 02)                                         Program Officer Monthly call
-
-Global DOC Network     LPA DOC Team                   Community of Practice Case        December 2024
-                                                      Study Call
-
-Global DOC Network     LPA DOC Team                   Continued training for DOCs in    January - December
-                                                                                                             11
-                                                      2025 on campaign elements
-                                          Sensitive But Unclassified (SBU)
-                                                                                        2025
+11
 
 [page 12]
 Overall Successes Across Campaigns
@@ -183,52 +172,34 @@ Overall Successes Across Campaigns
                                                                                         12
 
 [page 13]
-Overall Challenges and Support/Action Recommendations
-Challenges                                   Support and Action Recommendations
+| Overall Challenges and Support/Action Recommendations Challenges Support and Action Recommendations Lack of Missions’ prioritization, comms ● Increase communications capacity and funding (1-3% of total budget) at Missions so we’re funding and standardization across able to maintain a steady drumbeat of reputational campaigns and have access to the Missions. necessary media scraping/reputation tracking tools Missions need. ● Ensure campaigns are supported by communications experts in Regional Mission hubs (Create) to craft culturally relevant messages that will resonate with local audience and engage with followers. Lack of data and insights (polling, media ● Increase research to understand what does and does not change opinions on issues that monitoring, social media scraping) on the are susceptible to information manipulation, like global health and democracy messaging. scale and effects of info. manip. from FMI on USAID’s reputation, security, and risk to our work. Existing bureaucratic hurdles to standing ● Remove bureaucratic hurdles to standing up campaigns - this includes creating easy to up campaigns - financial mechanisms/tools access mechanisms for Mission DOC teams. and technology. ● Obtain technology that can support quick turnaround for immediate threat identification, 13 |  |  |
+| --- | --- | --- |
+|  | Challenges | Support and Action Recommendations |
+|  | Lack of Missions’ prioritization, comms funding and standardization across Missions. | ● Increase communications capacity and funding (1-3% of total budget) at Missions so we’re able to maintain a steady drumbeat of reputational campaigns and have access to the necessary media scraping/reputation tracking tools Missions need. ● Ensure campaigns are supported by communications experts in Regional Mission hubs (Create) to craft culturally relevant messages that will resonate with local audience and engage with followers. |
+|  | Lack of data and insights (polling, media monitoring, social media scraping) on the scale and effects of info. manip. from FMI on USAID’s reputation, security, and risk to our work. | ● Increase research to understand what does and does not change opinions on issues that are susceptible to information manipulation, like global health and democracy messaging. |
+|  | Existing bureaucratic hurdles to standing up campaigns - financial mechanisms/tools and technology. | ● Remove bureaucratic hurdles to standing up campaigns - this includes creating easy to access mechanisms for Mission DOC teams. ● Obtain technology that can support quick turnaround for immediate threat identification, 13 |
+|  |  | research, and implementation of campaigns. |
 
-Lack of Missions’ prioritization, comms      ●   Increase communications capacity and funding (1-3% of total budget) at Missions so we’re
-funding and standardization across               able to maintain a steady drumbeat of reputational campaigns and have access to the
-Missions.                                        necessary media scraping/reputation tracking tools Missions need.
-
-                                             ●   Ensure campaigns are supported by communications experts in Regional Mission hubs
-                                                 (Create) to craft culturally relevant messages that will resonate with local audience and
-                                                 engage with followers.
-
-Lack of data and insights (polling, media    ●   Increase research to understand what does and does not change opinions on issues that
-monitoring, social media scraping) on the        are susceptible to information manipulation, like global health and democracy messaging.
-scale and effects of info. manip. from FMI
-on USAID’s reputation, security, and risk
-to our work.
-
-Existing bureaucratic hurdles to standing    ●   Remove bureaucratic hurdles to standing up campaigns - this includes creating easy to
-up campaigns - financial mechanisms/tools        access mechanisms for Mission DOC teams.
-and technology.
-                                             ●   Obtain technology that can support quick turnaround for immediate threat identification, 13
+[Table 2 as CSV](../tables/batch-2-117-2.csv)
 
 [page 14]
 For Example: USAID vs. EC Comms Resources
+
 EU’s EC INTPA prioritizes communications in the countries where they work:
+
 Clear data showing where EU ranks vis-a-vis FMI actors and funds to support enterprise-wide strategic
+
 communications analysis such as country-level sentiment analysis and social media scraping tools.
 
-Budgets                                     EC INTPA                                                 USAID
+| Budgets | EC INTPA | USAID |
+| --- | --- | --- |
+| Public Opinion Polling | €2.5 Million (public opinion polls/media analysis on EU and malign actors) | $0 (corporate spend, individual Missions only) |
+| Central Comms Budget (LPA- equivalent) | €30 million to use in host countries | $0 to use in host countries (exception DA’s FO funds $299K) ~$1 million (LPA) |
+| Country Comms Budget | €8 Million (Nigeria) | $1 Million (Kenya/East Africa) |
+| Country Program Budget | €100 million (Nigeria) | $470 Million (Kenya/East Africa) |
+| *Marketing/Communications budgets have i % of Operation Budget Gartner 2022 CMO Spend and Strategy Sur | ncreased to 9.5 percent of overall company revenue in 2022 8% vey | , up from 6.4 percent in 2021, according to the >1% |
 
-Public Opinion Polling                      €2.5 Million (public opinion                             $0 (corporate spend, individual
-                                            polls/media analysis on EU and malign                    Missions only)
-                                            actors)
-
-Central Comms Budget (LPA-                  €30 million to use in host countries                     $0 to use in host countries
-equivalent)                                                                                          (exception DA’s FO funds $299K)
-                                                                                                     ~$1 million (LPA)
-
-Country Comms Budget                        €8 Million (Nigeria)                                     $1 Million (Kenya/East Africa)
-
-Country Program Budget                      €100 million (Nigeria)                                   $470 Million (Kenya/East Africa)
-*Marketing/Communications budgets have increased to 9.5 percent of overall company revenue in 2022, up from 6.4 percent in 2021, according to the
-% of Operation
-Gartner            Budget
-        2022 CMO Spend                    8%
-                        and Strategy Survey                                                          >1%                                            14
+14
 
 [page 15]
 ~ Thank you.

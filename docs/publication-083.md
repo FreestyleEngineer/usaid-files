@@ -6,47 +6,77 @@
 
 [page 1]
 LAC/ DAA Mileydi Guilarte’s Participation in a Meeting with Meta
-                                April 9, 2024, 1:30-2:30pm
-     Ronald Reagan Building (RRB) Meeting Room LAC Large Conference Room (5.09.040)
-                                       Google Meet
+
+April 9, 2024, 1:30-2:30pm
+
+Ronald Reagan Building (RRB) Meeting Room LAC Large Conference Room (5.09.040)
+
+Google Meet
 
 Context:
-​       Meta’s Director of Executive Branch Public Policy, Sandra Luff, reached out to you and
+
+Meta’s Director of Executive Branch Public Policy, Sandra Luff, reached out to you and
+
 LAC AA Marcela Escobari to request a meeting given that Íñigo Fernández, Meta’s Public Policy
+
 Director for Meta in Mexico, Central America, and the Caribbean will be in Washington, D.C. this
+
 week. Meta requested a meeting “to provide an overview of our key workstreams, including an
+
 update on Meta initiatives in the region, how we are addressing the root cause of migration,
+
 and election integrity.” (Tab 1) This meeting follows several engagements that LAC Bureau staff
+
 have had with Meta, and with Mr. Fernandez in particular, over the last three years. Per GC
+
 guidance, this meeting should not discuss specific Meta content or posts. If the conversation
+
 veers toward discussions about having specific posts or content removed, retained, posted, or
-promoted, USAID should redirect the conversation. USAID will mainly be in listening mode and
-use additional talking points to follow-up on information shared or questions posted by Meta.
-(Complete GC guidance in Tab 2)
+
+|  | oted, USAID should redirect the conversation. USAID will mainly be in listening mode and |
+| --- | --- |
+| use additional talking points to follow-up on information shared or questions posted by Meta. |  |
+| (Complete GC guidance in Tab 2) |  |
 
 Desired outcomes
-   ●​ Listen to Meta’s presentation of key workstreams, updates on initiatives in the region,
-       how they are addressing the root causes of migration, and election integrity.
-   ●​ Express appreciation for Meta and Mr. Fernandez’ engagement with USAID’s LAC Bureau
-       and work with Central America Missions, including on election integrity, and under the
-       interagency Voices initiative and Central America Forward (CAF).
+
+● Listen to Meta’s presentation of key workstreams, updates on initiatives in the region,
+
+how they are addressing the root causes of migration, and election integrity.
+
+● Express appreciation for Meta and Mr. Fernandez’ engagement with USAID’s LAC Bureau
+
+and work with Central America Missions, including on election integrity, and under the
+
+interagency Voices initiative and Central America Forward (CAF).
 
 Participant List and Run-of-Show
-​       The meeting will be held in the Ronald Reagan Building (RRB) and will be conducted in
+
+The meeting will be held in the Ronald Reagan Building (RRB) and will be conducted in
+
 English. As Meta requested the meeting, you will open the meeting, provide brief remarks, and
+
 then give them the floor to hear their remarks. In line with GC guidance, you will mainly be in
+
 listening mode, provide broad responses and turn to staff attending as needed, without
+
 committing to concrete actions or next steps. Vera Zakem will join the meeting in-person at
+
 1:50pm ET due to previous meeting commitments. She may provide some remarks when she
+
 joins.
 
 Participants
-Meta
-   ●​ Íñigo Fernández Baptista, Director of Public Policy for Mexico, Central America,
-        and the Caribbean
-   ●​ Brian Townsend, Public Policy Manager for South America
 
-                                                                                                  1
+Meta
+
+● Íñigo Fernández Baptista, Director of Public Policy for Mexico, Central America,
+
+and the Caribbean
+
+● Brian Townsend, Public Policy Manager for South America
+
+1
 
 [page 2]
 ●​ Deborah Galindo, Public Policy Manager for Mexico, Central America & Caribbean
@@ -89,39 +119,66 @@ Opening remarks
 
 [page 3]
 RightsCon in Costa Rica last year. I know civil society organizations greatly
-      valued your remarks and willingness to engage in frank conversations.
-   ●​ We’ve also appreciated your and Deborah’s willingness to engage with our
-      Missions in the region on capacity-building opportunities for civil society
-      organizations, including around fact-checking, elections-related training in
-      Guatemala, as well as on training for our own communications staff.
-   ●​ I know we shared some feedback with you on the Guatemala training held
-      last year. I’d be curious to hear about how you’ve adapted your training for
-      CSOs since then.
-   ●​ Other areas that we hear CSOs and independent media need support on is
-      expanding their audience reach and countering information manipulation.
-   ●​ We value your contributions towards the Vice President’s Central America
-      Forward initiative to create economic opportunity in northern Central
-      America. Your commitment to train 250,000 youth, entrepreneurs and small
-      business owners in El Salvador, Guatemala, and Honduras by 2025 is
-      admirable.
-   ●​ We look forward to hearing about your current work in the region and
-      specific issues you’d like to raise with us.
-   ●​ I am joined by colleagues who cover democracy, rights, and governance,
-      elections, and economic growth issues for the region.
-   ●​ I understand that my colleague Vera Zakem will join the meeting in a few
-      minutes.
+
+valued your remarks and willingness to engage in frank conversations.
+
+● We’ve also appreciated your and Deborah’s willingness to engage with our
+
+Missions in the region on capacity-building opportunities for civil society
+
+organizations, including around fact-checking, elections-related training in
+
+Guatemala, as well as on training for our own communications staff.
+
+| ● I know we shared some feedback with you on the Guatemala training held |  |
+| --- | --- |
+|  | last year. I’d be curious to hear about how you’ve adapted your training for |
+|  | CSOs since then. |
+
+| ● Other areas that we hear CSOs and independent media need support on is |  |
+| --- | --- |
+|  | expanding their audience reach and countering information manipulation. |
+| ● We value your contributions towards the Vice President’s Central America |  |
+
+Forward initiative to create economic opportunity in northern Central
+
+America. Your commitment to train 250,000 youth, entrepreneurs and small
+
+business owners in El Salvador, Guatemala, and Honduras by 2025 is
+
+admirable.
+
+● We look forward to hearing about your current work in the region and
+
+specific issues you’d like to raise with us.
+
+● I am joined by colleagues who cover democracy, rights, and governance,
+
+elections, and economic growth issues for the region.
+
+● I understand that my colleague Vera Zakem will join the meeting in a few
+
+minutes.
 
 Additional points to use only if needed to respond to Meta questions or for
-information-sharing purposes
-Voices initiative, civic space
-   ●​ Since the launch of the interagency Voices initiative in 2022, we have
-      brought together civil society, donors, and the private sector together
-      around the three Voices pillars-Promoting digital democracy and countering
-      digital authoritarianism; promoting freedom of expression and
-      strengthening independent media; and countering criminalization and
-      providing protections for those who are targeted.
 
-                                                                                  3
+information-sharing purposes
+
+Voices initiative, civic space
+
+● Since the launch of the interagency Voices initiative in 2022, we have
+
+brought together civil society, donors, and the private sector together
+
+around the three Voices pillars-Promoting digital democracy and countering
+
+digital authoritarianism; promoting freedom of expression and
+
+strengthening independent media; and countering criminalization and
+
+providing protections for those who are targeted.
+
+3
 
 [page 4]
 ○​ ASK: The next Central America Donors Forum will be in October in
@@ -161,84 +218,147 @@ Elections
                                                                                   4
 
 [page 5]
-Central America Forward / Central America & Mexico Economic Growth
-  ●​ Our Mission in Guatemala has been in conversations with the new
-      government in Guatemala around creating a network of micro, small, and
-      medium sized enterprise (MSME) innovation centers, especially as a way of
-      jump-starting growth in rural areas.
-  ●​ USAID has worked with private sector partners in Guatemala to provide free
-      internet access in rural areas, with important knock-on effects on health,
-      education, and economic growth.
-          ○​ ASK: Would there be interest in follow-up conversations to explore
-             ways for Meta to engage in these important initiatives?
-  ●​ Are you familiar with USAID’s eTrade Alliance? It is a Global Development
-      Alliance (GDA) between 13 leading private sector partners and USAID to
-      enable MSMEs to export using ecommerce.
-          ○​ ASK: Would there be any interest in learning more about the eTrade
-             Alliance and how Meta could support activities?
-  ●​ USAID is investing in the economic development of Mexico’s southern
-      states and we participate with Ambassador Salazar in coordinating the USG
-      agencies and the American Chamber of Commerce.
-          ○​ ASK: We would be happy to meet with Meta in Mexico to discuss how
-             we can cooperate and multiply the impact of our work in southern
-             Mexico.
+| Central America Forward / Central America & Mexico Economic Growth |  |
+| --- | --- |
+|  | ● Our Mission in Guatemala has been in conversations with the new |
+
+government in Guatemala around creating a network of micro, small, and
+
+medium sized enterprise (MSME) innovation centers, especially as a way of
+
+jump-starting growth in rural areas.
+
+● USAID has worked with private sector partners in Guatemala to provide free
+
+internet access in rural areas, with important knock-on effects on health,
+
+education, and economic growth.
+
+○ ASK: Would there be interest in follow-up conversations to explore
+
+ways for Meta to engage in these important initiatives?
+
+● Are you familiar with USAID’s eTrade Alliance? It is a Global Development
+
+Alliance (GDA) between 13 leading private sector partners and USAID to
+
+enable MSMEs to export using ecommerce.
+
+○ ASK: Would there be any interest in learning more about the eTrade
+
+Alliance and how Meta could support activities?
+
+● USAID is investing in the economic development of Mexico’s southern
+
+states and we participate with Ambassador Salazar in coordinating the USG
+
+agencies and the American Chamber of Commerce.
+
+○ ASK: We would be happy to meet with Meta in Mexico to discuss how
+
+we can cooperate and multiply the impact of our work in southern
+
+Mexico.
 
 Red Flags
-If raised, harmful content moderation
-    ●​ Meta-We have noticed a growing trend of inflammatory language posted on
-        our platforms. What does USAID think should be done about it?
-           ○​ (Redirect) Thanks for raising this. Protecting civil society organizations
-              and human rights defenders is a priority for us. We appreciate your
-              attention to these issues and to your work with civil society
-              organizations around digital repression.
 
-                                                                                      5
+If raised, harmful content moderation
+
+● Meta-We have noticed a growing trend of inflammatory language posted on
+
+our platforms. What does USAID think should be done about it?
+
+○ (Redirect) Thanks for raising this. Protecting civil society organizations
+
+and human rights defenders is a priority for us. We appreciate your
+
+attention to these issues and to your work with civil society
+
+organizations around digital repression.
+
+5
 
 [page 6]
 Background
-        Meta is the parent company of Facebook, Instagram, and WhatsApp. It also owns
+
+Meta is the parent company of Facebook, Instagram, and WhatsApp. It also owns
+
 CrowdTangle, a research and analysis tool that pulls in content and data from across Meta’s
+
 platforms.
-        According to the agency FAQs on Communications with Social Media Companies, on
+
+According to the agency FAQs on Communications with Social Media Companies, on
+
 October 5, 2023, State issued updated guidance (23 STATE 108554) regarding communications
+
 with social media companies in light of the recent Fifth Circuit decision in Missouri v. Biden. As a
+
 result of the decision, which significantly narrowed the injunction, USAID is no longer prohibited
+
 from communicating with social media companies about content moderation in concert with
+
 State (or other parties). Prior to the meeting, LAC/RSD/DRG staff reached out to the office of
+
 the General Counsel (GC) to confirm our ability to take this meeting. General Counsel confirmed
+
 that we were able to and provided some guardrails and recommendations for the conversation
+
 from internal agency Frequently Asked Questions (FAQ) on communications with social media
+
 companies. If possible, USAID should stick to flagging general issues or trends or discussion of
+
 what Meta and USAID are doing programmatically or via policy to address those issues or trends
+
 and redirect or table anything that is potentially a landmine or complicated.
-​       Different offices within USAID have interacted with Meta. For example, the Information,
-Technology and Research Hub as well as the DRG Bureau-Global Technology Trends (GTT) have
+|  | Different offices within USAID have interacted with Meta. For example, the Information |
+| --- | --- |
+| Technology and Research Hub as well as the DRG Bureau-Global Technology Trends (GTT) have |  |
+
 met with Meta numerous times at a working level to discuss information integrity, resilience,
+
 and digital democracy issues. Vera Zakem, USAID’s Chief Digital Democracy and Rights Officer,
+
 has also met with Meta for a variety of reasons corresponding to strengthening information
+
 integrity and resilience during her tenure at USAID. She was on a panel with Iñigo Fernández
+
 Baptista, Director of Public Policy for Meta in Mexico, Central America, and the Caribbean, at
+
 Rights Con in 2023.
-​
+
 Engagement with Meta under the interagency Voices initiative
-​       The CAM Office has engaged with Mr. Íñigo Fernández and Ms. Deborah Galindo on a
+
+The CAM Office has engaged with Mr. Íñigo Fernández and Ms. Deborah Galindo on a
+
 variety of occasions. In response to an invitation from the Northern Triangle Task Force, Mr.
+
 Fernández participated as a panelist for a discussion under the interagency Voices initiative
+
 focused on closing civic space at the 2022 Central America Donors Forum (CADF). At CADF, he
+
 also engaged extensively with attendees. He was also invited to speak as a panelist on the
+
 “Advancing Digital Democracy” Panel II of the joint USAID-State Department closed-door side
+
 event at the RightsCon Summit in Costa Rica on June 5, 2023 “Voices: Promoting Digital
+
 Democracy & Countering Digital Authoritarianism in Central America.” Responding to calls from
+
 partners for more regional and thematically focused discussions under the initiative, the event
+
 brought together over 70 stakeholders from civil society organizations (CSO), independent
+
 media, donors, the private sector, and implementing partners from the United States, Mexico,
+
 Guatemala, Honduras, El Salvador, Nicaragua, and Costa Rica. As a part of this effort, USAID also
+
 supported close to thirty representatives from CSOs and independent media from Central
+
 America to attend the RightsCon Summit.
 
 LAC CAM Mission engagement with Meta (Comms, elections integrity, CSO trainings)
 
-                                                                                                  6
+6
 
 [page 7]
 The LAC Bureau and Missions have engaged with Meta on various occasions over the last
@@ -417,49 +537,75 @@ documents are prepared I recommend flagging one key landmine for your principals
                                                                                                    10
 
 [page 11]
-conversation veers toward discussions about having specific posts or content removed,
-retained, posted, or promoted, redirect. If possible, stick to flagging general issues or trends or
-discussion of what Meta and USAID are doing programmatically or via policy to address those
-issues or trends and redirect or table anything that is potentially a landmine or complicated. The
-applicable FAQ from the Guidance is Q#16.
+| conversation veers toward discussions about having specific posts or content removed, |  |
+| --- | --- |
+| retained, posted, or prom | oted, redirect. If possible, stick to flagging general issues or trends or |
+| discussion of what Meta and USAID are doing programmatically or via policy to address those |  |
+| issues or trends and redirect or table anything that is potentially a landmine or complicated. The |  |
+| applicable FAQ from the Guidance is Q#16. |  |
+| Some additional detail regarding the guardrails included below. |  |
 
-Some additional detail regarding the guardrails included below.
+● Given the sensitivities in this space, the fact that Meta is setting the agenda, and the
 
-      ●​ Given the sensitivities in this space, the fact that Meta is setting the agenda, and the
-         fact that this discussion is taking place at the leadership rather than working level, I
-         recommend that USAID be in listening mode where possible, avoid making any firm
-         commitments and that any action items or next steps be determined at a fairly high
-         level so there is an opportunity for USAID SMEs to review and discuss first.
-      ●​ Talk about general issue areas/pain points or trends is ok (e.g., "Meta has noticed
-         there is a rise in threats against politicians, especially women, in country x during
-         election time. Meta did x in the past and is planning to do y in the future. If USAID has
-         expertise it can share on country conditions and trends on these issues it would be
-         helpful.").
-      ●​ If your leadership prefers for concrete deliverables/decisions to come out of the
-         meeting, then I strongly recommend additional prep on the front end, such as talking
-         points or briefers.
-      ●​ Redirect or table any conversations about specific content moderation requests (e.g.,
-         "Group x posted inflammatory language. What does USAID think should be done
-         about it?").
-      ●​ If talking points, briefers or other prep documents will be prepared for the principals
-         in advance of this meeting I recommend sharing them with GC and RLO for awareness
-         and a quick check for any potential landmines.
+fact that this discussion is taking place at the leadership rather than working level, I
+
+recommend that USAID be in listening mode where possible, avoid making any firm
+
+commitments and that any action items or next steps be determined at a fairly high
+
+level so there is an opportunity for USAID SMEs to review and discuss first.
+
+● Talk about general issue areas/pain points or trends is ok (e.g., "Meta has noticed
+
+there is a rise in threats against politicians, especially women, in country x during
+
+election time. Meta did x in the past and is planning to do y in the future. If USAID has
+
+expertise it can share on country conditions and trends on these issues it would be
+
+helpful.").
+
+● If your leadership prefers for concrete deliverables/decisions to come out of the
+
+meeting, then I strongly recommend additional prep on the front end, such as talking
+
+points or briefers.
+
+● Redirect or table any conversations about specific content moderation requests (e.g.,
+
+"Group x posted inflammatory language. What does USAID think should be done
+
+about it?").
+
+● If talking points, briefers or other prep documents will be prepared for the principals
+
+in advance of this meeting I recommend sharing them with GC and RLO for awareness
+
+and a quick check for any potential landmines.
 
 Sent from Tatia Miller on Friday, April 5, 2024
 
 I am glad to see the reference to the internal agency Frequently Asked Questions (FAQ) on
+
 communications with social media companies that our GC subject matter expert, Chioma Ayogu
+
 wrote. These guidelines continue to be particularly important because Congress still seems very
+
 focused on the "misinformation" issue. Congress added additional language in the FY 24
+
 Aprops Section 7074 provision that additionally limit how the Agency can interact with social
+
 media companies on the topic of misinformation (please see yellow highlight).
 
 SEC. 7074. (a) Funds appropriated or otherwise made available by this Act for programs to
+
 counter foreign propaganda and disinformation, and for related purposes, may only be made
+
 available for the purpose of countering such efforts by foreign state and non-state actors abroad
+
 [...]
 
-                                                                                                11
+11
 
 [page 12]
 I realize that the meeting on Tues is with the Public Policy Director for Meta in Mexico, Central
@@ -521,26 +667,22 @@ Response from Meta-June 29, 2023
 
 Hi Cara,
 
-I hope this message finds you well.
+| I hope this message finds you well. |  |
+| --- | --- |
+| I am writing to express our profound appreciation for the constructive feedback and thoughtfu | l |
+| recommendations that you have generously provided. Your insights and suggestions are |  |
+| indispensable to us, and we truly value the time and effort you invested in sharing your |  |
+| perspectives. |  |
+| The detailed recommendations you proposed were particularly enlightening. They have given us |  |
+| new dimensions to consider and have undoubtedly paved the way for enhancements in future |  |
+| training programs. We are grateful for your expertise and commitment to helping us improve. I |  |
+| believe that your recommendation on partner alignment before designing future training |  |
+| programs will be particularly helpful moving forward. |  |
+| We would like to extend our heartfelt thanks for your ongoing partnership. Your continuous |  |
+| support and collaboration are invaluable to us. We are looking forward to our continued work |  |
+| together. |  |
+| Regards, |  |
+| Íñigo Fernández Baptista (he/him/his) |  |
+| Director \| Public Policy for México, Central America, and the Caribbean |  |
 
-I am writing to express our profound appreciation for the constructive feedback and thoughtful
-recommendations that you have generously provided. Your insights and suggestions are
-indispensable to us, and we truly value the time and effort you invested in sharing your
-perspectives.
-
-The detailed recommendations you proposed were particularly enlightening. They have given us
-new dimensions to consider and have undoubtedly paved the way for enhancements in future
-training programs. We are grateful for your expertise and commitment to helping us improve. I
-believe that your recommendation on partner alignment before designing future training
-programs will be particularly helpful moving forward.
-
-We would like to extend our heartfelt thanks for your ongoing partnership. Your continuous
-support and collaboration are invaluable to us. We are looking forward to our continued work
-together.
-
-Regards,
-
-Íñigo Fernández Baptista (he/him/his)
-Director | Public Policy for México, Central America, and the Caribbean
-
-                                                                                               13
+13

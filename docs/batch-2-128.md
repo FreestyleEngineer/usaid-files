@@ -169,17 +169,22 @@ Five Categories of Theory of Change:
 
 [page 11]
 1. Systemic and Organizational Support to Media
-•   The Media Program in Ukraine’s underlying hypothesis remains that:
 
-•   IF transformational media reforms are implemented, high-quality, engaging content is
-    increased, public demand for quality journalism grows, and self-governance of the
-    sector improves
+• The Media Program in Ukraine’s underlying hypothesis remains that:
 
-•   THEN the civically relevant role of media will be strengthened and citizens will be
-    equipped with quality information that counters malign influence and supports
-    European integration.
+•
+| IF | transformational media reforms are implemented, high-quality, engaging content is |
+| --- | --- |
+| increased, |  |
+| sector improves |  |
 
-                                                                                           11
+• THEN the civically relevant role of media will be strengthened and citizens will be
+
+equipped with quality information that counters malign influence and supports
+
+European integration.
+
+11
 
 [page 12]
 2. Citizen Engagement with Information
@@ -197,54 +202,89 @@ Five Categories of Theory of Change:
 
 [page 13]
 3. Networks and Hubs focused on the Information Environment
- IF the USAID GIIP is able to map the actors, vectors, channels and audiences within the
- disinformation ecosystem in Georgia;
- AND IF: the project can bring together a diverse network of private and public sector
- actors across Georgia, building their capacity to work collectively to develop and test
- responses to disinformation identified through the ecosystem map,
- THEN: Network Partners can develop evidence-based, effective, scalable initiatives to
- counter disinformation in Georgia, sharing learnings throughout the network;
- AND IF: stakeholders can understand the impact of scalable solutions on target audiences,
- enabling the identification of sustainable responses to disinformation, and using learnings to
- drive advocacy for policy change at government level;
-  THEN: vulnerable audiences in Georgia will develop and awareness of and response to
- disinformation, increasing societal resilience to misinformation and malign influence.
 
-                                                                                                  13
+IF the USAID GIIP is able to map the actors, vectors, channels and audiences within the
+
+disinformation ecosystem in Georgia;
+
+| AND IF: | the project can bring together a diverse network of private and public sector |
+| --- | --- |
+| actors across Georgia, building their capacity to work collectively to develop and test |  |
+| responses to disinformation identified through the ecosystem map, |  |
+
+THEN: Network Partners can develop evidence-based, effective, scalable initiatives to
+
+counter disinformation in Georgia, sharing learnings throughout the network;
+
+AND IF: stakeholders can understand the impact of scalable solutions on target audiences,
+
+enabling the identification of sustainable responses to disinformation, and using learnings to
+
+drive advocacy for policy change at government level;
+
+THEN: vulnerable audiences in Georgia will develop and awareness of and response to
+
+disinformation, increasing societal resilience to misinformation and malign influence.
+
+13
 
 [page 14]
 4. Research and Media monitoring
- IF the USAID GIIP is able to map the actors, vectors, channels and audiences within the
- disinformation ecosystem in Georgia;
- AND IF: the project can bring together a diverse network of private and public sector
- actors across Georgia, building their capacity to work collectively to develop and test
- responses to disinformation identified through the ecosystem map,
- THEN: Network Partners can develop evidence-based, effective, scalable initiatives to
- counter disinformation in Georgia, sharing learnings throughout the network;
- AND IF: stakeholders can understand the impact of scalable solutions on target audiences,
- enabling the identification of sustainable responses to disinformation, and using learnings to
- drive advocacy for policy change at government level;
-  THEN: vulnerable audiences in Georgia will develop and awareness of and response to
- disinformation, increasing societal resilience to misinformation and malign influence.
 
-                                                                                                  14
+| IF | the USAID GIIP is able to map the actors, vectors, channels and audiences within the |
+| --- | --- |
+| disinformation ecosystem in Georgia; |  |
+
+AND IF: the project can bring together a diverse network of private and public sector
+
+actors across Georgia, building their capacity to work collectively to develop and test
+
+responses to disinformation identified through the ecosystem map,
+
+THEN: Network Partners can develop evidence-based, effective, scalable initiatives to
+
+counter disinformation in Georgia, sharing learnings throughout the network;
+
+AND IF: stakeholders can understand the impact of scalable solutions on target audiences,
+
+enabling the identification of sustainable responses to disinformation, and using learnings to
+
+drive advocacy for policy change at government level;
+
+THEN: vulnerable audiences in Georgia will develop and awareness of and response to
+
+disinformation, increasing societal resilience to misinformation and malign influence.
+
+14
 
 [page 15]
 5. Strategic Communications
- IF the USAID GIIP is able to map the actors, vectors, channels and audiences within the
- disinformation ecosystem in Georgia;
- AND IF: the project can bring together a diverse network of private and public sector
- actors across Georgia, building their capacity to work collectively to develop and test
- responses to disinformation identified through the ecosystem map,
- THEN: Network Partners can develop evidence-based, effective, scalable initiatives to
- counter disinformation in Georgia, sharing learnings throughout the network;
- AND IF: stakeholders can understand the impact of scalable solutions on target audiences,
- enabling the identification of sustainable responses to disinformation, and using learnings to
- drive advocacy for policy change at government level;
-  THEN: vulnerable audiences in Georgia will develop and awareness of and response to
- disinformation, increasing societal resilience to misinformation and malign influence.
 
-                                                                                                  15
+IF the USAID GIIP is able to map the actors, vectors, channels and audiences within the
+
+disinformation ecosystem in Georgia;
+
+AND IF: the project can bring together a diverse network of private and public sector
+
+actors across Georgia, building their capacity to work collectively to develop and test
+
+responses to disinformation identified through the ecosystem map,
+
+| THEN: | Network Partners can develop evidence-based, effective, scalable initiatives to |
+| --- | --- |
+| counter disinformation in Georgia, sharing learnings throughout the network; |  |
+
+AND IF: stakeholders can understand the impact of scalable solutions on target audiences,
+
+enabling the identification of sustainable responses to disinformation, and using learnings to
+
+drive advocacy for policy change at government level;
+
+THEN: vulnerable audiences in Georgia will develop and awareness of and response to
+
+disinformation, increasing societal resilience to misinformation and malign influence.
+
+15
 
 [page 16]
 Stocktaking of activities
@@ -301,14 +341,20 @@ and reach audiences in an increasingly repressive context
 
 [page 19]
 2. Improving Citizen Engagement with
-             Media
-             (11 out of 23 activities)
-             Case Study Example:
-             • Advancing Media Literacy (Indonesia): Partnered
-               with University to design online media literacy game and
-               study its impact
 
-11/25/2026                                                                19
+Media
+
+(11 out of 23 activities)
+
+Case Study Example:
+
+•
+| Advancing Media Literacy (Indonesia): | Partnered |
+| --- | --- |
+| with University to design online media literacy game and |  |
+| study its impact |  |
+
+11/25/2026 19
 
 [page 20]
 3. Understanding, Exposing, and

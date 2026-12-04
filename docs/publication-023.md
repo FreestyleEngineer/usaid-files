@@ -6,31 +6,44 @@
 
 [page 1]
 USAID DRG Strategic Priorities
-                     Paper to accompany Strategic Priorities slides
-                                     April 2021
+Paper to accompany Strategic Priorities slides
+April 2021
 
 The resurgence of authoritarianism, increase in democratic backsliding, rapid spread of
+
 technology, rampant disinformation, corruption, growing inequality, the COVID pandemic, and
+
 malign actions by Russia and China have all dramatically changed the development environment
+
 and created significant challenges for democracy assistance. USAID and its partners have been
+
 adapting to meet many of these challenges, but we recognize that much more needs to be done
+
 and we are looking forward to doing so in alignment with this Administration’s priorities. The
+
 first slide offers ideas for the type of work we do, for example moving more rapidly to address
+
 emerging issues such as corruption, disinformation and cybersecurity, or revitalizing work in
+
 areas where we’ve lost some credibility, such as human rights. The second slide provides
+
 examples of proposed pivots in the way we work, for example by broadening the range of
+
 partners with whom we work.
 
 Pivoting USAID Foreign Assistance to Adapt to Today’s Challenges (Slide 1)
-Counter authoritarianism and strengthen democracies. In partnership with democratic allies,
-the USG must call out and counter aggressive efforts by authoritarian countries to undermine
-democratic institutions and democratization globally. USAID should focus on implementing its
-long-term sustainable development model - steeped in a strong understanding of the local context
-- to directly counter the internal factors that are driving autocratization and polarization in
-partner countries. Authoritarianism and hyper-partisanship are parts of a complex set of local
-power dynamics between actors controlling or seeking to control local institutions of power.
-USAID is well positioned through its programs to shore up the strength of institutions of
-accountability and justice to resist creeping authoritarianism.
+
+| Counter authoritarianism and strengthen democracies. In partnership with democratic allies, |  |
+| --- | --- |
+| the USG must call out and counter aggressive efforts by authoritarian countries to undermine |  |
+| democratic institutions and democratization globally. USAID should focus on implementing its |  |
+| long-term sustainable development model - steeped in a strong understanding of the local context |  |
+| - to directly counter the internal factors that are driving autocratization and polarization in |  |
+| partner countries. | Authoritarianism and hyper-partisanship are parts of a complex set of local |
+| power dynamics between actors controlling or seeking to control local institutions of power. |  |
+| USAID is well positioned through its programs to shore up the strength of institutions of |  |
+| accountability and justice to resist creeping authoritarianism. |  |
+
 Combat corruption and strengthen accountability. USAID should reemphasize institutional
 strengthening work - including public administration, public financial management and
 oversight, transparency, and accountability mechanisms at all levels of government - with a view
@@ -48,7 +61,7 @@ Broaden support for human rights, rule of law, and citizen empowerment. USAID mu
 broaden its human rights approach to emphasize the rule of law’s role in sanctioning perpetrators
 of human rights abuses, deepen efforts to promote internet freedom and democratic technology
 
-                                                                                                   1
+1
 
 [page 2]
 as a means of protecting and advancing human rights online, and expand support for civil

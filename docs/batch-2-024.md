@@ -49,178 +49,49 @@ for our summary of each country and additional information and context below.
                                                                                                                     1
 
 [page 2]
-Country/Region         Strategic         Disinformation       DOC            Funding          Red Flags            Status
-                      Importance         Threat/Issues       Capacity       Mechanism
+| Country/Region | Strategic Importance | Disinformation Threat/Issues | DOC Capacity | Funding Mechanism | Red Flags | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| Bosnia and Herzegovina | ● Rising Nationalism ● political, economic, and security conditions have deteriorated ● Rise of FMI - Kremlin and PRC are exploiting nationalist fissures and endemic corruption | ● Corruption ● Energy ● Security ● NATO ● Nationalism | yes | Yes - Communications BPA | ● Current political situation and USG image does not make a USAID reputational campaign possible at this time | Not recommended |
+| Georgia | ● key international crossroads, and its ability and willingness to contribute to mutual security objectives | ● Kremlin ● Western influence/ foreign agents ● LGBTQ+ rights ● bioweapons labs ● Agriculture ● Energy ● Orthodox Church ● far-right/ nationalist sentiment ● political party support | yes | Yes - BPA | ● Already running a campaign to the max of their BPA ($249K) ● May replace or augment existing work | Not recommended |
+| Guatemala | ● An election is coming up in June ● See an increase of State actors lobbying US Rep. to censure politicians | ● State Actors ● Local disinformation ● Civil Society ● Journalism | yes | yes | ● Most of the disinfo comes from local/ state actors ● Most disinfo is against CS groups/ journalist, not USAID/USG | Need more information |
+| Honduras | ● Bright Spots ● Rising PRC influence | ● PRC ● Democracy | No (concerns with mgmt of mechanis m support) | no | ● Docs have little experience with campaigns of this size | Need more information |
+| Iraq | ● Renewable energy spheres - solar | ● Iran-influence in government ● Democracy ● | yes | PR BPA - $249,000 ceiling | ● Embassy running a campaign focused USG impacts in Iraq | Not recommended |
+| Kazakhstan | ● USAID has room to improve our reputation in rural areas traditionally targeted by disinformation ● Russia and the | ● Kremlin & PRC ● Energy Security ● Economic Dev’t ● Civil Society ● Health | yes | Maybe - Media CAMP project | ● CS issues highly politicized ● LGBTQ+ issues are highly sensitive | Need more information |
 
-Bosnia and       ●​ Rising Nationalism ●​ Corruption            yes           Yes -      ●​ Current                  Not
-Herzegovina      ●​ political, economic, ●​ Energy                        Communications    political           recommended
-                    and security         ●​ Security                          BPA           situation and
-                    conditions have      ●​ NATO                                            USG image
-                    deteriorated         ●​ Nationalism                                     does not
-                 ●​ Rise of FMI -                                                           make a
-                    Kremlin and PRC                                                         USAID
-                    are exploiting                                                          reputational
-                    nationalist fissures                                                    campaign
-                    and endemic                                                             possible at
-                    corruption                                                              this time
+[Table 1 as CSV](../tables/batch-2-024-1.csv)
 
-   Georgia       ●​ key international   ●​ Kremlin              yes          Yes - BPA     ●​ Already                Not
-                    crossroads, and its ●​ Western                                            running a         recommended
-                    ability and            influence/                                         campaign to
-                    willingness to         foreign agents                                     the max of
-                    contribute to       ●​ LGBTQ+ rights                                      their BPA
-                    mutual security     ●​ bioweapons                                         ($249K)
-                    objectives             labs                                            ●​ May replace
-                                        ●​ Agriculture                                        or augment
-                                        ●​ Energy                                             existing work
-                                        ●​ Orthodox
-                                           Church
-                                        ●​ far-right/
-                                           nationalist
-                                           sentiment
-                                        ●​ political party
-                                           support
-
-  Guatemala      ●​ An election is    ●​ State Actors           yes             yes        ●​ Most of the         Need more
-                    coming up in June ●​ Local                                                disinfo comes      information
-                 ●​ See an increase of disinformation                                         from local/
-                    State actors      ●​ Civil Society                                        state actors
-                    lobbying US Rep. ●​ Journalism                                         ●​ Most disinfo is
-                    to censure                                                                against CS
-                    politicians                                                               groups/
-                                                                                              journalist, not
-                                                                                              USAID/USG
-
-  Honduras       ●​ Bright Spots        ●​ PRC                   No             no         ●​ Docs have           Need more
-                 ●​ Rising PRC          ●​ Democracy         (concerns                        little             information
-                    influence                                with mgmt                        experience
-                                                                 of                           with
-                                                             mechanis                         campaigns of
-                                                             m support)                       this size
-
-     Iraq        ●​ Renewable           ●​ Iran-influence       yes          PR BPA -      ●​ Embassy                Not
-                    energy spheres -       in government                  $249,000 ceiling    running a         recommended
-                    solar               ●​ Democracy                                          campaign
-                                        ●​                                                    focused USG
-                                                                                              impacts in
-                                                                                              Iraq
-
-  Kazakhstan     ●​ USAID has room to ●​ Kremlin & PRC          yes       Maybe - Media    ●​ CS issues           Need more
-                    improve our         ●​ Energy                         CAMP project        highly             information
-                    reputation in rural    Security                                           politicized
-                    areas traditionally ●​ Economic                                        ●​ LGBTQ+
-                    targeted by            Dev’t                                              issues are
-                    disinformation      ●​ Civil Society                                      highly
-                 ●​ Russia and the      ●​ Health                                             sensitive
-
-                                                                                                                               2
+2
 
 [page 3]
-Country/Region           Strategic           Disinformation     DOC          Funding            Red Flags      Status
-                        Importance           Threat/Issues     Capacity     Mechanism
+| Country/Region | Strategic Importance | Disinformation Threat/Issues | DOC Capacity | Funding Mechanism | Red Flags | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | PRC have expanded their dissemination of disinformation in Central Asia through well- funded efforts that endangers U.S. foreign assistance priorities | Programming |  |  |  |  |
+| Kyrgyz Republic | ● USAID has room to improve our reputation in rural areas traditionally targeted by disinformation ● Russia and the PRC have expanded their dissemination of disinformation in Central Asia through well- funded efforts that endangers U.S. foreign assistance priorities | ● Kremlin & PRC ● Civil society ● Health ● Media | yes | Maybe - Media- K/Active citizens/ Public Opinion polling contract | ● CS issues highly politicized | Need more information |
+| Malawi | ● Bright Spots country ● USAID largest development donor ● Significant health campaigns | ● no clear misinformation headlines issues ● misreporting of USAID's impact as the largest development donor | Yes | No | ● FO transitions ● PAS highly involved | Reservations |
+| Peru | ● | ● |  | No | ● | Need more information |
+| Serbia | ● Declining Resilience to FMI ● Slowing EU accession process ● Largest economy in | ● Kremlin & PRC ● NATO ● Democracy ● Kosovo ● Energy Security | Yes | Maybe - through Media programming | ● Summer time is hard for campaigns | Recommended |
 
-                      PRC have                   Programming
-                      expanded their
-                      dissemination of
-                      disinformation in
-                      Central Asia
-                      through well-
-                      funded efforts that
-                      endangers U.S.
-                      foreign assistance
-                      priorities
+[Table 2 as CSV](../tables/batch-2-024-2.csv)
 
-    Kyrgyz       ●​ USAID has room to ●​ Kremlin & PRC           yes      Maybe - Media- ●​ CS issues         Need more
-   Republic         improve our         ●​ Civil society                  K/Active citizens/ highly          information
-                    reputation in rural ●​ Health                          Public Opinion    politicized
-                    areas traditionally ●​ Media                           polling contract
-                    targeted by
-                    disinformation
-                 ●​ Russia and the
-                    PRC have
-                    expanded their
-                    dissemination of
-                    disinformation in
-                    Central Asia
-                    through well-
-                    funded efforts that
-                    endangers U.S.
-                    foreign assistance
-                    priorities
-
-   Malawi        ●​ Bright Spots       ●​ no clear               Yes            No         ●​ FO            Reservations
-                    country               misinformation                                      transitions
-                 ●​ USAID largest         headlines                                        ●​ PAS highly
-                    development donor issues                                                  involved
-                 ●​ Significant health ●​ misreporting of
-                    campaigns             USAID's
-                                          impact as the
-                                          largest
-                                          development
-                                          donor
-
-    Peru         ●​                         ●​                                  No         ●​                 Need more
-                                                                                                             information
-
-    Serbia       ●​ Declining          ●​ Kremlin & PRC          Yes      Maybe - through ●​ Summer time    Recommended
-                    Resilience to FMI ●​ NATO                                 Media          is hard for
-                 ●​ Slowing EU         ●​ Democracy                        programming       campaigns
-                    accession process ●​ Kosovo
-                 ●​ Largest economy in ●​ Energy Security
-
-                                                                                                                           3
+3
 
 [page 4]
-Country/Region           Strategic       Disinformation       DOC          Funding           Red Flags          Status
-                          Importance       Threat/Issues       Capacity     Mechanism
+| Country/Region | Strategic Importance | Disinformation Threat/Issues | DOC Capacity | Funding Mechanism | Red Flags | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+|  | Western Balkans | ● Russia’s War on Ukraine |  |  |  |  |
+| Solomon Islands | ● Increasing PRC influence ● anti-USG messages are numerous ● Losing this space rapidly ● USAID runs large livelihoods, agriculture and environment project, not well advertised | ● PRC investment in digital connectivity, infrastructure, and health ● government | maybe (FO in Manila and Asia Bureau think they can support, PO and DOCs more skeptical) | no | ● Very unlikely a local firm will take this on, may need to hire more expensive Australian, US, or multinational firm | Reservations |
+| South Africa | ● Power crisis ● Strong local partners ● NSC/USG interest in promoting Power Africa work | ● Home-grown disinformation ● Energy security ● climate/ sustainability | yes | maybe | ● BRICS meeting in August ● USG and S.A. gov’t relationship is sensitive | Reservations |
+| Syria |  | ● | no |  |  | Not Recommended |
+| Tunisia | ● | ● Democracy ● EG ● Youth ● Women | yes | Maybe | ● | Need More Information |
+| Zambia | ● Bright Spots ● Large PRC footprint ● PRC is more visible because they have more infrastructure problems ● PRC debt burden | ● PRC Development ● Mineral sector ● Infrastructure ● Development assistance | Maybe | Maybe - DRG Open Spaces work? | ● PAS highly involved | Need more information |
 
-                        Western Balkans   ●​ Russia’s War on
-                                             Ukraine
-
-     Solomon       ●​ Increasing PRC      ●​ PRC                 maybe          no        ●​ Very unlikely     Reservations
-      Islands         influence              investment in       (FO in                      a local firm
-                   ●​ anti-USG               digital           Manila and                    will take this
-                      messages are           connectivity,        Asia                       on, may need
-                      numerous               infrastructure,    Bureau                       to hire more
-                   ●​ Losing this space      and health        think they                    expensive
-                      rapidly             ●​ government           can                        Australian,
-                   ●​ USAID runs large                          support,                     US, or
-                      livelihoods,                              PO and                       multinational
-                      agriculture and                            DOCs                        firm
-                      environment                                 more
-                      project, not well                        skeptical)
-                      advertised
-
-   South Africa    ●​ Power crisis       ●​ Home-grown            yes         maybe       ●​ BRICS             Reservations
-                   ●​ Strong local          disinformation                                   meeting in
-                      partners           ●​ Energy                                           August
-                   ●​ NSC/USG interest      security                                      ●​ USG and
-                      in promoting Power ●​ climate/                                         S.A. gov’t
-                      Africa work           sustainability                                   relationship is
-                                                                                             sensitive
-
-      Syria                               ●​                      no                                               Not
-                                                                                                               Recommended
-
-     Tunisia       ●​                     ●​ Democracy            yes         Maybe       ●​                     Need More
-                                          ●​ EG                                                                 Information
-                                          ●​ Youth
-                                          ●​ Women
-
-     Zambia        ●​ Bright Spots        ●​ PRC                Maybe       Maybe - DRG   ●​ PAS highly          Need more
-                   ●​ Large PRC              Development                    Open Spaces      involved           information
-                      footprint           ●​ Mineral sector                    work?
-                   ●​ PRC is more visible ●​ Infrastructure
-                      because they have ●​ Development
-                      more infrastructure assistance
-                      problems
-                   ●​ PRC debt burden
+[Table 3 as CSV](../tables/batch-2-024-3.csv)
 
 Country Analyses
 
 Democracy Delivers/Bright Spots
 
-                                                                                                                              4
+4
 
 [page 5]
 Honduras

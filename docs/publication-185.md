@@ -161,44 +161,46 @@ Cc: Brian Rice meta.com>; Catherine Eng <M meta.com>; John O'Bryan
 Subject: Re: Meeting at Meta HQ
 
 [page 6]
-This Message Is From an External Sender        Z QcmQR   p p Banne End
+This Message Is From an External Sender
+ZQcmQRppBanneEnd
+Hi - I'm available from 3:30-4:30 tomorrow. Does that work?
 
-                                               Hi - I'm available from 3:30-4:30 tomorrow. Does that work?
+On Mon, Jan 30, 2023 at 1:02 PM Molly Montgomery < @meta.com> wrote:
 
-On Mon, Jan 30, 2023 at 1:02 PM Molly Montgomery <                       @meta.com> wrote:
-  Sabeen,
+Sabeen,
 
-  Thanks very much for reaching out. Would you be available for a quick call in the next couple of days to discuss
-  further what you are looking for during your visit? Perhaps midday tomorrow or Wednesday morning?
+Thanks very much for reaching out. Would you be available for a quick call in the next couple of days to discuss
+further what you are looking for during your visit? Perhaps midday tomorrow or Wednesday morning?
 
-  Cheers,
+Cheers,
 
-  Molly
+Molly
 
-  From: Sabeen Dhanani <sdhanani@usaid.gov>
-  Sent: Sunday, January 29, 2023 10:22 PM
-  To: Brian Rice <       @meta.com>; Catherine Eng <                      @meta.com>; Molly Montgomery
-  <       @meta.com>
-  Cc: John O'Bryan <jobryan@usaid.gov>
-  Subject: Meeting at Meta HQ
+From: Sabeen Dhanani <sdhanani@usaid.gov>
+Sent: Sunday, January 29, 2023 10:22 PM
+To: Brian Rice < @meta.com>; Catherine Eng < @meta.com>; Molly Montgomery
+< @meta.com>
+Cc: John O'Bryan <jobryan@usaid.gov>
+Subject: Meeting at Meta HQ
 
-    This Message Is From an External Sender
+This Message Is From an External Sender
 
-  Hi Brian, Molly, and Catherine,
+Hi Brian, Molly, and Catherine,
 
-  I am reaching out to share that my colleagues and I from USAID'sTechnology Division will be visiting the San
-  Francisco Bay area from February 13-15, 2023. We are strategically engaging with private sector partners to
-  explore new partnership opportunities across the US tech sector as part of USAID's Digital Strategy.
+| I am reaching out to share that my colleagues and I from USAID'sTechnology Division will be visiting the San |  |  |
+| --- | --- | --- |
+| Francisco Bay area from February 13-15, 2023. We are strategically engaging with private sector partners to |  |  |
+| explore new partnership opportunities across the US tech sector as part of | USAID's Digital Strategy | . |
 
-  We’re quite interested in the work that Meta is doing in connectivity, digital literacy, skills, and workforce
-  development and investing in Tech ecosystems, and are seeking to identify opportunities that support commercial
-  objectives while also furthering USAID’s development goals, including improving food security, closing the gender
-  digital divide, increasing climate resilience, and promoting the responsible use of technology.
+We’re quite interested in the work that Meta is doing in connectivity, digital literacy, skills, and workforce
+development and investing in Tech ecosystems, and are seeking to identify opportunities that support commercial
+objectives while also furthering USAID’s development goals, including improving food security, closing the gender
+digital divide, increasing climate resilience, and promoting the responsible use of technology.
 
-  Can you help us connect to your colleagues on the West Coast who are best positioned to speak to us and could
-  be available while we are in town?
+Can you help us connect to your colleagues on the West Coast who are best positioned to speak to us and could
+be available while we are in town?
 
-  We look forward to hearing from you.
+We look forward to hearing from you.
 
 [page 7]
 Sabeen

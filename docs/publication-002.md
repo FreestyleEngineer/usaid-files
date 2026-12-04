@@ -47,20 +47,27 @@ Participant List and Run-of-Show
 i Pio
 
 [page 2]
-SENSIFIVE BUT-UNCLASSIFIED
+SENSITIVE BUT UNCLASSIFIED
+
 You will chair this initial meeting with Vera Zakem. Following your opening remarks,
 Vera Zakem will outline USAID approach and LOEs. The list of confirmed participants will be
 annotated on the calendar invite.
+
 AGENDA/ISSUES FOR DISCUSSION/DECISION
-I. Opening Remarks (DA Coleman)
-IL. USAID’s MDM lines of effort (LOE): (Vera Zakem)
-e Discussion on USAID’s approach/ Five LOEs and illustrative examples
-IIL. Next steps for USAID to address MDM
-e Organization and participation
-e IR Council expectations/deliverables
-IV. Due outs
-e B/IO Asks
-ee
+
+| I. Opening Remarks (DA Coleman) |  |
+| --- | --- |
+| II. USAID’s MDM lines of effort (LOE):(Vera Zakem) |  |
+|  | ● Discussion on USAID’s approach/ Five LOEs and illustrative examples |
+| III. Next steps for USAID to address MDM |  |
+|  | ● Organization and participation |
+|  | ● IR Council expectations/deliverables |
+
+| IV. Due outs |  |
+| --- | --- |
+|  | ● B/IO Asks |
+
+2/10
 
 [page 3]
 SENSHTVE BUT UNCLASSIFIED
@@ -138,166 +145,159 @@ SENSITIVE BUT UNCLASSIFIED
 [page 5]
 SENSITIVE BUT UNCLASSIFIED
 
-        ● To that end, I believe it’s critical for USAID to get “out front,”
-          and experiment with creative tools (like ad buys or infotainment)
-          to target relevant populations as a way to address disinformation.
+|  | ● To that end, I believe it’s critical for USAID to get “out front,” |  |  |
+| --- | --- | --- | --- |
+|  | and experiment with creative tools (like ad buys or infotainment) |  |  |
+|  | to target relevant populations as a way to address disinformation. |  |  |
+|  | ● I’m particularly excited about our upcoming pilot project with |  |  |
+|  | USAID/Kenya, where the mission will design an ad buy |  |  |
+|  | campaign to communicate what USAID is doing on food |  |  |
+|  | security and push back on disinformation from the PRC and the |  |  |
+|  | Kremlin on the global food crisis. I look forward to seeing the |  |  |
+|  | results of the food security pilot, as well as the new tools and |  |  |
+|  | ideas supported by the Information Resilience Council. |  |  |
+|  | ● Thank you all for joining today’s kick-off meeting. I want to turn |  |  |
+|  | over to Vera and Johnny who can share with us the key elements |  |  |
+|  | of the Information Resilience Council that DDI/DRG has been |  |  |
+|  | thinking through. |  |  |
+| Key Discussion Points: (Vera) |  |  |  |
+|  | ● Many of you or your teams participated in the MDM Retreat |  |  |
+|  | several weeks ago. Together we identified the gaps and |  |  |
+|  | challenges currently present in the Agency as we try to respond |  |  |
+|  | to this growing problem. |  |  |
+|  | ● Based on that process and consultations with the field, USAID |  |  |
+|  | has identified five proposed lines of effort (LOEs) that are |  |  |
+|  | required to address this space. These are suggestions for areas of |  |  |
+|  | focus for this new Council. |  |  |
+|  |  | ○ LOE 1. Enhance and expand USAID programmatic |  |
+|  |  | approaches and innovation to strengthen information |  |
+|  |  | resilience; |  |
+|  |  |  | ■ USAID does a lot of work in this space |
+|  |  |  | programmatically, but we need your help to fully |
 
-        ● I’m particularly excited about our upcoming pilot project with
-          USAID/Kenya, where the mission will design an ad buy
-          campaign to communicate what USAID is doing on food
-          security and push back on disinformation from the PRC and the
-          Kremlin on the global food crisis. I look forward to seeing the
-          results of the food security pilot, as well as the new tools and
-          ideas supported by the Information Resilience Council.
+[Table 3 as CSV](../tables/publication-002-3.csv)
 
-        ● Thank you all for joining today’s kick-off meeting. I want to turn
-          over to Vera and Johnny who can share with us the key elements
-          of the Information Resilience Council that DDI/DRG has been
-          thinking through.
-
-Key Discussion Points: (Vera)
-
-        ● Many of you or your teams participated in the MDM Retreat
-          several weeks ago. Together we identified the gaps and
-          challenges currently present in the Agency as we try to respond
-          to this growing problem.
-
-        ● Based on that process and consultations with the field, USAID
-          has identified five proposed lines of effort (LOEs) that are
-          required to address this space. These are suggestions for areas of
-          focus for this new Council.
-
-              ○ LOE 1. Enhance and expand USAID programmatic
-                approaches and innovation to strengthen information
-                resilience;
-                   ■ USAID does a lot of work in this space
-                       programmatically, but we need your help to fully
-
-                                                                             5/10
+5/10
 
 [page 6]
 SENSITIVE BUT UNCLASSIFIED
 
-        identify the full scope of our work that touches on
-        this space.
-      ■ Although we have some ideas of what we’d like to
-        accomplish through this IR Council, one of the first
-        agenda items that we’d like to prioritize is defining
-        our work across the Agency on MDM, conduct a
-        full scoping exercise and a gaps analysis, and
-        attempt to reach a common operating picture.
-      ■ We are currently in the process of setting up a series
-        of interviews with Missions to identify gaps and
-        challenges in the field, but welcome your support
-        on this effort as well.
+|  | identify the full scope of our work that touches on |
+| --- | --- |
+|  | this space. |
+|  | ■ Although we have some ideas of what we’d like to |
+|  | accomplish through this IR Council, one of the first |
+|  | agenda items that we’d like to prioritize is defining |
+|  | our work across the Agency on MDM, conduct a |
+|  | full scoping exercise and a gaps analysis, and |
+|  | attempt to reach a common operating picture. |
+|  | ■ We are currently in the process of setting up a series |
+|  | of interviews with Missions to identify gaps and |
+|  | challenges in the field, but welcome your support |
+|  | on this effort as well. |
+| ○ LOE 2. Optimize our strategic communications to better |  |
+| address MDM risks; |  |
+|  | ■ How does the Agency respond upstream of a |
+|  | narrative that we know is coming and how do we |
+|  | better position ourselves to elevate these concerns? |
+|  | Should we consider a rapid response strategic |
+|  | communications mechanism, a red teaming |
+|  | capability or provide “pre-bunking” or crisis |
+|  | communications guidance to the field? How do we |
+|  | use creative tools like social media ad buys, |
+|  | infotainment, etc to communicate about our work as |
+|  | a way to address disinformation? |
+| ○ LOE 3. Reduce operational risk to USAID Missions, staff |  |
+| and implementing partners and develop operational |  |
+| procedures to help Missions in managing this problem; |  |
+|  | ■ As mentioned, ⅓ of Missions have identified MDM |
+|  | as a threat but we don’t really have a good baseline |
+|  | understanding of the threats and vulnerabilities - to |
+|  | not only our Missions, but our staff and |
+|  | implementing partners. |
+|  | ■ What central systems may be helpful to Missions, |
+|  | DOCs or our partners? For example, maybe we |
 
-○ LOE 2. Optimize our strategic communications to better
-  address MDM risks;
-     ■ How does the Agency respond upstream of a
-        narrative that we know is coming and how do we
-        better position ourselves to elevate these concerns?
-        Should we consider a rapid response strategic
-        communications mechanism, a red teaming
-        capability or provide “pre-bunking” or crisis
-        communications guidance to the field? How do we
-        use creative tools like social media ad buys,
-        infotainment, etc to communicate about our work as
-        a way to address disinformation?
-
-○ LOE 3. Reduce operational risk to USAID Missions, staff
-  and implementing partners and develop operational
-  procedures to help Missions in managing this problem;
-     ■ As mentioned, ⅓ of Missions have identified MDM
-        as a threat but we don’t really have a good baseline
-        understanding of the threats and vulnerabilities - to
-        not only our Missions, but our staff and
-        implementing partners.
-     ■ What central systems may be helpful to Missions,
-        DOCs or our partners? For example, maybe we
-
-                                                             6/10
+6/10
 
 [page 7]
 SENSITIVE BUT UNCLASSIFIED
 
-          should set up a “hotline” to report incidents to
-          understand the scope of the problem and any
-          emerging patterns, with at least some amount of
-          capability residing in the IR Council to help address
-          such incidents? Should there be training developed
-          or operational guidance?
+|  | should set up a “hotline” to report incidents to |
+| --- | --- |
+|  | understand the scope of the problem and any |
+|  | emerging patterns, with at least some amount of |
+|  | capability residing in the IR Council to help address |
+|  | such incidents? Should there be training developed |
+|  | or operational guidance? |
+| ○ LOE 4. Develop a coordination and outreach plan to |  |
+| include engagement with the USG interagency, Congress, |  |
+| technology sector (digital platforms and emerging |  |
+| technologies); and outreach to implementing partners and |  |
+| civil society; |  |
+|  | ■ We need new ideas and new partners in this space. |
+|  | And we need to allow our existing partners the |
+|  | opportunity to air their concerns around targeted |
+|  | disinformation campaigns (as well as cyber attacks). |
+|  | We are currently in the concept phase for |
+|  | developing a Community of Practice (CoP) with |
+|  | implementing partners and NGOs and kicking off |
+|  | an initial event in the first Quarter of Fiscal Year 23. |
+|  | ■ We probably should also use this Council to help us |
+|  | work more closely with our interagency |
+|  | counterparts, as each agency - notably DOD and |
+|  | State - have stood up its own capability to respond |
+|  | to this problem. We need to deconflict with their |
+|  | efforts, but also to cooperate and learn from each |
+|  | other. |
+| ○ LOE 5: Stand up an ad hoc crisis response capability in |  |
+| order to respond to MDM challenges as they arise. While |  |
+| these workstreams have been identified as the general |  |
+| framework for USAID’s approach to this space, the |  |
+| Agency is currently not institutionally organized or staffed |  |
+| in such a way to be managing, addressing and |  |
+| operationalizing the foreseeable solutions. |  |
 
-○ LOE 4. Develop a coordination and outreach plan to
-  include engagement with the USG interagency, Congress,
-  technology sector (digital platforms and emerging
-  technologies); and outreach to implementing partners and
-  civil society;
-     ■ We need new ideas and new partners in this space.
-         And we need to allow our existing partners the
-         opportunity to air their concerns around targeted
-         disinformation campaigns (as well as cyber attacks).
-         We are currently in the concept phase for
-         developing a Community of Practice (CoP) with
-         implementing partners and NGOs and kicking off
-         an initial event in the first Quarter of Fiscal Year 23.
-     ■ We probably should also use this Council to help us
-         work more closely with our interagency
-         counterparts, as each agency - notably DOD and
-         State - have stood up its own capability to respond
-         to this problem. We need to deconflict with their
-         efforts, but also to cooperate and learn from each
-         other.
-
-○ LOE 5: Stand up an ad hoc crisis response capability in
-  order to respond to MDM challenges as they arise. While
-  these workstreams have been identified as the general
-  framework for USAID’s approach to this space, the
-  Agency is currently not institutionally organized or staffed
-  in such a way to be managing, addressing and
-  operationalizing the foreseeable solutions.
-
-                                                               7/10
+7/10
 
 [page 8]
 SENSITIVE BUT UNCLASSIFIED
 
-                      ■ Lastly, we recognize that sometimes these
-                        challenges are ad hoc and need urgent attention.
-                        Should we build a capability to address urgent
-                        issues?
+|  |  |  | ■ Lastly, we recognize that sometimes these |
+| --- | --- | --- | --- |
+|  |  |  | challenges are ad hoc and need urgent attention. |
+|  |  |  | Should we build a capability to address urgent |
+|  |  |  | issues? |
+|  |  | ● I’d like to also offer some insight and some expectations for how |  |
+|  |  | we envision this Council to play out. We’d like to meet on a |  |
+|  |  | monthly basis at the AA or designee level. Perhaps more |  |
+|  |  | important than these senior-level check-ins, though, is to stand |  |
+|  |  | up a more technical-level working group that would manage the |  |
+|  |  | core lines of effort I identified above. We are asking for your |  |
+|  |  | support for such technical level participation. |  |
+|  |  | ● We are currently in the process of drafting an action memo for |  |
+|  |  | A/AID, as well as a draft Information Resilience Charter that |  |
+|  |  | will be forthcoming. |  |
+|  |  | ● Johnny - over to you on additional insights you’d like to offer. |  |
+| As next steps, we have a few specific asks: |  |  |  |
+|  | ● Please identify a senior level POC (whether it’s you or a DAA) to |  |  |
+|  | attend senior level meetings, and a portion of someone’s time at the |  |  |
+|  | technical level who can participate in the working group to address |  |  |
+|  | these lines of effort and who can be responsible for identified |  |  |
+|  | deliverables. |  |  |
+|  | ● Please tell us what resonates (or doesn’t) regarding these Lines of |  |  |
+|  | Effort, and what are your priority countries in your region? What |  |  |
+|  | would be your priorities for this Council and immediate needs? |  |  |
+|  | ● Once we have collectively affirmed the priorities, gaps and approaches, |  |  |
+|  | we will invariably need to figure out resourcing. As we are rapidly |  |  |
+|  | approaching the end of the Fiscal Year, there may be available fall out |  |  |
+|  | funds available we could put towards the efforts of this Council. Does |  |  |
+|  | your B/IO have existing mechanisms that may have funding or could |  |  |
+|  | receive funds to support this effort? |  |  |
 
-         ● I’d like to also offer some insight and some expectations for how
-           we envision this Council to play out. We’d like to meet on a
-           monthly basis at the AA or designee level. Perhaps more
-           important than these senior-level check-ins, though, is to stand
-           up a more technical-level working group that would manage the
-           core lines of effort I identified above. We are asking for your
-           support for such technical level participation.
-         ● We are currently in the process of drafting an action memo for
-           A/AID, as well as a draft Information Resilience Charter that
-           will be forthcoming.
-         ● Johnny - over to you on additional insights you’d like to offer.
+[Table 6 as CSV](../tables/publication-002-6.csv)
 
-As next steps, we have a few specific asks:
-
-   ● Please identify a senior level POC (whether it’s you or a DAA) to
-     attend senior level meetings, and a portion of someone’s time at the
-     technical level who can participate in the working group to address
-     these lines of effort and who can be responsible for identified
-     deliverables.
-
-   ● Please tell us what resonates (or doesn’t) regarding these Lines of
-     Effort, and what are your priority countries in your region? What
-     would be your priorities for this Council and immediate needs?
-
-   ● Once we have collectively affirmed the priorities, gaps and approaches,
-     we will invariably need to figure out resourcing. As we are rapidly
-     approaching the end of the Fiscal Year, there may be available fall out
-     funds available we could put towards the efforts of this Council. Does
-     your B/IO have existing mechanisms that may have funding or could
-     receive funds to support this effort?
-
-                                                                            8/10
+8/10
 
 [page 9]
 SENSITIVE BUT UNCLASSIFIED
@@ -923,55 +923,14 @@ engagements with the Kyrgyz government.
 9
 
 [page 26]
-Moldova
+| Moldova |  |
+| --- | --- |
+| Risk: If Russia, China, and/or other malign actors continue to exert pressure and spread disinformation to confuse Moldovan citizens and weaken the Moldovan government, Mission objectives of helping the country on its EU trajectory may be impeded. | Treatment(s): The Mission is implementing programming to help Moldovans recognize disinformation from internal and external sources and improve availability of quality independent journalism. |
+| Russia's malign influence, including: 1) Possible Russian invasion would lead to greater political, economic, and social instability in Moldova; USAID/Moldova's capacity to advance all Development Objectives may be impeded. 2) Russia will seek to maintain or increase its influence in Moldova including through Russian mass media, which could negatively impact attitudes toward the West, and in particular, the United States (and USAID). | USAID will continue to mitigate malign Kremlin influences across its entire portfolio. In line with USAID’s CMKI and Clear Choice development frameworks, this includes strengthening economic ties and trade with the West, further instilling affinity for Western democratic values, countering disinformation from the Kremlin through an independent media, and building energy independence for Moldova away from Kremlin energy sources. Examples of how our approach will counter malign Kremlin influence include: Supporting a common vision of a united and cohesive Moldova with reduced ethnic and linguistic polarization Promoting a strong voice of the citizenry to demand a more transparent and effective government that is less susceptible to malign influences Reducing reliance on external malign, corrupt financial influences and improving domestic resource mobilization by enhancing financial viability of local organizations and actors Reducing the judicial system’s vulnerability to Kremlin, Chinese, and related malign influences Mitigating malign influence in political processes and instilling more confidence in a democratic, Western-oriented model of governance Strengthening the ability of Moldovan markets to meet and comply with international standards and practices through improved regulatory implementation Improving trade facilitation and aligning trade-facilitating laws, procedures, and processes to enable implementation of the requirements of the World Trade Organization Trade Facilitation Agreement |
 
-Risk:                                               Treatment(s):
+[Table 7 as CSV](../tables/publication-002-7.csv)
 
-If Russia, China, and/or other malign actors        The Mission is implementing programming to
-continue to exert pressure and spread               help Moldovans recognize disinformation
-disinformation to confuse Moldovan citizens         from internal and external sources and
-and weaken the Moldovan government, Mission         improve availability of quality independent
-                                                    journalism.
-objectives of helping the country on its EU
-trajectory may be impeded.
-
-                                                    USAID will continue to mitigate malign Kremlin
-Russia's malign influence, including: 1) Possible
-                                                    influences across its entire portfolio. In line with USAID’s
-Russian invasion would lead to greater political,   CMKI and Clear Choice development frameworks, this
-economic, and social instability in Moldova;        includes strengthening economic ties and trade with the
-                                                    West, further instilling affinity for Western democratic
-USAID/Moldova's capacity to advance all
-                                                    values, countering disinformation from the Kremlin
-Development Objectives may be impeded. 2)           through an independent media, and building energy
-Russia will seek to maintain or increase its        independence for Moldova away from Kremlin energy
-                                                    sources. Examples of how our approach will counter
-influence in Moldova including through Russian
-                                                    malign Kremlin influence include:
-mass media, which could negatively impact           Supporting a common vision of a united and cohesive
-attitudes toward the West, and in particular, the   Moldova with reduced ethnic and linguistic polarization
-                                                    Promoting a strong voice of the citizenry to demand a
-United States (and USAID).
-                                                    more transparent and effective government that is less
-                                                    susceptible to malign influences
-                                                    Reducing reliance on external malign, corrupt financial
-                                                    influences and improving domestic resource
-                                                    mobilization by enhancing financial viability of local
-                                                    organizations and actors
-                                                    Reducing the judicial system’s vulnerability to Kremlin,
-                                                    Chinese, and related malign influences
-                                                    Mitigating malign influence in political processes and
-                                                    instilling more confidence in a democratic,
-                                                    Western-oriented model of governance
-                                                    Strengthening the ability of Moldovan markets to meet
-                                                    and comply with international standards and practices
-                                                    through improved regulatory implementation
-                                                    Improving trade facilitation and aligning
-                                                    trade-facilitating laws, procedures, and processes to
-                                                    enable implementation of the requirements of the
-                                                    World Trade Organization Trade Facilitation Agreement
-
-                                                                                                              10
+10
 
 [page 27]
 Ce,
@@ -1139,74 +1098,68 @@ impact.
 14
 
 [page 31]
-gone) a
-=
-ie FROM THE AMERICAN PEOPLE
 Full Count:
-AFGHANISTA\ RAG
-N JAMAICA
-ALBANIA w JORDAN
-ANGOLA KENYA
-ARMENIA YW KOSOVO 1
-AZERBAIJAN 14] KYRGYZSTAN 1]
-BANGLADESH w LAOS
-BELARUS LEBANON
-BENIN LESOTHO =
-LIBERIA
-BOSNIA AND HERZEGOVINA w
-BOTSWANA upya Zz
-BRAZIL 4 NORTH MACEDONIA 4)
-BURMA 4 MADAGASCAR "7
-BURUNDI MALAWI
-CAMBODIA YW MALI
-CAUCASUS MERP
-CENTRAL ASIAN REPUBLICS MEXICO
-COLOMBIA MOLDOVA 4)
-Djibouti MOROCCO
-DOM REPUBLIC MOZAMBIQUE
-DROC NAMIBIA
-TIMOR-LESTE (former East Timor) NEPAL 1)
-EASTERN AND SOUTHERN CARIBBEAN NICARAGUA *4]
-Ecuador NIGER
-EGYPT NIGERIA
-ELSALVADOR PAKISTAN
-ETHIOPIA PARAGUAY
-PERU
-i 14]
-a PHILIPPINES
-HANA RDMA BANGKOK
-GUATEMALA RWANDA
-GUINEA SENEGAL
-HAITI SERBIA "1
-HONDURAS SIERRA LEONE
-INDIA SOMALIA
-INDONESIA 14] SOUTH AFR REG
+
+| AFGHANISTAN |  |
+| --- | --- |
+| ALBANIA | ☑ |
+| ANGOLA |  |
+| ARMENIA | ☑ |
+| AZERBAIJAN | ☑ |
+| BANGLADESH | ☑ |
+| BELARUS |  |
+| BENIN |  |
+| BOSNIA AND HERZEGOVINA | ☑ |
+| BOTSWANA |  |
+| BRAZIL | ☑ |
+| BURMA | ☑ |
+| BURUNDI |  |
+| CAMBODIA | ☑ |
+| CAUCASUS |  |
+| CENTRAL ASIAN REPUBLICS |  |
+| COLOMBIA |  |
+| Djibouti |  |
+| DOM REPUBLIC |  |
+| DROC |  |
+| TIMOR-LESTE (former East Timor) |  |
+| EASTERN AND SOUTHERN CARIBBEAN |  |
+| Ecuador |  |
+| EGYPT |  |
+| ELSALVADOR |  |
+| ETHIOPIA |  |
+| Georgia | ☑ |
+| GHANA |  |
+| GUATEMALA |  |
+| GUINEA |  |
+| HAITI |  |
+| HONDURAS |  |
+| INDIA |  |
+| INDONESIA | ☑ |
+
 15
 
 [page 32]
-EEE&®
-‘= USAID
-a = 5
-aed FROM THE AMERICAN PEOPLE
-SOUTH SUDAN
-SRI LANKA
-SUDAN
-SWAZILAND
-TANZANIA
-TUNISIA
-UGANDA
-UKRAINE u
-VIETNAM
-W.BANKGAZA YW
-WEST AFR
-YEMEN
-ZAMBIA
-ZIMBABWE 4
-Breakdown
-Home Bureau % of Missions Reporting Mis/Dis/Mal
-Information Risks
-% of Total Missions 274%
-16
+<!-- low-confidence table: read from a scanned grid; unreadable cells were left blank -->
+| SOUTH | SUDAN |  |  |
+| --- | --- | --- | --- |
+| SRI LANKA |  |  |  |
+| SUDAN |  |  |  |
+| SWAZILAND |  |  |  |
+| TANZANIA |  |  |  |
+| TUNISIA |  |  |  |
+| UGANDA |  |  |  |
+| UKRAINE |  |  |  |
+| VIETNAM |  |  |  |
+| W.BANKGAZA |  | ZA |  |
+| WEST AFR |  |  |  |
+| YEMEN |  |  |  |
+| ZAMBIA |  |  |  |
+| ZIMBABWE |  | WY |  |
+|  | Breakdown |  |  |
+|  | Home Bureau |  | % of Missions Reporting Mis/Dis/Mal Information Risks |
+|  | % of Total Missions |  | 27.4% |
+
+[Table 9 as CSV](../tables/publication-002-9.csv)
 
 [page 33]
 Sa

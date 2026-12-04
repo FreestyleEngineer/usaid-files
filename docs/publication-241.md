@@ -160,54 +160,60 @@ What about other countries? What about Google support to other regions like Afri
                                                                                                      3
 
 [page 4]
--   Provide Clement with a list of potential partners to consider for dis/misinfo research
-       projects, Trusted Flagger Program and any reports of problematic content / behavior.
-   -   Provide Clement with recommendations on regions/countries of interest to USAID and
-       different frameworks used to address risk to dis/misinformation.                                     Commented [2]: @jmachleder@usaid.gov Maybe we
-                                                                                                            raise this follow-up on an upcoming "Ukraine
-SERVICE AND PRODUCT AVAILABILITY - AMY                                                                      Messaging" call? Or I can ping OTI programs in the
-                                                                                                            region...
-   ● Given the pace of the conflict and its many ripple effects, our partners are struggling to             _Assigned to jmachleder@usaid.gov_
-      understand which platforms are still available to publish and monetize their content.
+|  | Provide Clement with a list of potential partners to consider for dis/misinfo research |
+| --- | --- |
+|  | projects, Trusted Flagger Program and any reports of problematic content / behavior. |
+| - | Provide Clement with recommendations on regions/countries of interest to USAID and |
+|  | different frameworks used to address risk to dis/misinformation. |
 
-   ●   Like you, we want YouTube to remain online in Ukraine, Belarus and Russia as it is one of the
-       most effective ways for democratic actors to reach and engage their audiences.
+Commented [2]: @jmachleder@usaid.gov Maybe we
+raise this follow-up on an upcoming "Ukraine
+SERVICE AND PRODUCT AVAILABILITY - AMY Messaging" call? Or I can ping OTI programs in the
+region...
+● Given the pace of the conflict and its many ripple effects, our partners are struggling to
+_Assigned to jmachleder@usaid.gov_
+understand which platforms are still available to publish and monetize their content.
 
-   ●   We are also aware that Google has temporarily paused ads and the monetization of content in
-       Russia through Google Display Network.
+● Like you, we want YouTube to remain online in Ukraine, Belarus and Russia as it is one of the
+most effective ways for democratic actors to reach and engage their audiences.
 
-   ●   So, we have two questions -
-           ○ ASK: Would it be possible to allow certain vetted partners – such as civil society
-              organizations and media outlets – to continue monetizing their content inside Russia?
+● We are also aware that Google has temporarily paused ads and the monetization of content in
+Russia through Google Display Network.
+
+● So, we have two questions -
+○ ASK: Would it be possible to allow certain vetted partners – such as civil society
+organizations and media outlets – to continue monetizing their content inside Russia?
 
 Google Response: Clement
-   - Suspension of all ads was punitive towards any users. It was because of the financial and
-       political ecosystem. Not making exceptions because of constraints they face.
+- Suspension of all ads was punitive towards any users. It was because of the financial and
+political ecosystem. Not making exceptions because of constraints they face.
 
-           ○   ASK: Are you noticing any changes in user behavior, such as platform hopping or
-               VPN use, and how can we share those insights with our partners to pivot where they
-               are placing content? (PAUSE.)                                                                Commented [3]: f/u
-                                                                                                            Commented [4]: We'll weave this into a follow-up with
-   -   No useful insights here that they could share with us. They follow open source reporting             Ria. I think it wasn't the right folks on the call.
-       on platform, VPN usage, etc.                                                                         @jmachleder@usaid.gov
+○ ASK: Are you noticing any changes in user behavior, such as platform hopping or
+VPN use, and how can we share those insights with our partners to pivot where they
+are placing content? (PAUSE.) Commented [3]: f/u
 
-   ●   Moving forward, we want to be thoughtful partners and better understand the pressures and
-       tensions that you all are facing to keep YouTube online and moderate content in the region.
+Commented [4]: We'll weave this into a follow-up with
+- No useful insights here that they could share with us. They follow open source reporting
+Ria. I think it wasn't the right folks on the call.
+on platform, VPN usage, etc. @jmachleder@usaid.gov
+
+● Moving forward, we want to be thoughtful partners and better understand the pressures and
+tensions that you all are facing to keep YouTube online and moderate content in the region.
 
 IN-KIND TECHNICAL ASSISTANCE - AMY
 
-   ●   Shifting topics, we’d also like to take some time today to talk about in-kind technical assistance
-       in more depth...
+● Shifting topics, we’d also like to take some time today to talk about in-kind technical assistance
+in more depth...
 
-   ●   As you know, USAID works across government, civil society and the media. Our local partners
-       vary in their knowledge, experience and resources when it comes to working with search
-       engines, content streaming platforms, advertising technology and cybersecurity tools.
+● As you know, USAID works across government, civil society and the media. Our local partners
+vary in their knowledge, experience and resources when it comes to working with search
+engines, content streaming platforms, advertising technology and cybersecurity tools.
 
-   ●   We want to recognize and appreciate the resources that Google has already made available,
-       through projects like Grow with Google, Google News Training Center, Google Skillshop, Analytics
-       Academy and the Advanced Protection Program.
+● We want to recognize and appreciate the resources that Google has already made available,
+through projects like Grow with Google, Google News Training Center, Google Skillshop, Analytics
+Academy and the Advanced Protection Program.
 
-                                                                                                       4
+4
 
 [page 5]
 ●   We’d love to have a conversation with you about how we can make these resources more

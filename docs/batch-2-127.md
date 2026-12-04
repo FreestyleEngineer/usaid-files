@@ -40,32 +40,21 @@ Information Manipulation Risk
 [page 3]
 Proposed Risk Statement
 
-     Risk          Information manipulation
+| Risk | Information manipulation |
+| --- | --- |
+| Risk Category | Operational; Security; Reputational; Programmatic/Development Outcome |
+| Risk Owner(s) | SEC, LPA, DRG |
+| Risk Description | If USAID is unable to mitigate the risk of information manipulation, then democracy and development outcomes may be hindered and USAID may be party to threats against staff, programs, and its operations, resulting in an inability to function in some countries. |
 
- Risk Category     Operational; Security; Reputational; Programmatic/Development Outcome
-
- Risk Owner(s)     SEC, LPA, DRG
-
-                   If USAID is unable to mitigate the risk of information manipulation, then democracy and
-Risk Description   development outcomes may be hindered and USAID may be party to threats against staff,
-                   programs, and its operations, resulting in an inability to function in some countries.
-
-                                                                                                             3
+[Table 1 as CSV](../tables/batch-2-127-1.csv)
 
 [page 4]
-Proposed Risk Treatments
+|  | Proposed Risk Treatments |  |
+| --- | --- | --- |
+| Risk Treatments (Tentative) |  | ● Programming and diplomatic engagement to increase information integrity and resilience globally ● Strategic communications to proactively share USAID’s purpose in the communities we serve ● Greater and increased response mechanisms to information manipulation threats against USAID, its staff, its programs, and its partners |
+| End State Goal |  | Information integrity and resilience is strengthened globally, and USAID is able to continue its work without fear of foreign information manipulation impacting our ability to operate. 4 |
 
-                    ● Programming and diplomatic engagement to increase
-                      information integrity and resilience globally
-                    ● Strategic communications to proactively share USAID’s
-Risk Treatments
-   (Tentative)        purpose in the communities we serve
-                    ● Greater and increased response mechanisms to information
-                      manipulation threats against USAID, its staff, its programs,
-                      and its partners
-
-                  Information integrity and resilience is strengthened globally, and USAID is able to continue its work without fear of foreign
-End State Goal    information manipulation impacting our ability to operate.                                                                      4
+[Table 2 as CSV](../tables/batch-2-127-2.csv)
 
 [page 5]
 iil ; &§g i | _ =a: er:

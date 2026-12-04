@@ -112,38 +112,31 @@ c) Research Methods to Use
 7) Lessons from the NORC study
 
 [page 4]
-Tab 1 - Mission Meetings
-Date (all times in ET) [Mission = Attendees
-12/07/23 8:00 am Central Asia Ainura Zhamiyeva
-Madina Kusmoldanova
-12/07/23 11:00 am Sahel Johanna Wilkie
-Mark Goldenbaum
-Amadou Ba
-12/11/23 8:00 am West Africa
-12/12/23 8:00 am Victoria Marchenko
-12/13/23 9:00 am Zimbabwe Bellinda Chinowawa
-Josephine Siziba
-12/13/23 4:00 pm Nicaragua/El Salvador Andrew Greer
-Claudia Martinez
-Daniella Burgi-Palomino
-Emma GarciaPrieto
-Jeremy Williammee
-Cara Thanassi
-Amanda Fagerblom
-Cael Savage
-Milena Garcia
-12/13/23 8:00 pm Philippines Gerardo Porta
-12/18/23 8:00 pm Indonesia Dondy Sentya
-Dewi Suciati
-12/21/23 9:00 am (TBC) Moldova Erin Doss
-Roman Purici
+Tab 1 – Mission Meetings
+
+| Date (all times in ET) | Mission | Attendees |
+| --- | --- | --- |
+| 12/07/23 8:00 am | Central Asia | Ainura Zhamiyeva Madina Kusmoldanova |
+| 12/07/23 11:00 am | Sahel | Johanna Wilkie Mark Goldenbaum Amadou Ba |
+| 12/11/23 8:00 am | West Africa | Anna Goodman |
+| 12/12/23 8:00 am | Ukraine | Victoria Marchenko |
+| 12/13/23 9:00 am | Zimbabwe | Bellinda Chinowawa Josephine Siziba |
+| 12/13/23 4:00 pm | Nicaragua/El Salvador | Andrew Greer Claudia Martinez Daniella Burgi-Palomino Emma GarciaPrieto Jeremy Williammee Cara Thanassi Amanda Fagerblom Cael Savage Milena Garcia |
+| 12/13/23 8:00 pm | Philippines | Gerardo Porta |
+| 12/18/23 8:00 pm | Indonesia | Dondy Sentya Dewi Suciati |
+| 12/21/23 9:00 am (TBC) | Moldova | Erin Doss Roman Purici |
+
+[Table 1 as CSV](../tables/batch-2-003-1.csv)
+
 Discussion questions:
-Key primary questions:
-e How has the Disinformation Primer been used?
-e What gaps might need updating in the Disinformation Primer?
-e What would you like to see in an update?
-Key secondary questions:
-e Does programming for information integrity and resilience differ from programming to
-counter disinformation? If so, how?
-e What new programs, frameworks for research on information integrity and resilience
-have been introduced since 2020 and are most relevant and salient to this update?
+
+| Key primary questions: |  |
+| --- | --- |
+|  | ● How has the Disinformation Primer been used? |
+|  | ● What gaps might need updating in the Disinformation Primer? |
+|  | ● What would you like to see in an update? |
+| Key secondary questions: |  |
+|  | ● Does programming for information integrity and resilience differ from programming to counter disinformation? If so, how? |
+|  | ● What new programs, frameworks for research on information integrity and resilience have been introduced since 2020 and are most relevant and salient to this update? |
+
+[Table 2 as CSV](../tables/batch-2-003-2.csv)

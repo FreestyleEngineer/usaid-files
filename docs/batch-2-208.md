@@ -47,112 +47,159 @@ Talking Points
 
 [page 2]
 in 2020 (a 50 percent increase in one year). Ukrainian media
-       monitors rated it as the most balanced political talk show on air.
-     ○ MPU providedtracked USG assistance supporting life-or-death
-       support, including safety training and equipment to conflict
-       journalists Ukraine covering the Kremlin’sRussian-provoked full-
-       scale invasion of Ukraine, as well support for litigation assistance
-       and advocacy work to defend and improve Ukraine’s access to
-       information laws.
-     ○ The program also provided support for the sSuccessful transition
-       of a number of state/municipal media to become more
-       sustainable private outlets., which support Ukraine’s thriving
-       independent media
+
+|  | monitors rated it as the most balanced political talk show on ai |
+| --- | --- |
+| ○ |  |
+|  | support, including safety training and equipment to conflict |
+|  | journalists Ukraine covering the Kremlin’sRussian-provoked ful |
+|  | scale invasion of Ukraine, as well support for litigation assistan |
+|  | and advocacy work to defend and improve Ukraine’s access to |
+|  | information laws. |
+| ○ | The program also provided support for the sSuccessful transiti |
+|  | of a number of state/municipal media to become more |
+
+sustainable private outlets., which support Ukraine’s thriving
+
+independent media
 
 ● USAID also provided critical IIR program support in Serbia, a
-  country also inundated with Russian disinformation. USAID
-  contributions resulted in multiple successes, including:
-     ○ Training of social media influencers: before the training only 45
-        percent of participants reported the ability to understand hate
-        speech, compared 100 percent reported having this skill after
-        the training
-● Training of 279 teachers resulted in 90 percent of teachers reporting
-  seeing more clearly the importance of technology contributing to
-  learning outcomes
 
-● Standout activities that have contributed to Media
-  Organizational & Systemic Support that support open and
-  transparent government environments:
-     ○ The media program in Ukraine provides a full spectrum support
-       to independent media, which as USAID’s Disinformation Primer
-       notes is one of the most effective ways of supporting information
-       integrity
-     ○ The Strengthening Media Systems in Serbia activity has
-       improved market sustainability of independent media
-     ○ The Libya Elections and Legislative Strengthening Activity
-       supports legislative reform in a country with no modern history
-       of press freedom and combats hate speech and disinformation
-       by providing information to promote inclusion and social
-       cohesion and supporting civil society-led fact-checking and
-       monitoring social media pageruns popular Facebook page for
+country also inundated with Russian disinformation. USAID
+
+contributions resulted in multiple successes, including:
+
+○ Training of social media influencers: before the training only 45
+
+percent of participants reported the ability to understand hate
+
+speech, compared 100 percent reported having this skill after
+
+the training
+
+| ● | Training of 279 teachers resulted in 90 percent of teachers reporting |
+| --- | --- |
+|  | seeing more clearly the importance of technology contributing to |
+|  | learning outcomes |
+
+| ● | Standout activities that have contributed to Media |
+| --- | --- |
+|  | Organizational & Systemic Support that support open and |
+|  | transparent government environments: |
+
+| ○ | The media program in Ukraine provides a full spectrum suppor |
+| --- | --- |
+|  | to independent media, which as USAID’s Disinformation Primer |
+|  | notes is one of the most effective ways of supporting informati |
+|  | integrity |
+| ○ | The Strengthening Media Systems in Serbia activity has |
+|  | improved market sustainability of independent media |
+| ○ | The Libya Elections and Legislative Strengthening Activity |
+|  | supports legislative reform in a country with no modern history |
+|  | of press freedom and combats hate speech and disinformation |
+|  | by providing information to promote inclusion and social |
+|  | cohesion and supporting civil society-led fact-checking and |
+
+monitoring social media pageruns popular Facebook page for
 
 [page 3]
 credible content, which has galvanized collaboration between
-        civil society organizations and government.
 
-● One of the most important ways that USAID activities
-  contribute to information resilience and integrity is by
-  improving citizen engagement with media – this is a key
-  characteristic of our whole-of-society approach. Some notable
-  examples:
-    ○ The Advancing Media Literacy activity in Indonesia partners with
-       a local university to design online media literacy game and
-       study its impact.
-    ○ The Media Program in Ukraine supports media literacy activities
-       that have led to an increased demand for high-integrity media
-       content by helping citizens recognize low-integrity content
-    ○ The Media Initiatives and Partnerships Support in Serbia has led
-       to improved citizen awareness of media ownership, biases, and
-       other contextual factors
+civil society organizations and government.
+
+| ● | One of the most important ways that USAID activities |
+| --- | --- |
+|  | contribute to information resilience and integrity is by |
+|  | improving citizen engagement with media – this is a key |
+|  | characteristic of our whole-of-society approach. Some notable |
+|  | examples: |
+
+| ○ | The Advancing Media Literacy activity in Indonesia partners wit |
+| --- | --- |
+|  | a local university to design online media literacy game and |
+|  | study its impact. |
+| ○ | The Media Program in Ukraine supports media literacy activities |
+
+that have led to an increased demand for high-integrity media
+
+|  | content by helping citizens recognize low-integrity content |
+| --- | --- |
+| ○ | The Media Initiatives and Partnerships Support in Serbia has led |
+|  | to improved citizen awareness of media ownership, biases, and |
+|  | other contextual factors |
 
 ● USAID supported activities have contributed to understanding,
-  exposing, and responding to various types of disinformation.
-  Some notable examples include:
-    ○ Georgia Information Integrity Project: Used audience research
-      and focus groups to inform and design collaborative
-      communications campaigns
-    ○ Libya Elections and Legislative Strengthening Activity: Worked
-      with journalists and other stakeholders to create a hate speech
-      lexicon and study the sources of online hate speech and MDM
-    ○ Media Program in Ukraine: Media monitoring helped assess
-      objectivity and professionalism of groups receiving USAID
-      support
+
+exposing, and responding to various types of disinformation.
+
+Some notable examples include:
+
+| ○ |  |
+| --- | --- |
+|  | and focus groups to inform and design collaborative |
+|  | communications campaigns |
+| ○ |  |
+|  | with journalists and other stakeholders to create a hate speech |
+
+lexicon and study the sources of online hate speech and MDM
+
+| ○ | Media Program in Ukraine: Media monitoring helped assess |
+| --- | --- |
+|  | objectivity and professionalism of groups receiving USAID |
+|  | support |
 
 ● USAID also identified promising areas for future programming
-  as it continues to adapt to the rapidly changing information
-  environment.
-     ○ Slowing the spread of COVID-10 in Indonesia:Social and Behavior
-        Change USAID program support in Indonesia resulted in 85
-        percent of people reporting that they changed their behavior to
-        slow the spread of COVID-19 based on information from a
-        website that served as an alternative to traditional social media.
-        Social and Behavior Change represents an emerging intervention
+
+as it continues to adapt to the rapidly changing information
+
+environment.
+
+| ○ | Slowing the spread of COVID-10 in Indonesia:Social and Behavi |  |
+| --- | --- | --- |
+|  | Change | USAID program support in Indonesia resulted in 85 |
+|  | percent of people reporting that they changed their behavior to |  |
+|  | slow the spread of COVID-19 based on information from a |  |
+|  | website that served as an alternative to traditional social media |  |
+|  | Social and Behavior Change represents an emerging interventio |  |
 
 [page 4]
-for USAID to consider to address information manipulation
-          through an evidence-driven approach to improve and sustain key
-          behaviors and social norms, as evidenced by USAID-supported
-          programming in Indonesia.
-        ○ Bolstering National Identity: Strategic Communications: USAID
-          programming supported a strategic communications campaign in
-          Georgia to promote patriotism among Georgians living in
-          occupied territories, which reached 1.8 million social media
-          impressions and garnered media coverage from 45 outlets.
-          Strategic communications presents another promising approach
-          for USAID to support alternative positive narratives to reframe
-          social issues for audiences in ways that lower the demand for
-          MDM and reduce its effects.
+|  | for USAID to consider to address information manipulation |  |
+| --- | --- | --- |
+|  | through an evidence-driven approach to improve and sustain key |  |
+|  | behaviors and social norms, as evidenced by USAID-supported |  |
+|  | programming in Indonesia. |  |
+| ○ | Bolstering National Identity: Strategic Communications | : USAID |
+|  | programming supported a strategic communications campaign in |  |
+|  | Georgia to promote patriotism among Georgians living in |  |
+|  | occupied territories, which reached 1.8 million social media |  |
+|  | impressions and garnered media coverage from 45 outlets. |  |
+|  | Strategic communications presents another promising approach |  |
+|  | for USAID to support alternative positive narratives to reframe |  |
+|  | social issues for audiences in ways that lower the demand for |  |
+|  | MDM and reduce its effects. |  |
 
 (SBU) Background:
-  ● Overview: As part of USAID’s continued efforts to counter
-     disinformation, the Bureau for Democracy, Human RIghts, and
-     Governance commissioned a stocktaking exercise of more than
-     70 global USAID information integrity and resilience (IIR)
-     programs and activities. The exercise provided critical contributions
-     to a growing evidence base involving programs that have shown
-     promise and identified pathways to the IIR interventions of the future,
-     chief among them: systemic and organizational support to
-     independent media, citizen engagement with information,
-     collaborative networks and hubs focused on the information
-     environment, research and media monitoring, and strategic
-     communications.
+
+● Overview: As part of USAID’s continued efforts to counter
+
+disinformation, the Bureau for Democracy, Human RIghts, and
+
+Governance commissioned a stocktaking exercise of more than
+
+70 global USAID information integrity and resilience (IIR)
+
+programs and activities. The exercise provided critical contributions
+
+to a growing evidence base involving programs that have shown
+
+promise and identified pathways to the IIR interventions of the future,
+
+chief among them: systemic and organizational support to
+
+independent media, citizen engagement with information,
+
+collaborative networks and hubs focused on the information
+
+environment, research and media monitoring, and strategic
+
+communications.

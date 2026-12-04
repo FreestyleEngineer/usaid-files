@@ -41,6 +41,7 @@ Every batch 1 file's SHA-256 begins with the 12 hex digits at the end of its USA
 - `filename` — the filename USAID published. On batch 1, the last 12 hex digits are the start of the file's SHA-256. Batch 2 names do not include that prefix.
 - `sha256` — SHA-256 of the bytes in `originals/`. Blank for videos, which were not downloaded.
 - `type` — `pdf`, `spreadsheet`, or `video`.
+- `has_tables` — `true` when the doc contains a Markdown table taken from a ruled grid, a scanned grid, or a spreadsheet.
 - `from`, `to` — email From and To lines, or the sender and recipient printed on a vault export. Blank when the document has neither.
 - `organizations` — organization names from a fixed list that appear in the text.
 - `people` — personal names printed next to an email address or on a From, To, or Cc line.
@@ -48,6 +49,10 @@ Every batch 1 file's SHA-256 begins with the 12 hex digits at the end of its USA
 - `summary` — one neutral sentence about what the document says. For a video, the sentence says the file was not downloaded.
 
 Dates, names, organizations, amounts, and summaries are taken from the document text (or, for the title and the video note, from the usaid.gov listing). A missing `t` in a PDF font, or a scanned page, is handled by OCR; those docs say so in the header.
+
+Ruled tables are written as Markdown tables in the doc, with the lines around them kept in order. A table that is wide or has very long cells also has a CSV at `tables/<id>-<n>.csv`, linked under the table. The three spreadsheets are Markdown tables plus those CSVs. A scanned page is turned into a table only when it has a drawn grid; that table is marked with a comment, and a cell the recognizer could not read is left blank. `has_tables` is `true` or `false`.
+
+101 documents contain at least one table (499 tables). Seven of those tables were read from a scanned grid and are marked low-confidence in the doc; a few checkmarks and headers in those scans did not survive as text.
 
 ## Rebuild
 

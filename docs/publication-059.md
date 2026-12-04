@@ -259,52 +259,73 @@ Social Media, Disinformation and Electoral Integrity
 Literature Review6
 
 A great deal of work has been done to understand disinformation, how it works, and what can be done
+
 about it. This review represents a snapshot of that work as it relates to elections and is divided into the
+
 following sections: sources and vectors of disinformation; how and why disinformation spreads;
+
 international law and standards; and programmatic responses to disinformation. Links and full
+
 references for all sources cited are available in the annexes at the end of the document. To save space,
+
 disinformation will be used throughout to mean dis-, mis- and malinformation unless otherwise noted
+
 (see Definitions and Concepts section below).
 
 Sources and Vectors of Disinformation
 
 One particularly useful and widely cited framework for understanding disinformation, and from which
+
 IFES has drawn to conceptualize the problem, is First Draft’s “Information Disorder.” In First Draft’s
+
 framework, information disorder – and thus disinformation – “contaminates public discourse,” working
+
 as a pollutant in the information ecosystem.7 Information disorder is broken into three elements: agent,
+
 message and interpreter. Diagnosing a particular case of information disorder requires answering
+
 questions about each element: the agent responsible for the disinformation, including their motivation
+
 and intended audience; the message, including its duration and level of accuracy; and the interpreter,
+
 including what action, if any, was taken upon encountering the disinformation.8 This section will
+
 primarily consider the agent; subsequent sections also cover the message and interpreter.
 
 Agents include independent trolls (“human-controlled accounts performing bot-like activities” or
+
 harassing others online),9 paid trolls, conspiracy theorists, disinformation websites, partisan media,
+
 politicians, foreign governments, influential bloggers, activists or government officials, and ordinary
+
 users gathered en masse.10 Their intents and targets vary; for example, domestic partisan agents may
+
 use disinformation to win campaigns through smear tactics, hostile foreign state or nonstate
+
 authoritarian agents may intend to structurally undermine democracy by increasing intolerance and
+
 polarization, and disaffected anarchic agents may intend to dismantle state institutions and social order.
+
 While many are primarily concerned at the moment with automated/inauthentic means of
+
 amplifications, there is a growing need to also start addressing the role played by parties, politicians and
+
 hyperpartisan media in creating, disseminating and “endorsing” disinformation and divisive contents.
 
-6
-        The authors would also like to thank IFES’ Center for Applied Learning and Research for their assistance in
-        conducting this literature review and in the development of definitions; in particular, Lisa Reppell, Russell
-        Bloom and Erica Shein.
+6 The authors would also like to thank IFES’ Center for Applied Learning and Research for their assistance in
+conducting this literature review and in the development of definitions; in particular, Lisa Reppell, Russell
+Bloom and Erica Shein.
+| Wardle and Derakhshan, | Information Disorder: Toward an interdisciplinary framework for research and |
+| --- | --- |
+| policymaking, |  |
 7
-        Wardle and Derakhshan, Information Disorder: Toward an interdisciplinary framework for research and
-        policymaking, 10.
-8
-        Ibid, 25-28.
-9
-        Ibid.
-10
-        Tucker et al., “Social Media, Political Polarization, and Political Disinformation: A Review of the Scientific
-        Literature,” 22-28.
 
-                                                          6
+8 Ibid, 25-28.
+9 Ibid.
+10 Tucker et al., “Social Media, Political Polarization, and Political Disinformation: A Review of the Scientific
+Literature,” 22-28.
+
+6
 
 [page 10]
 International Foundation for Electoral Systems
@@ -370,61 +391,79 @@ disinformation. There are still important debates on some of the details of the 
 Social Media, Disinformation and Electoral Integrity
 
 how disinformation spreads – such as the disputed “backfire effect”19 – but there is agreement about
+
 the general picture. Humans did not evolve to process information and respond rationally; instead, they
+
 use mental shortcuts to simplify decision-making. These heuristics combine with another evolved
+
 feature, the need to belong to a group, to create vulnerabilities to the kind of systematic manipulation
+
 disinformation campaigns use. Our heuristics and biases dispose us to believe information when it is
+
 presented in certain ways and wanting to send the proper in-group signals lead people to spread
+
 information even if they don’t necessarily trust it. Media consumption itself is individual, but “invariably,
+
 when we use social media to share news, we become performers,” activating our biases and group
+
 commitments.20 We also tend to remain committed to our prior beliefs long after seeing evidence to the
+
 contrary.21 Confirmation bias, conformity and motivated cognition dispose us to accept some messages
+
 more credulously than others.22 With algorithms distorting the content people see, the perception of
+
 our group can become skewed toward extremes.
 
 People are generally more attracted to news with false information than with true information. In a
+
 2018 study on the spread of news stories on Twitter, the MIT Media Lab found that “falsehood diffused
+
 significantly farther, faster, deeper, and more broadly than the truth in all categories of information.”23
+
 The truth took “about six times as long as falsehood to reach 1,500 people,” and, controlling for relevant
+
 variables, falsehoods were “70% more likely to be retweeted than the truth.”24
 
 Even when controlling for bots, the difference between the spread of true and false tweets persisted.
+
 One explanation offered by the authors of the study was novelty (a difference in the message) – the
+
 content of false tweets was significantly more novel than that of true tweets.25 In fact, the authors found
+
 that disinformation “dominates according to both metrics. It consistently reaches a larger audience, and
+
 it tunnels much deeper into social networks than real news does”.26 IFES’ research has also revealed
+
 gendered dimensions to this finding: false or salacious information about women spreads further, faster
+
 and more intensely than disinformation about men. Advertising incentives and the online market
+
 structure offer another explanation for why false information spreads quickly online. Many social media
+
 and other online platforms have no membership fee and get their revenue from selling ad space and
 
-19
-        See, e.g., Nyhan, Brendan and Jason Reifler, “When Corrections Fail: The persistence of political
-        misperceptions”; and Wood, Thomas and Ethan Porter, “The Elusive Backfire Effect: Mass Attitudes’
-        Steadfast Factual Adherence.”
+19 See, e.g., Nyhan, Brendan and Jason Reifler, “When Corrections Fail: The persistence of political
+misperceptions”; and Wood, Thomas and Ethan Porter, “The Elusive Backfire Effect: Mass Attitudes’
+Steadfast Factual Adherence.”
+| Wardle and Derakhshan, | Information Disorder: Toward an interdisciplinary framework for research and |
+| --- | --- |
+| policy making, |  |
 20
-        Wardle and Derakhshan, Information Disorder: Toward an interdisciplinary framework for research and
-        policy making, 43.
-21
-        See, e.g., the following blog entries by Dan Kahan: “Weekend update: You’d have to be science illiterate
-        to think ‘belief in evolution’ measures scientific literacy”; and “What sorts of inferences can/can’t be
-        drawn from the ‘Republican shift’ (now that we have enough information to answer the question)?”
-22
-        See, e.g., Wardle and Derakhshan, Information Disorder: Toward an interdisciplinary framework for
-        research and policy making, 44; and Palmertz, “Theoretical foundations of influence operations: a review
-        of relevant psychological research,” 12-16.
-23
-        Vosoughi et al., “The spread of true and false news online.”
-24
-        Ibid, 1148-49.
-25
-        Ibid, 1150.
-26
-        “The Grim Conclusions of the Largest-Ever Study of Fake News” (2018), The Atlantic,
-        https://www.theatlantic.com/technology/archive/2018/03/largest-study-ever-fake-news-mit-
-        twitter/555104/
 
-                                                       8
+21 See, e.g., the following blog entries by Dan Kahan: “Weekend update: You’d have to be science illiterate
+to think ‘belief in evolution’ measures scientific literacy”; and “What sorts of inferences can/can’t be
+drawn from the ‘Republican shift’ (now that we have enough information to answer the question)?”
+22 See, e.g., Wardle and Derakhshan, Information Disorder: Toward an interdisciplinary framework for
+research and policy making, 44; and Palmertz, “Theoretical foundations of influence operations: a review
+of relevant psychological research,” 12-16.
+23 Vosoughi et al., “The spread of true and false news online.”
+24 Ibid, 1148-49.
+25 Ibid, 1150.
+26 “The Grim Conclusions of the Largest-Ever Study of Fake News” (2018), The Atlantic,
+https://www.theatlantic.com/technology/archive/2018/03/largest-study-ever-fake-news-mit-
+twitter/555104/
+
+8
 
 [page 12]
 International Foundation for Electoral Systems

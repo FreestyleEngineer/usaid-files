@@ -48,16 +48,11 @@ PROMOTING SOCIAL COHESION AND
   INCLUSION IN SOCIAL MEDIA
 
 [page 5]
-IFES FACEBOOK PARTNERSHIP
-► 6 Months
-► 8 Workshops
-► 150 NGOs in 12 states and a dozen national networks
-► Cross section of targets – women, LGBTIQ, minorities,
-  indigenous (tribal), marginalized castes, people with disabilities,
-  youth, artists, media
-► Facebook Trusted Partner Program
-► Counterspeech Practice & Effectiveness – Collaboration with GW
-► Functioning effectively in closing spaces
+| IFES FACEBOOK PARTNERSHIP 6 Months ► 8 Workshops ► 150 NGOs in 12 states and a dozen national networks ► Cross section of targets – women, LGBTIQ, minorities, ► indigenous (tribal), marginalized castes, people with disabilities, youth, artists, media Facebook Trusted Partner Program ► Counterspeech Practice & Effectiveness – Collaboration with GW ► Functioning effectively in closing spaces ► |  |
+| --- | --- |
+|  | 6 Months ► 8 Workshops ► 150 NGOs in 12 states and a dozen national networks ► Cross section of targets – women, LGBTIQ, minorities, ► indigenous (tribal), marginalized castes, people with disabilities, youth, artists, media Facebook Trusted Partner Program ► Counterspeech Practice & Effectiveness – Collaboration with GW ► Functioning effectively in closing spaces ► |
+
+[Table 1 as CSV](../tables/publication-026-1.csv)
 
 [page 6]
 eh,
@@ -104,15 +99,26 @@ WHAT CAN EMBS & ELECTORAL STAKEHOLDERS DO TO
 ► Develop media literacy and critical thinking skills
 
 [page 9]
-WHAT CAN EMBS & ELECTORAL STAKEHOLDERS DO TO
-    COUNTER HATE SPEECH?
+| W EMB & E S HAT CAN S LECTORAL TAKEHOLDERS DO TO C H S ? |  |
+| --- | --- |
+|  | C H S ? |
 
-► Adjudicate effectively and responsibly
-► Train electoral stakeholders
-► Raise awareness and educate voters
-► Advocate for a better legal framework to combat
-  hate speech
-► Develop partnerships with social media platforms
+Adjudicate effectively and responsibly
+►
+
+Train electoral stakeholders
+►
+
+Raise awareness and educate voters
+►
+
+Advocate for a better legal framework to combat
+►
+
+hate speech
+
+Develop partnerships with social media platforms
+►
 
 [page 10]
 ES ROY
@@ -225,30 +231,19 @@ inter-group relations. “Berita hoax” refers to
 disinformation.
 
 [page 17]
-STRATEGY OF ILLIBERAL POLITICAL LEADERS
+| STRATEGY OF ILLIBERAL POLITICAL LEADERS Rather than shutting down dissenting voices ► harness the democratizing power of social media —jamming signals, sowing confusion. No longer need to silence the dissident shouting ► in the streets; use a “megaphone” to drown dissent out. “Censorship through noise” ► “The 2020 Disinformation War.” MCKAY COPPINS staff writer at The Atlantic and author of The Wilderness, a book about the battle over the future of the Republican Party. |  |  |
+| --- | --- | --- |
+|  | Rather than shutting down dissenting voices ► harness the democratizing power of social media —jamming signals, sowing confusion. No longer need to silence the dissident shouting ► in the streets; use a “megaphone” to drown dissent out. “Censorship through noise” ► |  |
+|  |  | The Wilderness, a book about the battle over the future of the Republican Party. |
 
- ► Rather than shutting down dissenting voices
-   harness the democratizing power of social media
-   —jamming signals, sowing confusion.
- ► No longer need to silence the dissident shouting
-   in the streets; use a “megaphone” to drown
-   dissent out.
- ► “Censorship through noise”
-     “The 2020 Disinformation War.” MCKAY COPPINS staff writer at The Atlantic and author of
-               The Wilderness, a book about the battle over the future of the Republican Party.
+[Table 3 as CSV](../tables/publication-026-3.csv)
 
 [page 18]
-INDONESIA – A SUCCESSFUL EXAMPLE
-Experts worried about domestic [US] disinformation are looking
-to other countries for lessons. The most successful recent
-example may be Indonesia, which cracked down on the problem
-after a wave of viral lies and conspiracy theories pushed by
-hardline Islamists led to the defeat of a popular Christian Chinese
-candidate for governor in 2016. To prevent a similar disruption in
-last year’s presidential election, a coalition of journalists from
-more than two dozen top Indonesian news outlets worked
-together to identify and debunk hoaxes before they gained
-traction online.
+| I – A S E NDONESIA UCCESSFUL XAMPLE Experts worried about domestic [US] disinformation are looking to other countries for lessons. The most successful recent example may be Indonesia, which cracked down on the problem after a wave of viral lies and conspiracy theories pushed by hardline Islamists led to the defeat of a popular Christian Chinese candidate for governor in 2016. To prevent a similar disruption in last year’s presidential election, a coalition of journalists from more than two dozen top Indonesian news outlets worked together to identify and debunk hoaxes before they gained traction online. |  |
+| --- | --- |
+|  | Experts worried about domestic [US] disinformation are looking to other countries for lessons. The most successful recent example may be Indonesia, which cracked down on the problem after a wave of viral lies and conspiracy theories pushed by hardline Islamists led to the defeat of a popular Christian Chinese candidate for governor in 2016. To prevent a similar disruption in last year’s presidential election, a coalition of journalists from more than two dozen top Indonesian news outlets worked together to identify and debunk hoaxes before they gained traction online. |
+
+[Table 4 as CSV](../tables/publication-026-4.csv)
 
 [page 19]
 Hoaxes KOMPAS
@@ -270,46 +265,19 @@ Format of Hoaxes Most Often Received
 KOMPASME atau rvetRast meester entre ONO
 
 [page 20]
-KEY ACTORS
-► Komisi Pemilihan Umum (KPU)
+| K EY ACTORS Komisi Pemilihan Umum (KPU) ► Bawaslu ► Civil society organizations, like the Indonesian Anti-Hoax ► Community (MAFINDO), Observation Organizations, Perludem, Religious Groups Journalist/media outlets ► Government ministries ► Social Media Platforms ► |  |
+| --- | --- |
+|  | Komisi Pemilihan Umum (KPU) ► Bawaslu ► Civil society organizations, like the Indonesian Anti-Hoax ► Community (MAFINDO), Observation Organizations, Perludem, Religious Groups Journalist/media outlets ► Government ministries ► Social Media Platforms ► |
 
-► Bawaslu
-
-► Civil society organizations, like the Indonesian Anti-Hoax
-  Community (MAFINDO), Observation Organizations, Perludem,
-  Religious Groups
-► Journalist/media outlets
-
-► Government ministries
-
-► Social Media Platforms
+[Table 5 as CSV](../tables/publication-026-5.csv)
 
 [page 21]
-INDONESIAN INSTITUTIONS WITH A HATE SPEECH MANDATE
-Can conduct oversight and
-report election-relevant                         GAKKUMUNDU
-                                                 Center of              Acts as regional legal
-concerns to institutions with
-                                    BAWASLU      Integrated Law         authority umbrella to
-actionable authority
-                                                 Enforcement            delegate criminal
-(recommendations are
-                                                                        charges to prosecuting
-non-binding)                      KPU                   Fast-Track
-                                                                        bodies (election- and
-                                                        Reporting
-                                                        Bawaslu, KPU,
-                                                                        non-election related).
-Can take action against
-election-related hate speech,                           Kominfo MOU
-incitement or hoaxes by                                                 Can report posts
-political parties                       Kominfo DPN                     directly to platforms
-                                                National Press
-                                                                        with Kominfo
-                                                Council
-                                                                        pre-approval
-       Can order the removal of                         Can suspend journalists or request
-       posts on social media                            clarification; banning is rare
+| I I H S M NDONESIAN NSTITUTIONS WITH A ATE PEECH ANDATE Can conduct oversight and report election-relevant GAKKUMUNDU Acts as regional legal concerns to institutions with Center of authority umbrella to Integrated Law actionable authority BAWASLU Enforcement delegate criminal (recommendations are charges to prosecuting non-binding) KPU Fast-Track bodies (election- and Reporting non-election related). Can take action against Bawaslu, KPU, Kominfo MOU election-related hate speech, incitement or hoaxes by Can report posts DPN Kominfo political parties directly to platforms National Press with Kominfo Council pre-approval Can order the removal of Can suspend journalists or request posts on social media clarification; banning is rare |  |  |
+| --- | --- | --- |
+|  |  | Acts as regional legal authority umbrella to delegate criminal charges to prosecuting bodies (election- and non-election related). |
+|  | cha Fast-Track bod Reporting non Bawaslu, KPU, Kominfo MOU | cha bod non |
+
+[Table 6 as CSV](../tables/publication-026-6.csv)
 
 [page 22]
 ✔ KPU LAUNCHES
@@ -351,17 +319,11 @@ CSO-LED TRAINING OF TRAINERS ON COUNTERING
 ELECTION-RELATED INCITEMENT
 
 [page 27]
-EMBS & CSOS CREATE PSAS
-                                                   PSAs highlight positive
-                                                   stories and messages to
-                                                   deliver unique calls to
-                                                   action to counter incitement
-                                                   of violence, hate speech and
-                                                   hoaxes, and promote media
-                                                   literacy and inclusive
-                                                   participation.
+| EMB & CSO CREATE PSA S S S PSAs highlight positive stories and messages to deliver unique calls to action to counter incitement of violence, hate speech and hoaxes, and promote media literacy and inclusive participation. IFES hosts co-creation workshops for PSA development |  |
+| --- | --- |
+|  | PSAs highlight positive stories and messages to deliver unique calls to action to counter incitement of violence, hate speech and hoaxes, and promote media literacy and inclusive participation. |
 
-IFES hosts co-creation workshops for PSA development
+[Table 7 as CSV](../tables/publication-026-7.csv)
 
 [page 28]
 COUNTERING HATE SPEECH AND DISINFORMATION: PSAS
@@ -380,28 +342,18 @@ SOCIAL MEDIA PLATFORMS
   (256) per group
 
 [page 30]
-IMPACT 2018
-Institute for Policy Analysis of Conflict (IPAC) in its 2018 “Update
-on Local Election Result in West Kalimantan and Papua” report.
-   “If the predicted violence did not materialize in West
-   Kalimantan, one reason may have been the work of a Hoax
-   Crisis Center led by NGOs and journalists committed to
-   investigating, clarifying and where necessary rebutting
-   provocative messages circulating online or on mobile phone
-   texts. Tensions were also defused by the loser’s gracious
-   acceptance of the results.”
+| I 2018 MPACT Institute for Policy Analysis of Conflict (IPAC) in its 2018 “Update on Local Election Result in West Kalimantan and Papua” report. “If the predicted violence did not materialize in West Kalimantan, one reason may have been the work of a Hoax Crisis Center led by NGOs and journalists committed to investigating, clarifying and where necessary rebutting provocative messages circulating online or on mobile phone texts. Tensions were also defused by the loser’s gracious acceptance of the results.” |  |
+| --- | --- |
+|  | Institute for Policy Analysis of Conflict (IPAC) in its 2018 “Update on Local Election Result in West Kalimantan and Papua” report. “If the predicted violence did not materialize in West Kalimantan, one reason may have been the work of a Hoax Crisis Center led by NGOs and journalists committed to investigating, clarifying and where necessary rebutting provocative messages circulating online or on mobile phone texts. Tensions were also defused by the loser’s gracious acceptance of the results.” |
+
+[Table 8 as CSV](../tables/publication-026-8.csv)
 
 [page 31]
-KEY ELEMENTS OF THE INTERVENTION
-► Collaboration between election authorities, government
-  entities, and civil society;
-► Collaboration between civil society with different but related
-  areas of focus and expertise;
-► Involvement of religious and community leaders;
-► Public service announcements and targeted local voter
-  education efforts including digital literacy;
-► Fact-checking and countering misinformation and
-  disinformation.
+| K E I EY LEMENTS OF THE NTERVENTION Collaboration between election authorities, government ► entities, and civil society; Collaboration between civil society with different but related ► areas of focus and expertise; Involvement of religious and community leaders; ► Public service announcements and targeted local voter ► education efforts including digital literacy; Fact-checking and countering misinformation and ► disinformation. |  |
+| --- | --- |
+|  | Collaboration between election authorities, government ► entities, and civil society; Collaboration between civil society with different but related ► areas of focus and expertise; Involvement of religious and community leaders; ► Public service announcements and targeted local voter ► education efforts including digital literacy; Fact-checking and countering misinformation and ► disinformation. |
+
+[Table 9 as CSV](../tables/publication-026-9.csv)
 
 [page 32]
 STRATEGIES FOR
@@ -411,76 +363,45 @@ STRATEGIES FOR
     RESEARCH FINDINGS
 
 [page 33]
-RESEARCH FINDINGS ON COUNTERSPEECH
- Who is producing hate speech? Who are the different audiences?
- What are the ways in which they are impacted both by hate speech
- and counterspeech?
-1. You are more likely to impact the views of those who are
-    vulnerable to joining hate groups than those who are already
-    members with more deeply entrenched views. So speak to the
-    broader audience viewing the discussion.
-2. Confronting hateful speakers usually does not change their
-    behaviour, but it can draw other counterspeakers and change the
-    overall discussion norm.
-3. Photos and videos are shared more and reach more people
-    beyond own network so should be used as a higher proportion of
-    total output. Images are often more persuasive than text alone e.g.
-    memes, graphics, photos, animated gifs and videos.
+| R F C ESEARCH INDINGS ON OUNTERSPEECH Who is producing hate speech? Who are the different audiences? What are the ways in which they are impacted both by hate speech and counterspeech? 1. You are more likely to impact the views of those who are vulnerable to joining hate groups than those who are already members with more deeply entrenched views. So speak to the broader audience viewing the discussion. 2. Confronting hateful speakers usually does not change their behaviour, but it can draw other counterspeakers and change the overall discussion norm. 3. Photos and videos are shared more and reach more people beyond own network so should be used as a higher proportion of total output. Images are often more persuasive than text alone e.g. memes, graphics, photos, animated gifs and videos. |  |
+| --- | --- |
+|  | Who is producing hate speech? Who are the different audiences? What are the ways in which they are impacted both by hate speech and counterspeech? 1. You are more likely to impact the views of those who are vulnerable to joining hate groups than those who are already members with more deeply entrenched views. So speak to the broader audience viewing the discussion. 2. Confronting hateful speakers usually does not change their behaviour, but it can draw other counterspeakers and change the overall discussion norm. 3. Photos and videos are shared more and reach more people beyond own network so should be used as a higher proportion of total output. Images are often more persuasive than text alone e.g. memes, graphics, photos, animated gifs and videos. |
+
+[Table 10 as CSV](../tables/publication-026-10.csv)
 
 [page 34]
-RESEARCH FINDINGS ON COUNTERSPEECH
-4.   For comments on hate speech posts, engage in more ‘constructive’
-     counter-speech and specific policy issues is more effective than
-     disparaging comments (e.g. name calling).
-5.   Tone of engagement important. Casual and sentimental tone or
-     offers of assistance or personal stories are more likely to get
-     engagement with extremists that antagonistic messages and those
-     that called attention to negative consequences of hateful speech.
-6.   People follow online norms or what they see when they enter an
-     online space. This can be called contagion or herding theory. If
-     there is civility, participants are more civil. If there is incivility, then
-     participants follow. Counterspeakers, therefore, may want to enter
-     online spaces in groups to have more impact.
+| R F C ESEARCH INDINGS ON OUNTERSPEECH 4. For comments on hate speech posts, engage in more ‘constructive’ counter-speech and specific policy issues is more effective than disparaging comments (e.g. name calling). 5. Tone of engagement important. Casual and sentimental tone or offers of assistance or personal stories are more likely to get engagement with extremists that antagonistic messages and those that called attention to negative consequences of hateful speech. 6. People follow online norms or what they see when they enter an online space. This can be called contagion or herding theory. If there is civility, participants are more civil. If there is incivility, then participants follow. Counterspeakers, therefore, may want to enter online spaces in groups to have more impact. |  |  |  | ’ |
+| --- | --- | --- | --- | --- |
+|  | 4. For comments on hate speech posts, engage in more ‘constructive’ counter-speech and specific policy issues is more effective than disparaging comments (e.g. name calling). 5. Tone of engagement important. Casual and sentimental tone or offers of assistance or personal stories are more likely to get engagement with extremists that antagonistic messages and those that called attention to negative consequences of hateful speech. 6. People follow online norms or what they see when they enter an online space. This can be called contagion or herding theory. If there is civility, participants are more civil. If there is incivility, then participants follow. Counterspeakers, therefore, may want to enter online spaces in groups to have more impact. |  |  |  |
+|  |  |  | engage in more ‘constructive | ’ |
+|  |  | counter-speech and specific policy issues |  |  |
+
+[Table 11 as CSV](../tables/publication-026-11.csv)
 
 [page 35]
-RESEARCH FINDINGS
-7.   Source credibility: The person delivering the counterspeech
-     must be credible to the audience.). Recruit people who are
-     influential to those whose views they are trying to change or
-     reference them (e.g. quote from prominent figures who are
-     credible to those they want to influence). But its not always a
-     prominent person. Authentic peers.
-8.   More Effective: Warnings about consequences, labeling the act
-     clearly, empathy and affiliation and humor.
-   Less Effective: Hostile and aggressive tone/insults, fact
-checking, harassment and silencing.
+| R F ESEARCH INDINGS Source credibility: The person delivering the counterspeech 7. must be credible to the audience.). Recruit people who are influential to those whose views they are trying to change or reference them (e.g. quote from prominent figures who are credible to those they want to influence). But its not always a prominent person. Authentic peers. More Effective: Warnings about consequences, labeling the act 8. clearly, empathy and affiliation and humor. Less Effective: Hostile and aggressive tone/insults, fact checking, harassment and silencing. |  |
+| --- | --- |
+|  | Source credibility: The person delivering the counterspeech 7. must be credible to the audience.). Recruit people who are influential to those whose views they are trying to change or reference them (e.g. quote from prominent figures who are credible to those they want to influence). But its not always a prominent person. Authentic peers. More Effective: Warnings about consequences, labeling the act 8. clearly, empathy and affiliation and humor. Less Effective: Hostile and aggressive tone/insults, fact checking, harassment and silencing. |
+
+[Table 12 as CSV](../tables/publication-026-12.csv)
 
 [page 36]
-SOME ADDITIONAL CONCEPTS & INSIGHTS
-Beware of Confirmation bias & Motivated reasoning
-Providing alternate explanations but not invalidating
-grievance
-Don’t repeat a false claim while countering it
-Combine empathy with humanization
+| S C & I OME ADDITIONAL ONCEPTS NSIGHTS Beware of Confirmation bias & Motivated reasoning Providing alternate explanations but not invalidating grievance Don’t repeat a false claim while countering it Combine empathy with humanization |  |
+| --- | --- |
+|  | Beware of Confirmation bias & Motivated reasoning Providing alternate explanations but not invalidating grievance Don’t repeat a false claim while countering it Combine empathy with humanization |
+
+[Table 13 as CSV](../tables/publication-026-13.csv)
 
 [page 37]
-PEACE & CONFLICT RESOLUTION INSIGHTS
-► Peace is not the absence of tension but the presence of justice.
-► Peacemaking is not passive. It is the act of interrupting injustice
-  without mirroring it.
-► Hate cannot drive out hate. Only love can. A thought of hatred
-  must be destroyed by a more powerful thought of Love.
-► Society is like the human body – multiple cells, infinitely diverse
-  but they cooperate and not compete. Unity in diversity is the
-  operative principle.
+| P & C R I EACE ONFLICT ESOLUTION NSIGHTS Peace is not the absence of tension but the presence of justice. ► Peacemaking is not passive. It is the act of interrupting injustice ► without mirroring it. Hate cannot drive out hate. Only love can. A thought of hatred ► must be destroyed by a more powerful thought of Love. Society is like the human body – multiple cells, infinitely diverse ► but they cooperate and not compete. Unity in diversity is the operative principle. |  |
+| --- | --- |
+|  | Peace is not the absence of tension but the presence of justice. ► Peacemaking is not passive. It is the act of interrupting injustice ► without mirroring it. Hate cannot drive out hate. Only love can. A thought of hatred ► must be destroyed by a more powerful thought of Love. Society is like the human body – multiple cells, infinitely diverse ► but they cooperate and not compete. Unity in diversity is the operative principle. |
+
+[Table 14 as CSV](../tables/publication-026-14.csv)
 
 [page 38]
-IFES GLOBAL TOOLS (PARTIAL LIST)
-► Global Research & White Papers
-► Crisis Simulations e.g. Hate speech and elections piloted
-  with EMB, Media and Police in Sri Lanka, Fiji, Seoul/AWEB
-  Washington, DC
-► Multi-stakeholder consultative working groups
-► Research on disinformation – tools employed and
-  strategies used by EMBs to counter disinfo
-► Digital Literacy Curricula
+| IFES G T ( ) LOBAL OOLS PARTIAL LIST Global Research & White Papers ► Crisis Simulations e.g. Hate speech and elections piloted ► with EMB, Media and Police in Sri Lanka, Fiji, Seoul/AWEB Washington, DC Multi-stakeholder consultative working groups ► Research on disinformation – tools employed and ► strategies used by EMBs to counter disinfo Digital Literacy Curricula ► |  |
+| --- | --- |
+|  | Global Research & White Papers ► Crisis Simulations e.g. Hate speech and elections piloted ► with EMB, Media and Police in Sri Lanka, Fiji, Seoul/AWEB Washington, DC Multi-stakeholder consultative working groups ► Research on disinformation – tools employed and ► strategies used by EMBs to counter disinfo Digital Literacy Curricula ► |
+
+[Table 15 as CSV](../tables/publication-026-15.csv)

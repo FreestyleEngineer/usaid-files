@@ -106,50 +106,43 @@ partnerships to strengthen information sharing and donor coordination to address
                                                                               [April 10, 2024] 3
 
 [page 4]
-manipulation1 in global development contexts; reducing the physical and digital security risks to
-USAID Missions, programs, partners, and beneficiaries; and prioritizing strategic
-communications about USAID programming, so that greater numbers of people in the countries
-where we operate are aware of facts, outcomes, and impact related to our work.
+manipulation1inglobaldevelopmentcontexts;reducingthephysicalanddigitalsecurityrisksto
 
-While many definitions exist in describing IIR work, USAID uses the following definitions
-consistent with the broader U.S. government set of definitions and taxonomy.
+USAIDMissions,programs,partners,andbeneficiaries;andprioritizingstrategic
 
-                                           Definitions
+communicationsaboutUSAIDprogramming,sothatgreaternumbersofpeopleinthecountries
 
-    Foreign malign influence                     “Subversive, undeclared (including covert and
-                                                 clandestine), coercive or criminal activities by
-                                                 foreign governments, non-state actors, or
-                                                 their proxies to affect another nation’s
-                                                 popular or political attitudes, perceptions, or
-                                                 behaviors to advance their interests.”
-                                                 (Intelligence Community Lexicon for Foreign
-                                                 Malign Influence)2
+whereweoperateareawareoffacts,outcomes,andimpactrelatedto ourwork.
 
-    Information integrity                        “The accuracy, consistency, and reliability of
-                                                 information.” (Information Integrity on Digital
-                                                 Platforms, United Nations)
+WhilemanydefinitionsexistindescribingIIRwork,USAIDusesthefollowingdefinitions
 
-    Information manipulation                     “A set of tactics that alter, modify, or
-                                                 mischaracterize data to shape public opinion,
-                                                 undermine trust in the authenticity of
-                                                 information, or disrupt democratic decision
-                                                 making.” (Intelligence Community Lexicon for
-                                                 Foreign Malign Influence)3
+consistentwiththebroaderU.S.governmentsetofdefinitionsandtaxonomy.
 
-1
-  If a program is specifically designed to address information manipulation, any related program
-documents must specify that the program is countering information manipulation by foreign
-state and non-state actors abroad; simply noting that the program is generally countering
-information manipulation is insufficient.
-2
-  These definitions are consistent with the White House National Security Council’s set of
-definitions for the U.S. government interagency.
-3
-  The U.S. government prefers the use of “information manipulation” over terms such as
-“disinformation” or “misinformation.” Information manipulation broadly encapsulates these
-other terms.
+| Definitions |  |
+| --- | --- |
+| Foreignmaligninfluence | “Subversive,undeclared(includingcovertand clandestine),coerciveorcriminalactivitiesby foreigngovernments,non-stateactors,or theirproxiestoaffectanothernation’s popularorpoliticalattitudes,perceptions,or behaviorstoadvancetheirinterests.” (IntelligenceCommunityLexiconforForeign MalignInfluence)2 |
+| Informationintegrity | “Theaccuracy,consistency,andreliabilityof information.”(InformationIntegrityonDigital Platforms,UnitedNations) |
+| Informationmanipulation | “Asetoftacticsthatalter,modify,or mischaracterizedatatoshapepublicopinion, underminetrustintheauthenticityof information,ordisruptdemocraticdecision making.”(IntelligenceCommunityLexiconfor ForeignMalignInfluence)3 |
 
-                                                                                [April 10, 2024] 4
+[Table 1 as CSV](../tables/batch-2-030-1.csv)
+
+1Ifaprogramisspecificallydesignedtoaddressinformationmanipulation,anyrelatedprogram
+
+documentsmustspecifythattheprogramiscounteringinformationmanipulationbyforeign
+
+stateandnon-stateactorsabroad;simplynotingthattheprogramisgenerallycountering
+
+informationmanipulationisinsufficient.
+2ThesedefinitionsareconsistentwiththeWhiteHouseNationalSecurityCouncil’ssetof
+
+definitionsfortheU.S.governmentinteragency.
+3 TheU.S.governmentpreferstheuseof“informationmanipulation”overtermssuchas
+
+“disinformation”or“misinformation.”Informationmanipulationbroadlyencapsulatesthese
+
+otherterms.
+
+[April10,2024]4
 
 [page 5]
 Information resilience                           “The ability [of a community] to respond with

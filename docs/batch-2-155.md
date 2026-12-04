@@ -158,18 +158,30 @@ Questions:
        challenges.
 
 [page 5]
-●​        In addition to the Bot net example, other examples of information manipulation
-      can be a problem for USAID programing.
-   ●​ Chris: USAID, partnering with civil society, students and other organizations, amplifies
-      our ability to find these kind of manipulations.
-   ●​ Vera: These partnerships are our competitive advantage. Kenya, food security example.
-      In Georgia, information manipulation campaign. Use of AI to translate and reach more
-      people.
-   ●​ Mark: Info manipulation has an effect on physical security of our implementation.
-      Solomon Islands example.
-   ●​        What does this all add up to? Reputational assault against USAID prevents uptake
-      of USAID programs. Makes interventions less effective and leads to ineffectiveness of
-      aid. Use of digital platforms, create or disseminate programs for USAID.
+● In addition to the Bot net example, other examples of information manipulation
 
-Due outs:
-     ●​ Continued document production in response to Chairman’s letter.
+can be a problem for USAID programing.
+
+● Chris: USAID, partnering with civil society, students and other organizations, amplifies
+
+our ability to find these kind of manipulations.
+
+● Vera: These partnerships are our competitive advantage. Kenya, food security example.
+
+In Georgia, information manipulation campaign. Use of AI to translate and reach more
+
+people.
+
+● Mark: Info manipulation has an effect on physical security of our implementation.
+
+Solomon Islands example.
+
+● What does this all add up to? Reputational assault against USAID prevents uptake
+
+of USAID programs. Makes interventions less effective and leads to ineffectiveness of
+
+aid. Use of digital platforms, create or disseminate programs for USAID.
+
+| Due outs: |  |
+| --- | --- |
+|  | ● Continued document production in response to Chairman’s letter. |

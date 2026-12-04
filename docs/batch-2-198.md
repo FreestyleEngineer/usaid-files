@@ -52,31 +52,39 @@ Key Research/Co-creation findings:
 
 [page 2]
 ● (E.g., Paid ads on instagram and Facebook targeting youth in the
-     capital region)
+
+capital region)
 
 Exemplary Campaign visuals/assets:
 
 Evaluation methods:
 
-   ● Key results/findings/observations:
-   ● Reflections for future iteration of this campaign in your country:
+● Key results/findings/observations:
+
+● Reflections for future iteration of this campaign in your country:
 
 Obstacles:
 
 *Next steps:
-  ● (E.g. work with implementing partner to identify up to 10 key
-     influencers to partner with)
+
+● (E.g. work with implementing partner to identify up to 10 key
+
+influencers to partner with)
 
 *Other Important Updates/Context:
-   ● (E.g., the mission conducts yearly public opinion polls which will
-     serve as a baseline for this campaign)
+
+● (E.g., the mission conducts yearly public opinion polls which will
+
+serve as a baseline for this campaign)
 
 *Campaign Timeline:
-   ● Start date:
-   ● End date:
-   ● External factors: (e.g., public holidays, elections ,etc.)
 
-*Key Activities            *Owner                    *Estimated Delivery
+● Start date:
 
-E.g., Campaign Work        E.g., Partner             E.g., November 6,
-plan                                                 2023
+● End date:
+
+● External factors: (e.g., public holidays, elections ,etc.)
+
+| *Key Activities | *Owner | *Estimated Delivery |
+| --- | --- | --- |
+| E.g., Campaign Work plan | E.g., Partner | E.g., November 6, 2023 |

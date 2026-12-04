@@ -99,30 +99,22 @@ USAID will encourage donor agencies and the private sector to increase and more 
 allocate resources. Across this objective, USAID will help shape donor priorities through policy
 dialogues and by identifying country-level lessons learned.
 
-   ● Harmonize Approaches Across Governments: This activity will rally like-minded
-     governments and philanthropies to invest and fund activities to strengthen information
-     integrity and resilience, most notably in the Global South. USAID will seek to boost
-     donor coordination efforts at the OECD (through, for example, the Development
-     Assistance Committee, the Mis-Dis Hub, and/or Govnet) by establishing a platform for
-     donor coordination on information integrity and resilience, as described in the following
-     paragraph below. In addition, it will strengthen coordination within other multilateral
-     bodies that the U.S. participates in with donors, including the European Union and G7
-     countries.
-   ● Ensure that the Cohort on Information Integrity Endures Post S4D2: In addition to
-     OECD DAC and the Hub, USAID will also seek to institutionalize the Summit for
-     Democracy Cohort on Information Integrity in order to establish a permanent platform
-     for coordination to address MDM. The body could be housed under a multilateral or
-     foundation entity and would provide a permanent home for like-minded partners who are
-     already actively addressing these issues–including current cohort members from like-
-     minded governments, civil society and foundations. Efforts would be made to expand
-     existing membership and to elevate the critical need for greater private sector
-     engagement. The Cohort would provide an important platform for members to identify
-     the most urgent information integrity issues, establish an order of priority for addressing
-     those issues, and promote greater investment of resources to tackle these priorities.
+● Harmonize Approaches Across Governments: This activity will rally like-minded
+governments and philanthropies to invest and fund activities to strengthen information
+integrity and resilience, most notably in the Global South. USAID will seek to boost
+donor coordination efforts at the OECD (through, for example, the Development
+Assistance Committee, the Mis-Dis Hub, and/or Govnet) by establishing a platform for
+donor coordination on information integrity and resilience, as described in the following
+paragraph below. In addition, it will strengthen coordination within other multilateral
+bodies that the U.S. participates in with donors, including the European Union and G7
+countries.
+| ● Ensure that the Cohort on Information Integrity Endures Post S4D2: In addition to OECD DAC and the Hub, USAID will also seek to institutionalize the Summit for Democracy Cohort on Information Integrity in order to establish a permanent platform for coordination to address MDM. The body could be housed under a multilateral or foundation entity and would provide a permanent home for like-minded partners who are already actively addressing these issues–including current cohort members from like- minded governments, civil society and foundations. Efforts would be made to expand existing membership and to elevate the critical need for greater private sector engagement. The Cohort would provide an important platform for members to identify the most urgent information integrity issues, establish an order of priority for addressing those issues, and promote greater investment of resources to tackle these priorities. |  |
+| --- | --- |
+| OBJECTIVE 3: | Strengthen USAID's information integrity and resilience programming |
+| through technical assistance, evidence and learning, and multi-stakeholder partnerships at the |  |
+| local level. |  |
 
-OBJECTIVE 3: Strengthen USAID's information integrity and resilience programming
-through technical assistance, evidence and learning, and multi-stakeholder partnerships at the
-local level.
+[Table 1 as CSV](../tables/publication-040-1.csv)
 
 USAID development activities complement Objectives 1 and 2 by incorporating best practices
 into USAID programming. These efforts will focus on providing technical assistance and
@@ -130,70 +122,78 @@ funding to USAID partners on the ground at the regional level, as well as advanc
 and learning in this space.
 
 Key Components May Include:
-   ● Expand Effective Models, Technical Assistance, and Rapid Response Funding:
-     Building on successes and lessons learned from existing programs, USAID will develop a
-     suite of tools and services to support country level programming led by USAID Missions.
-     This component could include:
-         ○ Showcase “Model” Country and Regional Programs: USAID would draw
-             upon existing, successful USAID-supported programs, to identify and share
-             lessons learned and emerging practices with other USAID Missions, donors, or
-             civil society groups. USAID regional platforms could coordinate study tours and
-             regional exchanges to disseminate research as well as programmatic lessons
-             learned, provide technical assistance to bilateral missions, and foster private
 
-                                                                                                   3
+● Expand Effective Models, Technical Assistance, and Rapid Response Funding:
+Building on successes and lessons learned from existing programs, USAID will develop a
+suite of tools and services to support country level programming led by USAID Missions.
+This component could include:
+| ○ | Showcase “Model” Country and Regional Programs: | USAID would draw |
+| --- | --- | --- |
+|  | upon existing, successful USAID-supported programs, to identify and share |  |
+|  | lessons learned and emerging practices with other USAID Missions, donors, or |  |
+|  | civil society groups. USAID regional platforms could coordinate study tours and |  |
+|  | regional exchanges to disseminate research as well as programmatic lessons |  |
+|  | learned, provide technical assistance to bilateral missions, and foster private |  |
+
+3
 
 [page 4]
 Sensitive But Unclassified / DRAFT/Pre-Decisional
 
-          sector partnerships with regional and multinational private sector entities. They
-          could also provide opportunities for private - public-civic partnerships at the
-          country level, to include partnering with local private sector entities to bring best
-          in class solutions to address information integrity and resilience. These include:
-          digital platforms, as appropriate, emerging technology solutions, advertising, and
-          strategic communications capabilities.
-      ○ Expand Technical Assistance: USAID would expand technical assistance to
-          USAID Missions for design support or amendments to existing programming.
-          This would include support for comprehensive planning and design such as:
-          conducting local assessments and political economy analyses, drafting
-          contextually based program design and procurement documents, supporting
-          technical evaluations of programs, development monitoring and evaluation
-          baselines and ongoing tracking, feedback support for adaptation, and work
-          planning.
-      ○ Provide advanced support for Localization, Adaptation and Scaling: USAID
-          would assist staff or local partners to co-create local adaptation of model
-          programs, and source the appropriate technical assistance needed for the
-          adaptation or new programming. Rapid Response support through this initiative
-          could fund small, innovative pilots to kick-start programs to address information
-          integrity and resilience for priority missions, and local civil society and private
-          sector partners.
-● Strengthen Evidence and Learning: While USAID and partners have sourced key
-  lessons learned, it is important to improve evidence-based understanding of how MDM
-  affects and undermines USAID’s democracy and human rights efforts, as well as the
-  efforts of other development sectors. Given the current disconnect between research and
-  practice, these activities will build consensus around a learning agenda, indicators of
-  measurement, and theories of change. USAID will build upon its global experience in
-  programming in the information integrity and resilience space to generate applied
-  learning products for dissemination among the development community. The following
-  resources and tools will be developed within USAID and can be shared with the OECD
-  Mis/Dis Resource Hub, G7 RRM, and the TTC for broader uptake and coordination.
-  This component will produce:
-      ○ MDM Research Best Practices Guidebook: Building from the 2021 USAID
-          Disinformation/Misinformation primer and the assessment of current
-          programming, this guidebook will recommend a detailed set of approaches,
-          including analytic frameworks for data collection and aggregate information
-          integrity and resilience performance indicators. The guidebook will address a
-          range of operating contexts and program characteristics that will assist policy and
-          programming specialists in adapting methods in new contexts.
-      ○ MDM Learning Event Series: Created for the broad community of
-          policymakers, donors, practitioners, experts, and academics to inform
-          programmatic effectiveness.
-      ○ Learning Tools: To address the dynamic growth of knowledge about
-          mis/disinformation, we will continuously produce a range of accessible digital
-          content such as an update of the 2021 USAID Disinformation Primer, e-learning
-          modules, podcasts and briefs, offering continuing education and professional
+|  | sector partnerships with regional and multinational private sector entities. They |  |  |
+| --- | --- | --- | --- |
+|  | could also provide opportunities for private - public-civic partnerships at the |  |  |
+|  | country level, to include partnering with local private sector entities to bring best |  |  |
+|  | in class solutions to address information integrity and resilience. These |  | include: |
+|  | digital platforms, as appropriate, emerging technology solutions, advertising, and |  |  |
+|  | strategic communications capabilities. |  |  |
+| ○ | Expand Technical Assistance: | USAID would |  |
 
-                                                                                              4
+USAID Missions for design support or amendments to existing programming.
+This would include support for comprehensive planning and design such as:
+conducting local assessments and political economy analyses, drafting
+contextually based program design and procurement documents, supporting
+technical evaluations of programs, development monitoring and evaluation
+baselines and ongoing tracking, feedback support for adaptation, and work
+planning.
+| ○ | Provide advanced support for Localization, Adaptation and Scaling: |  |  |  | USAID |
+| --- | --- | --- | --- | --- | --- |
+|  | would assist staff or local partners to co-create |  | local | adaptation of model |  |
+|  | programs, and source the appropriate technical assistance needed for the |  |  |  |  |
+|  | adaptation or new programming. | Rapid Response support through this initiative |  |  |  |
+|  | could fund small, innovative pilots to kick-start programs to address information |  |  |  |  |
+|  | integrity and resilience for priority missions, and local civil society and private |  |  |  |  |
+|  | sector partners. |  |  |  |  |
+
+[Table 4 as CSV](../tables/publication-040-4.csv)
+
+● Strengthen Evidence and Learning: While USAID and partners have sourced key
+lessons learned, it is important to improve evidence-based understanding of how MDM
+affects and undermines USAID’s democracy and human rights efforts, as well as the
+efforts of other development sectors. Given the current disconnect between research and
+practice, these activities will build consensus around a learning agenda, indicators of
+measurement, and theories of change. USAID will build upon its global experience in
+programming in the information integrity and resilience space to generate applied
+learning products for dissemination among the development community. The following
+resources and tools will be developed within USAID and can be shared with the OECD
+Mis/Dis Resource Hub, G7 RRM, and the TTC for broader uptake and coordination.
+This component will produce:
+○ MDM Research Best Practices Guidebook: Building from the 2021 USAID
+Disinformation/Misinformation primer and the assessment of current
+programming, this guidebook will recommend a detailed set of approaches,
+including analytic frameworks for data collection and aggregate information
+integrity and resilience performance indicators. The guidebook will address a
+range of operating contexts and program characteristics that will assist policy and
+programming specialists in adapting methods in new contexts.
+○ MDM Learning Event Series: Created for the broad community of
+policymakers, donors, practitioners, experts, and academics to inform
+programmatic effectiveness.
+○ Learning Tools: To address the dynamic growth of knowledge about
+mis/disinformation, we will continuously produce a range of accessible digital
+content such as an update of the 2021 USAID Disinformation Primer, e-learning
+modules, podcasts and briefs, offering continuing education and professional
+
+4
 
 [page 5]
 Sensitive But Unclassified / DRAFT/Pre-Decisional
@@ -288,70 +288,71 @@ Sensitive But Unclassified / DRAFT/Pre-Decisional
 [page 7]
 Sensitive But Unclassified / DRAFT/Pre-Decisional
 
-                       innovative approaches to media and digital literacy, strategic
-                       communication campaigns, and emerging technology solutions to address
-                       information integrity and resilience.
-            ○ Provide technical assistance to USAID Missions for design support or
-              amendments to existing programming. This will include conducting local
-              assessments and political economy analysis, drafting program design and
-              procurement documents, supporting technical evaluations of programs,
-              development monitoring and evaluation baselines and ongoing tracking, feedback
-              support for refinement, work planning and other technical assistance as needed.
-              This will reflect adaptation of existing programming or development of new
-              approaches in order to build towards more effective or innovative approaches.
-            ○ Identify priority initiatives eligible for rapid response funds to improve
-              information integrity and resilience at local and regional levels.
+innovative approaches to media and digital literacy, strategic
+communication campaigns, and emerging technology solutions to address
+information integrity and resilience.
+
+○ Provide technical assistance to USAID Missions for design support or
+amendments to existing programming. This will include conducting local
+assessments and political economy analysis, drafting program design and
+procurement documents, supporting technical evaluations of programs,
+development monitoring and evaluation baselines and ongoing tracking, feedback
+support for refinement, work planning and other technical assistance as needed.
+This will reflect adaptation of existing programming or development of new
+approaches in order to build towards more effective or innovative approaches.
+
+○ Identify priority initiatives eligible for rapid response funds to improve
+information integrity and resilience at local and regional levels.
+
 Objective 4: Integrate Diversity, Equity, Inclusion, and Accessibility (DEIA)
 
-            ○ Information Gathering
-                   ■ Map out key workshops, symposia and learning events around DEIA and
-                     MDM issues
-                 ■ Compile a list of resources and do a literature review on materials useful
-                    for policymakers and advocates around best practices related to public
-                    policies on MDM and DEIA issues
-            ○ Address appropriate responses to these communities
-                   ■ Address how these groups are affected by MDM and explore how to
-                     support their leadership, representation and participation in all aspects of
-                     the information ecosystem, research community, and policy dialogue.
-            ○ Incorporate Feedback Loops
-                   ■ Put together a roster of experts, centers and the wider community of
-                     practice that can feed into the Information Integrity Cohort
-                   ■ Conduct an assessment in the monitoring, evaluation, research and
-                     learning space, together with OEDC-DAC evaluation community around
-                     DEIA and MDM indicators, tools and knowledge management
+○ Information Gathering
+
+■ Map out key workshops, symposia and learning events around DEIA and
+MDM issues
+
+■ Compile a list of resources and do a literature review on materials useful
+for policymakers and advocates around best practices related to public
+policies on MDM and DEIA issues
+○ Address appropriate responses to these communities
+
+■ Address how these groups are affected by MDM and explore how to
+support their leadership, representation and participation in all aspects of
+the information ecosystem, research community, and policy dialogue.
+
+○ Incorporate Feedback Loops
+
+■ Put together a roster of experts, centers and the wider community of
+practice that can feed into the Information Integrity Cohort
+
+■ Conduct an assessment in the monitoring, evaluation, research and
+learning space, together with OEDC-DAC evaluation community around
+DEIA and MDM indicators, tools and knowledge management
 
 Resources
 
-Objective      Program Area                                       Estimated Cost
+| Objective | Program Area | Estimated Cost |
+| --- | --- | --- |
+| Objective 1 | (DOS-led): Strengthen existing multilateral / multi stakeholder engagements globally: Invest | $ 32,000 (30,000 Euros OECD contribution) FY 22 |
 
-Objective 1                                                       $ 32,000 (30,000 Euros
-               (DOS-led): Strengthen existing multilateral /      OECD contribution) FY 22
-               multi stakeholder engagements globally: Invest
-
-                                                                                                    7
+7
 
 [page 8]
 Sensitive But Unclassified / DRAFT/Pre-Decisional
 
-              in OECD Dis/Mis Hub
+|  | in OECD Dis/Mis Hub |  |
+| --- | --- | --- |
+| Objective 2 | (USAID-led): Build on existing and institutionalize donor coordination and collaboration to support information integrity and resilience. | TBD |
+| Objective 3 | (USAID-led): Strengthen USAID's information integrity and resilience programming through technical assistance, evidence and learning, and multi-stakeholder partnerships at the local level. | TBD |
+| Objective 4 | (USAID-led): Integrate DEIA | TBD |
 
-Objective 2   (USAID-led): Build on existing and               TBD
-              institutionalize donor coordination and
-              collaboration to support information integrity
-              and resilience.
-
-Objective 3   (USAID-led): Strengthen USAID's information TBD
-              integrity and resilience programming through
-              technical assistance, evidence and learning, and
-              multi-stakeholder partnerships at the local level.
-
-Objective 4   (USAID-led): Integrate DEIA                      TBD
+[Table 6 as CSV](../tables/publication-040-6.csv)
 
 Deliverable Lead Office: USAID/DDI/DRG
 
 Department/Agency Lead POC: Vera Zakem and Susan Abbott
 
-                                                                     8
+8
 
 [page 9]
 Sensitive But Unclassified / DRAFT/Pre-Decisional
@@ -361,48 +362,52 @@ Resource Hub.” The Mis/Dis Resource Hub is a new platform under the OECD that 
 like-minded governments, including those from the Global South, practitioners, project
 implementers, academics, and private sector actors, the initiative will foster knowledge sharing
 on-the-ground as well as within global forums to build understanding of the most effective
-measures and increase coordination for their implementation to strengthen societies ability to
-address information integrity and resilience. USAID will support State Department colleagues
+| measures and increase coordination for their implementation to strengthen | societies | ability to |
+| --- | --- | --- |
+| address information integrity and resilience. |  |  |
+
 in joining the OECD initiative to expand this platform to focus on the institutional and policy
 solutions, including whole-of-society partnerships, that are required to fight mis- and dis-
 information and strengthen information ecosystems. The “Hub” will engage OECD’s
-membership and multi-disciplinary directorates, committees, and the DAC to create formal and
-enduring channels to engage with civil society and private sector, identify effective approaches,
-priorities, and supporting coordination of implementation. The “Hub” will provide:
-   ● A data hub that includes governance policies and initiatives to address information
-     integrity and resilience. Building on the collective experiences of OECD member
-     countries by serving as an archive for relevant documents and resources, to include
-     governance policies and initiatives aimed at preparing for and responding to the
-     publication and spread of mis- and dis-information, as well as regulatory and policy
-     measures designed to increase transparency and prevention, and reduce the economic and
-     structural drivers behind mis- and dis-information. It will compare state approaches,
-     expand the knowledge of key actors, partnerships, and measures to address
-     disinformation to support reactions to real-time evolutions of emerging threats and
-     prepare for future challenges.
-   ● A convener of government and multi stakeholder dialogue. The “Hub” will convene
-     regular government and multi stakeholder dialogue via the informal OECD Expert Group
-     on Preventing and Combating Mis- and Dis-information, which includes experts and
-     practitioners from across governments and will draw on efforts of other related OECD
-     committees. The Hub will invite relevant experts from the private sector and civil society,
-     including stakeholders from the Global South to participate in the multi stakeholder
-     dialogue.
-   ● An analytical center. Based on the convenings, data collected, and surveys, the “Hub”
-     will develop a Report on Public Governance Responses to strengthen information
-     integrity and resilience to advance policy making and build consensus around effective
-     practices within the context of broader efforts to reinforce democracy. The report will
-     support the design of governance measures to address threats and build more resilient
-     societies; policy measures related to social media platform transparency and prevention
-     measures; and policy measures that reduce economic and structural drivers of the spread
-     of disinformation. It will identify innovative mechanisms for effective co-operation of
-     governments, the media and civil society organizations and inform the understanding of
-     good practices regarding whole-of-government and whole-of- society approaches to
-     tackling disinformation and strengthening media and information ecosystems.
-   ● A forum for engagement with civil society, private sector, and media experts to
-     address policy effectiveness. This will include data collection and analysis to bring
-     greater clarity to the “policy effectiveness” question, and support OECD’s membership in
-     developing approaches to countering disinformation that are informed by the success and
+|  | reate formal and |
+| --- | --- |
+| enduring channels to engage with civil society and private sector, identify effective approaches, |  |
+| priorities, and supporting coordination of implementation. |  |
 
-                                                                                                    9
+● A data hub that includes governance policies and initiatives to address information
+integrity and resilience. Building on the collective experiences of OECD member
+countries by serving as an archive for relevant documents and resources, to include
+governance policies and initiatives aimed at preparing for and responding to the
+publication and spread of mis- and dis-information, as well as regulatory and policy
+measures designed to increase transparency and prevention, and reduce the economic and
+structural drivers behind mis- and dis-information. It will compare state approaches,
+expand the knowledge of key actors, partnerships, and measures to address
+disinformation to support reactions to real-time evolutions of emerging threats and
+prepare for future challenges.
+● A convener of government and multi stakeholder dialogue. The “Hub” will convene
+regular government and multi stakeholder dialogue via the informal OECD Expert Group
+on Preventing and Combating Mis- and Dis-information, which includes experts and
+practitioners from across governments and will draw on efforts of other related OECD
+committees. The Hub will invite relevant experts from the private sector and civil society,
+including stakeholders from the Global South to participate in the multi stakeholder
+dialogue.
+● An analytical center. Based on the convenings, data collected, and surveys, the “Hub”
+will develop a Report on Public Governance Responses to strengthen information
+integrity and resilience to advance policy making and build consensus around effective
+practices within the context of broader efforts to reinforce democracy. The report will
+support the design of governance measures to address threats and build more resilient
+societies; policy measures related to social media platform transparency and prevention
+measures; and policy measures that reduce economic and structural drivers of the spread
+of disinformation. It will identify innovative mechanisms for effective co-operation of
+governments, the media and civil society organizations and inform the understanding of
+good practices regarding whole-of-government and whole-of- society approaches to
+tackling disinformation and strengthening media and information ecosystems.
+● A forum for engagement with civil society, private sector, and media experts to
+address policy effectiveness. This will include data collection and analysis to bring
+greater clarity to the “policy effectiveness” question, and support OECD’s membership in
+developing approaches to countering disinformation that are informed by the success and
+
+9
 
 [page 10]
 Sensitive But Unclassified / DRAFT/Pre-Decisional

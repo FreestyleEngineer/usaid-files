@@ -261,86 +261,125 @@ its partners. The recommendations are described in more detail at the end of the
 [page 10]
 MERL Recommendations
 
-   1. USAID should dedicate more resources to MERL for IRI/MDM programs.
-   2. Programs should consider increased usage of complexity-aware MERL strategies.
-   3. USAID and IPs should track how programs affect women and people from
-       marginalized groups as part of routine project monitoring.
-   4. National opinion surveys are useful for tracking attitudes and behaviors but in most
-       cases should not be used for outcome indicators.
+1. USAID should dedicate more resources to MERL for IRI/MDM programs.
 
-   5. Content reach is not a strong outcome indicator and should be coupled with other
-       means of assessing audience impact, when possible.
-   6. USAID should increase the use of impact evaluation methods for some types of
-       projects.
+2. Programs should consider increased usage of complexity-aware MERL strategies.
+
+3. USAID and IPs should track how programs affect women and people from
+
+marginalized groups as part of routine project monitoring.
+
+4. National opinion surveys are useful for tracking attitudes and behaviors but in most
+
+cases should not be used for outcome indicators.
+
+5. Content reach is not a strong outcome indicator and should be coupled with other
+
+means of assessing audience impact, when possible.
+
+6. USAID should increase the use of impact evaluation methods for some types of
+
+projects.
 
 2. Goals, Research Questions, and Methodology
 
 Goals and Research Questions
 
 The goal of this program review is to examine the portfolio of USAID-funded projects related to
+
 information resilience and integrity. This review does not serve as an evaluation of USAID-
+
 funded projects; rather, it aims to take stock of USAID programming, and examine theories of
+
 change, approaches to cross-cutting issues, monitoring and evaluation strategies, and evidence
+
 of effectiveness. The review is guided by a set of research questions (RQs) initially presented in
+
 the Concept Note and subsequently refined with input from USAID after project launch:
 
-   (RQ1) Theories of Change. How do USAID projects define information resilience and
-   integrity and conceptualize the harms associated with MDM? What types of theories of
-   change (TOC) are being used by projects seeking to prevent or address these harms? Are
-   there ways to improve TOCs for USAID’s activities?
+(RQ1) Theories of Change. How do USAID projects define information resilience and
 
-   (RQ2) Stocktaking of Activities. What approaches are USAID and its implementing
-   partners using to build information resilience and integrity and to counter MDM? How are
-   these related to the theories of change above? What is the appropriate typology for
-   information resilience and integrity projects and adjacent programs? Are there types of
-   activities that are over- or under-represented?
+integrity and conceptualize the harms associated with MDM? What types of theories of
+| change (TOC) are being used by projects | seeking | to prevent or address these harms? Are |
+| --- | --- | --- |
+| there ways to improve TOCs for USAID’s activities? |  |  |
 
-   (RQ3) Stocktaking of Approaches Related to Cross-Cutting Issues. What share of
-   projects are addressing issues related to gender and marginalized groups (e.g., immigrants,
-   minorities, LGBTQ communities, etc.)? What strategies are being used?
+(RQ2) Stocktaking of Activities. What approaches are USAID and its implementing
+| partners using to | build | information resilience and integrity and to counter MDM | ? How are |
+| --- | --- | --- | --- |
+| these related to the theories of change above? What is the appropriate typology |  |  |  |
 
-                                                                                               10
+information resilience and integrity projects and adjacent programs? Are there types of
+
+activities that are over- or under-represented?
+
+(RQ3) Stocktaking of Approaches Related to Cross-Cutting Issues. What share of
+
+projects are addressing issues related to gender and marginalized groups (e.g., immigrants,
+
+minorities, LGBTQ communities, etc.)? What strategies are being used?
+
+10
 
 [page 11]
-(RQ4) Stocktaking of MERL Approaches. What MERL strategies (and indicators) are
-    currently being used by USAID and its implementing partners? Are TOCs being used to
-    inform MERL strategies?
+|  | What MERL strategies (and indicators) are |  |
+| --- | --- | --- |
+| currently being used by USAID and its implementing partners? |  | Are TOCs being used to |
+| inform MERL strategies? |  |  |
 
-    (RQ5) Analysis of Impact. Which of the current approaches seem to be working best to
-    increase information resilience and integrity and to address MDM? Which of the current
-    approaches have the most evidence to support their effectiveness? What contextual factors
-    affect the impact of these approaches?
+|  | Which of the current approaches seem to be working best to |  |  |  |
+| --- | --- | --- | --- | --- |
+| increase information resilience and integrity and to |  | address MDM? | W | hich of the current |
+| approaches have the most evidence to support their effectiveness? What contextual factors |  |  |  |  |
+| affect the impact of these approaches? |  |  |  |  |
 
-    (RQ6) Recommendations. Which approaches appear to be most promising? What
-    approaches are missing in USAID’s current programs? What indicators should USAID use to
-    track program effectiveness? What additional MERL approaches should be considered?
+| (RQ | 6 | ) | Recommendation | s. | Which approaches appear to be most promisi |  | ng | ? | What |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| approaches are missing in USAID’s current programs? |  |  |  |  |  | What indicators should USAID use to |  |  |  |
+| track program effectiveness? |  |  |  |  |  |  |  |  |  |
+
+[Table 5 as CSV](../tables/publication-041-5.csv)
 
 Methodology
 
 Document review. The study team compiled and examined program documents provided by
+
 USAID related to 23 projects, including several that are regional in scope (see Annex D for a
+
 list). Documents included: (1) program work plans; (2) quarterly and annual reports; (3) MERL
+
 plans; and (4) and evaluation/research reports (see Annex H for a complete list of documents).
+
 Based on this material, the team catalogued activities by type, refined the typology of USAID
+
 information resilience and integrity programming, and analyzed information related to the core
+
 research questions, focusing on theories of change, MERL strategies, cross-cutting issues, and
+
 evidence of impact.
 
 Key Informant Interviews (KIIs). The study team conducted 20 KIIs with a total of 41
+
 participants. This included interviews with headquarters personnel from USAID and
+
 Implementing Partners. The team also conducted interviews with USAID Mission staff and IPs in
+
 six case study countries: Ukraine, Georgia, Serbia, Libya, Nicaragua, and Indonesia.2 The KIIs
+
 for the case studies were designed to complement information obtained through the document
+
 review and allow for further exploration of core topics. The set of case study countries was
+
 chosen in collaboration with USAID to ensure the inclusion of multiple project types and
+
 implementing partners, and to cover multiple regions and political regime types. The study team
+
 conducted all KIIs remotely between May 12 and July 14, 2023.
 
-2
- The set of case study countries also included Tanzania, thought the study team was not able to arrange
+2 The set of case study countries also included Tanzania, thought the study team was not able to arrange
 an interview with relevant personnel for this report.
 
-                                                                                                     11
+11
 
 [page 12]
 3. Theories of Change
@@ -650,103 +689,143 @@ Example TOCs in this area include:
 
 [page 18]
 and market environment for media, and to support the development of financial
-    sustainability, innovation, and partnerships in the media sector. (Serbia, Strengthening
-    Media Systems)
 
-   If the legal and regulatory environment for media is strengthened, targeted media outlets
-    become more independent and professional, and access to high quality public interest
-    reporting increases, the media sector will be more vibrant, independent, and capable of
-    shaping democratic discourse. (Democratic Republic of the Congo, Media Sector
-    Development Activity)
-   IF the media enabling environment…is improved and legal restrictions on the press and
-    freedom of expression are reduced while journalist safety is promoted; and IF the skills and
-    capacity of national media outlets, community radio stations, and journalists including
-    women and youth is strengthened…THEN media and civil society will be better able to
-    provide accurate and impartial information that represents the voices of all citizens, including
-    women and youth, and enables citizens to engage in democratic processes. (Tanzania, the
-    Boresha Habari Project)
+sustainability, innovation, and partnerships in the media sector. (Serbia, Strengthening
+
+Media Systems)
+
+ If the legal and regulatory environment for media is strengthened, targeted media outlets
+
+become more independent and professional, and access to high quality public interest
+
+reporting increases, the media sector will be more vibrant, independent, and capable of
+
+shaping democratic discourse. (Democratic Republic of the Congo, Media Sector
+
+Development Activity)
+
+ IF the media enabling environment…is improved and legal restrictions on the press and
+
+freedom of expression are reduced while journalist safety is promoted; and IF the skills and
+
+capacity of national media outlets, community radio stations, and journalists including
+
+women and youth is strengthened…THEN media and civil society will be better able to
+
+provide accurate and impartial information that represents the voices of all citizens, including
+
+women and youth, and enables citizens to engage in democratic processes. (Tanzania, the
+
+Boresha Habari Project)
 
 3. Networks and hubs focused on the information environment. Some programs aimed to
+
 increase capacity of local partners through hubs dedicated to research, training, and co-creation
+
 of projects and campaigns:
 
-   The network is founded on the idea that regional hubs are the drivers of change and
-    creators of innovations that address their civic space challenges. Over the years, the
-    resources, innovation processes, research, workshops, and campaigns developed and used
-    by each regional hub have flowed across the network and spread from one regional hub to
-    another. (Civil Society Innovation Initiative)
+| The network is founded on the idea that regional hubs are the drivers of change and |  |  |  |
+| --- | --- | --- | --- |
+| creators of innovations that address their civic space challenges. Over the years, the |  |  |  |
+| resources, innovation processes, research, workshops, and campaigns developed and used |  |  |  |
+| by each regional hub have flowed across the network and spread from one regional hub to |  |  |  |
+| another. | ( | Civil Society Innovation Initiative | ) |
+
 
 4. Research and media monitoring. Other projects focused on understanding narratives within
+
 the media environment and how they spread. Interviewees conveyed that this was crucial for
+
 designing better interventions that effectively target context-specific sources of MDM,
+
 particularly in countries where assumptions about the sources of MDM and their influence have
+
 not been rigorously tested. But no project was primarily or solely devoted to researching,
+
 monitoring, or exposing MDM.
 
 Hub projects like GIIP in Georgia often included a research component. In fact, the GIIP was
+
 one of the few to mention a research tool in its theory of change, shown below.
 
 5. Strategic communications. The GIIP was also one of the few programs with a theory of
+
 change in the final category: the use of strategic communications to offer alternatives to
+
 disinformation narratives. Its full theory of change reads:
 
-   IF the USAID GIIP is able to map the actors, vectors, channels and audiences within the
-    disinformation ecosystem in Georgia; AND IF: the project can bring together a diverse
-    network of private and public sector actors across Georgia, building their capacity to work
-    collectively to develop and test responses to disinformation identified through the ecosystem
+|  | IF the USAID GIIP is able to map the actors, vectors, channels and audiences within the |
+| --- | --- |
+|  | disinformation ecosystem in Georgia; AND IF: the project can bring together a diverse |
+|  | network of private and public sector actors across Georgia, building their capacity to work |
+|  | collectively to develop and test responses to disinformation identified through the ecosystem |
 
-                                                                                                 18
+18
 
 [page 19]
-map, THEN: Network Partners can develop evidence-based, effective, scalable initiatives to
-   counter disinformation in Georgia, sharing learnings throughout the network; AND IF:
-   stakeholders can understand the impact of scalable solutions on target audiences, enabling
-   the identification of sustainable responses to disinformation, and using learnings to drive
-   advocacy for policy change at government level; THEN: vulnerable audiences in Georgia
-   will develop and awareness of and response to disinformation, increasing societal resilience
-   to misinformation and malign influence. (Georgia Information Integrity Project)
+| map, THEN: Network Partners can develop evidence-based, effective, scalable initiatives to |  |  |
+| --- | --- | --- |
+| counter disinformation in Georgia, sharing learnings throughout the network; AND IF: |  |  |
+| stakeholders can understand the impact of scalable solutions on target audiences, enabling |  |  |
+| the identification of | sustainable responses to disinformation, and using learnings to drive |  |
+| advocacy for policy change at government level; THEN: vulnerable audiences in Georgia |  |  |
+| will develop and awareness of and response to disinformation, increasing societal resilience |  |  |
+| to misinformation and malign influence. |  | (Georgia Information Integrity Project) |
 
 As in the previous example of GIIP’s “Fruits of Heroism” campaign, these alternative narratives
+
 were not intended to debunk disinformation or correct false claims. Rather, they can be seen as
+
 serving both a supply and a demand function: they supply narratives that reframe social issues
+
 for audiences in ways that lower the demand for and the effectiveness of MDM.
 
 Considerations on Scope, Time Horizons, and Context
 
-Interview participants provided a few final     I think there is still this driving frame that
+Interview participants provided a few final
+I think there is still this driving frame that
 considerations for theories of change. Some
-                                                this should be a fixable problem. That this
+this should be a fixable problem. That this
 were skeptical of the scope of the IRI
-                                                is something we can solve for, even if we
+is something we can solve for, even if we
 agenda. One asked whether or not
-                                                have to do it across multiple types of
+have to do it across multiple types of
 responding to foreign malign influence was
-                                                interventions. If we can realign the
+interventions. If we can realign the
 within USAID’s “manageable interest,” given
-                                                incentives that make disinformation such a
+incentives that make disinformation such a
 the complexity of the challenge and limited
-                                                pernicious aspect of the information
+pernicious aspect of the information
 resources. Some painted MDM as an issue
-                                                environment, that we can in fact stuff this
+environment, that we can in fact stuff this
 that could be mitigated but not solved. But
-                                                genie back in the bottle. I remain deeply
+genie back in the bottle. I remain deeply
 others cautioned that every project in the
-                                                skeptical of that as a driving objective.
+skeptical of that as a driving objective.
 media program would somehow have to
+We’re beginning to wrap our head around
 deal with the spread of perfidy and
-                                                We’re beginning to wrap our head around
-propaganda.                                     the idea that it might be manageable or
-                                                mitigatable, but we’re probably not going
-Interview participants often reflected on how   to eliminate this particular challenge.
+the idea that it might be manageable or
+propaganda.
+mitigatable, but we’re probably not going
+
+Interview participants often reflected on how to eliminate this particular challenge.
+
 long observers should wait to see the
+
 changes programs pursue. Is the intended change broad and generational? Or is it a discrete,
+
 measurable change that will be detectable within five years? For some programs, especially
+
 those that deal with attitudinal change or “change in people’s minds,” the right time horizon
+
 might be generational. For others, like reforming media business practices, the program may
+
 aim to achieve an objective and wind down after five to ten years. While there is no one-size-
+
 fits-all answer, interviewees emphasized the need for specificity on this question.
 
-                                                                                             19
+19
 
 [page 20]
 RQ2.1: What approaches are USAID and its implementing partners using to build
@@ -2116,19 +2195,18 @@ and Applications to the Global South.” Washington, DC: USAID.
 [page 51]
 Table 2. Suitability for RCT-based Impact Evaluations
 
-         Project Type                                        Amenable to     Weak / mixed
-                                                               RCTs           evidence
-                                                                                base
-         Media development
-         Legal and regulatory
-         Support for independent high-quality content
-         Platform accountability
-         Media literacy and public education
-         Fact checking
-         Research
-         Media Monitoring
-         Alternative Narratives
-         Information Resilience Hubs
+| Project Type | Amenable to RCTs | Weak / mixed evidence base |
+| --- | --- | --- |
+| Media development |  |  |
+| Legal and regulatory |  |  |
+| Support for independent high-quality content |  |  |
+| Platform accountability |  |  |
+| Media literacy and public education |  |  |
+| Fact checking |  |  |
+| Research |  |  |
+| Media Monitoring |  |  |
+| Alternative Narratives |  |  |
+| Information Resilience Hubs |  |  |
 
 We suggest two strategies for increasing RCT-based research to expand the evidence base for
 information resilience and integrity programming. First, USAID could make provision for impact
@@ -2143,10 +2221,9 @@ academics and implementing organizations to conduct a set of related studies on 
 in multiple countries, providing a strong evidence base for determining whether the intervention
 works overall and across contexts.
 
-21
-     https://egap.org/our-work/the-metaketa-initiative/
+21 https://egap.org/our-work/the-metaketa-initiative/
 
-                                                                                              51
+51
 
 [page 52]
 Annex A. Tanzania Case Study
@@ -2629,59 +2706,38 @@ Research Programs
 
 [page 63]
 Annex D. Projects Included in the Document Review and Case Study
+
 Research
 
-Country                                Project
+| Country | Project |
+| --- | --- |
+| Ukraine* | Media Program in Ukraine (SBU) |
+| Georgia* | Georgia Information Integrity Project (GIIP) |
+| Serbia* | Media Initiatives and Partnerships Support (MIPS) |
+| Serbia* | Strengthening Media Systems |
+| Serbia* | Media Innovation Activity (MIA) |
+| North Macedonia | YouThink |
+| Moldova | Media Enabling Democracy, Inclusion, and Accountability in Moldova (Media-M) |
+| Kyrgyz Republic | Cultivating Media Independence (Media-K) |
+| Azerbaijan | Media and Journalism Activity |
+| Tanzania* | Tanzania Media and Civil Society Strengthening (TMCS) Activity |
+| DRC | Media Sector Development Activity |
+| Cote d'Ivoire, Mali, Rwanda | Breakthrough ACTION |
+| Ecuador | Combatting Disinformation and Developing Digital Citizenship (Ecuador Verifica) |
+| Guatemala, Peru, Dominican Republic | CREDIBLE VOICES de la Juventud |
+| Venezuela | Assisting Independent News Supply |
+| Nicaragua* | Media Strengthening Program |
+| LAC Regional | Promoting Security and Freedom of Expression for the Media Program (PROSAFE) |
+| Indonesia* | Advancing Media Literacy (AML) |
+| Indonesia* | MADANI Civil Society Support Initiative |
+| Philippines | Initiative for Media Freedom |
+| Libya* | Libya Elections and Legislative Strengthening Activity (LELSA) |
+| Global | Civil Society Innovation Initiative |
+| Global | Civil Society and Media -- Strengthened Together and Advancing in New Directions (CSM-STAND) |
 
-Ukraine*                               Media Program in Ukraine (SBU)
-
-Georgia*                               Georgia Information Integrity Project (GIIP)
-
-Serbia*                                Media Initiatives and Partnerships Support (MIPS)
-
-Serbia*                                Strengthening Media Systems
-
-Serbia*                                Media Innovation Activity (MIA)
-
-North Macedonia                        YouThink
-
-Moldova                                Media Enabling Democracy, Inclusion, and Accountability in
-                                       Moldova (Media-M)
-Kyrgyz Republic                        Cultivating Media Independence (Media-K)
-
-Azerbaijan                             Media and Journalism Activity
-
-Tanzania*                              Tanzania Media and Civil Society Strengthening (TMCS)
-                                       Activity
-DRC                                    Media Sector Development Activity
-
-Cote d'Ivoire, Mali, Rwanda            Breakthrough ACTION
-
-Ecuador                                Combatting Disinformation and Developing Digital
-                                       Citizenship (Ecuador Verifica)
-Guatemala, Peru, Dominican             CREDIBLE VOICES de la Juventud
-Republic
-Venezuela                              Assisting Independent News Supply
-
-Nicaragua*                             Media Strengthening Program
-
-LAC Regional                           Promoting Security and Freedom of Expression for the
-                                       Media Program (PROSAFE)
-Indonesia*                             Advancing Media Literacy (AML)
-
-Indonesia*                             MADANI Civil Society Support Initiative
-
-Philippines                            Initiative for Media Freedom
-
-Libya*                                 Libya Elections and Legislative Strengthening Activity
-                                       (LELSA)
-Global                                 Civil Society Innovation Initiative
-
-Global                                 Civil Society and Media -- Strengthened Together and
-                                       Advancing in New Directions (CSM-STAND)
 *indicates countries included in the case study research
 
-                                                                                                    63
+63
 
 [page 64]
 Annex E. Key Informant Interviews
@@ -2785,39 +2841,24 @@ questions listed here as appropriate for each respondent type.]
 [page 67]
 Annex G. Initial Typology of Information Resilience and Integrity
 
-Activity Type              Definition
-                           Fact-checking is a process that seeks to verify sometimes
-                           factual information, in order to promote the veracity and
-                           correctness of reporting. Fact-checking can be conducted
-Fact Checking              before or after the text is published or otherwise disseminated.
-                           Investigative journalism is a form of journalism in which
-                           reporters deeply investigate a single topic of interest, such as
-Investigative Journalism   serious crimes, political corruption, or corporate wrongdoing.
-                           Support to Government or Civil Society to ensure international
-                           and democratic norms and principles of FoE, FoAssociation,
-Legal and Regulatory       FoAI, and HR are respected
-                           Communications efforts that seeks to help audiences find
-                           common ground independently from fact/counter-fact debates
-Alternative Narratives     that overwhelm the political and social dialogues.
-Media Literacy/Public      Media literacy encompasses the practices that allow people to
-Education                  access, critically evaluate, and create or manipulate media.
-                           Actions to compel social media platforms to take responsibility
-                           and be accountable for their own actions to manipulate, rank,
-Platform Accountability    filter, moderate and take down content or user accounts.
-                           Undertaken to understand the prevalence, networks, dynamics
-                           or perceptions of information disorder, or to independently
-Research                   inform MEL of interventions
-                           Complex support to independent media (includes legal and
-                           regulatory, newsroom support, safety / security, participation,
-Media Development          etc.)
-                           Support for the establishment or operations of units or
-                           coordination functions coordinating government, civil society,
-Disinformation Hubs        and industry activities
-                            Any activity relevant to MDM which cannot be sorted into the
-Other                      categories above.
+| Activity Type | Definition |
+| --- | --- |
+| Fact Checking | Fact-checking is a process that seeks to verify sometimes factual information, in order to promote the veracity and correctness of reporting. Fact-checking can be conducted before or after the text is published or otherwise disseminated. |
+| Investigative Journalism | Investigative journalism is a form of journalism in which reporters deeply investigate a single topic of interest, such as serious crimes, political corruption, or corporate wrongdoing. |
+| Legal and Regulatory | Support to Government or Civil Society to ensure international and democratic norms and principles of FoE, FoAssociation, FoAI, and HR are respected |
+| Alternative Narratives | Communications efforts that seeks to help audiences find common ground independently from fact/counter-fact debates that overwhelm the political and social dialogues. |
+| Media Literacy/Public Education | Media literacy encompasses the practices that allow people to access, critically evaluate, and create or manipulate media. |
+| Platform Accountability | Actions to compel social media platforms to take responsibility and be accountable for their own actions to manipulate, rank, filter, moderate and take down content or user accounts. |
+| Research | Undertaken to understand the prevalence, networks, dynamics or perceptions of information disorder, or to independently inform MEL of interventions |
+| Media Development | Complex support to independent media (includes legal and regulatory, newsroom support, safety / security, participation, etc.) |
+| Disinformation Hubs | Support for the establishment or operations of units or coordination functions coordinating government, civil society, and industry activities |
+| Other | Any activity relevant to MDM which cannot be sorted into the categories above. |
+
+[Table 11 as CSV](../tables/publication-041-11.csv)
+
 Programs Developed by USAID
 
-                                                                                              67
+67
 
 [page 68]
 Annex H. Materials Included in the Document Review

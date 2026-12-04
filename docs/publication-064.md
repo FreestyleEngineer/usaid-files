@@ -80,22 +80,15 @@ and persistently outs the sources of disinformation.
 GDI
 
 [page 5]
-ee 5
-The Problem with the True / False Test
-¢« Most definitions of disinformation rely on overly oh laa] share | 7 Someect aan
-simplistic binaries like true vs. false, good vs. _
-bad, or left vs. right. . Ox=
-tat Get a letter from Santa now! Take advantage of the 10% Tooth Fairy's
-friends discount. Use the code "80112790" to get the discount all the
-. y . it times you want until 13 November 2011. http://www.santa-po.com
-* This doesn’t work. C.f., The Tooth Fairy, or iit
-Santa Claus. ao isc Sek aera Santa letters, Letter
-Photos from Santa Claus, Letters from Santa,
-Ricks Christmas Cards, Lett
-* Often the goal of disinformation is to mire the comme es commune venue
-conversation in an argument over what's true i
-and what’s false.
-GDI
+<!-- low-confidence table: read from a scanned grid; unreadable cells were left blank -->
+|  |  | SuggestEdits |
+| --- | --- | --- |
+| t | Posts |  |
+| i / } \ & { The Tooth Fairy Home About Photos Posts Community | : The Tooth Fairy November 8, Get a letter from Santa friends discount. Use times you want until 13 | now! Take advantage of the 10% Tooth Fairy's the code "80112790" to get the discount all the November 2011. http://www.santa-po.com SANTA-PO.COM Letter from Santa, Santa letters, Letter from Santa Claus, Letters from Santa, Christmas Cards, Lett |
+|  | © 10 | 2 Shares |
+|  | Like | © Comment > Share |
+
+[Table 1 as CSV](../tables/publication-064-1.csv)
 
 [page 6]
 Ne
@@ -142,20 +135,13 @@ and compelling for brands. a
 GDI
 
 [page 8]
-Neen
-Examples of Pernicious Adversarial Narratives
-Q@PerIvisT POST
-Ey —
-TRENDING:  COVID-1984  DEMSPENDINGBONANZA BBIDENFLATION  CLIMATECRAZIES RITTENHOUSETRIAL BO Courageous LA County Sheriff Tells The Truth About
-Covid Vax Mandates
-GIULIANI ON PA PRESIDENTIAL ELECTION sus se comes: pola eeeienmees
-TALLY: ‘THEY'D BE COMMITTING PERJURY IF £3 som" “=== . —
-THEY CERTIFIED IT G Cpe mn
-f 126 EMAL @ PARLER WV twee WX %& . oy
-wlte 1 ' rise
-. fA { . nf 7
-iP \ r pt | 2
-GDI WU. Rae J
+<!-- low-confidence table: read from a scanned grid; unreadable cells were left blank -->
+|  |  |  |  | POST |
+| --- | --- | --- | --- | --- |
+| B |  | \| |  |  |
+| TRENDING: COVID-1984 DEMSPENDINGBONANZA | BIDENFLATION CLIMATECRAZIES BO |  | Courageous | LA County Sheri ff Tells The Truth About |
+| GIULIANI ON PA PRESIDENTIAL 4 TALLY: ‘THEY’D BE COMMITTING THEY CERTIFIED IT 126 PARLER | ELECTION PERJURY IF | Covid NOVEMBER 8, 7” | Vax 2021 + | Mandates — q |
+|  |  | K 4 i |  | “ . it AY \| |
 
 [page 9]
 |

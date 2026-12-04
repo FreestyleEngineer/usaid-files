@@ -170,21 +170,15 @@ Political Campaign
 Communications Advisor
 
 [page 16]
-Role Play: Political Communications Advisor
-I 2
-Select a country context: Select an objective:
-. e Shield client from corruption
-Democracy with free/open scandal
-Internet e Manipulate voter turnout to
-Hybrid regime with advantage ruling party
-rtially f i t e Discredit political opponents
-partially tree interne e Legitimate a rigged or
-Autocracy with not non-competitive election
-free/closed internet e Exploit identity cleavages for
-political advantage
-3 Select your information disorder ° Silence cr itics in civil society
-. and media
-tactics
+<!-- low-confidence table: read from a scanned grid; unreadable cells were left blank -->
+| Select a country context: | Select an objective: |
+| --- | --- |
+| Democracy with free/open Internet | e Shield client f ti rere trom scandal e Manipulate voter turnout to |
+| Hybrid regime with int t tree interne | advantage ruling party e Discredit political opponents |
+|  | e Legitimate a rigged or |
+| Autocracy with not free/closed internet | non-competitive election Exploit identity cleavages for |
+|  | political advantage in |
+| Select your information disorder . tactics | e Sil ‘tics civil societ and media |
 
 [page 17]
 DIGITAL

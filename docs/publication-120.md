@@ -96,7 +96,7 @@ mrt B. @nsc.eop.gov>; Berney, Ryan H.
 nsc.eop.gov>; Deming, Sasha S. EOP/NSC <i @nsc.eop.gov>;
 
 [page 3]
-Hafeez, Sahar J. EOP/NSC <               @nsc.eop.gov>
+Hafeez, Sahar J. EOP/NSC < @nsc.eop.gov>
 Subject: Follow-up: YouTube / NSC Sync on Russia
 
 Dear Leslie, Ilya, Josh, Clem, and Cris,
@@ -107,15 +107,16 @@ series of issues that have been top of mind for us.
 Following your suggestion, please find below a preliminary list of organizations affected by the
 demonetization in Russia:
 
-        The Insider
-        Proyekt/Agenstvo
-        iStories
-        7x7
-        Meduza
-        TV Rain
-        Team Navalny
-        Free Russia Foundation
-        Golos
+| The Insider |  |
+| --- | --- |
+| Proyekt | /Agenstvo |
+| iStories |  |
+| 7x7 |  |
+| Meduza |  |
+| TV Rain |  |
+| Team Navalny |  |
+| Free Russia Foundation |  |
+| Golos |  |
 
 Please let us know if you have any questions and we look forward to hearing from you.
 
@@ -134,12 +135,12 @@ Democracy and Human Rights Directorate
 National Security Council, The White House
 
 -----Original Appointment-----
-From: Bucci, Anthony P. III EOP/NSC <                 @nsc.eop.gov>
+From: Bucci, Anthony P. III EOP/NSC < @nsc.eop.gov>
 Sent: Thursday, September 8, 2022 6:59 PM
 To: Bucci, Anthony P. III EOP/NSC; Berschinski, Robert G. EOP/NSC; Harrell, Peter E. EOP/NSC; Maurer,
 Tim EOP/NSC; Bagia, Amrit B. EOP/NSC; Berney, Ryan H. EOP/NSC; Green, Eric F. EOP/NSC; Reynolds,
 Nate L. EOP/NSC; Bradbury, Katherine E. EOP/NSC; Deming, Sasha S. EOP/NSC; Hafeez, Sahar J.
-EOP/NSC;                @google.com;              @google.com; Ben Mitchell;        @google.com
+EOP/NSC; @google.com; @google.com; Ben Mitchell; @google.com
 Subject: YouTube / NSC Sync on Russia
 When: Thursday, September 22, 2022 4:30 PM-5:00 PM (UTC-05:00) Eastern Time (US & Canada).
 Where:

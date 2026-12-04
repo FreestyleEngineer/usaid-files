@@ -5,46 +5,52 @@
 - Filename: meta-contacts-d6bef7792eda.pdf
 
 [page 1]
-6/3/26, 1:57 PM                                                        Google Vault - Meta Contacts
+6/3/26, 1:57 PM Google Vault - Meta Contacts
 
-  Meta Contacts
-                                                                                  Friday, August 16, 2024 at 7:48:52 AM Eastern Daylight
-                          @dai.com Richard Haselwood
-                                                                                                                                  Time
-  To: lpanteleeva@usaid.gov lpanteleeva
-  Cc: mkeshishian@usaid.gov mkeshishian_usaid.gov, tygreen@usaid.gov Tyler Green, mibaker@usaid.gov Mikael Baker,
-                   @dai.com Givi Chanukvadze
+Meta Contacts
 
-     Lina:
-     As per my message on Signal, we saw this report today.
+Friday, August 16, 2024 at 7:48:52 AM Eastern Daylight
+@dai.com Richard Haselwood
+Time
+To: lpanteleeva@usaid.gov lpanteleeva
+Cc: mkeshishian@usaid.gov mkeshishian_usaid.gov, tygreen@usaid.gov Tyler Green, mibaker@usaid.gov Mikael Baker,
+@dai.com Givi Chanukvadze
 
-     Civil Georgia | Meta Removes Russian-Origin Accounts, Pages Targeting Protesters of Foreign Agents Law
+Lina:
+As per my message on Signal, we saw this report today.
 
-     I don't know if the Mission has direct contact with Meta, but their Content & Product Policy Manager,
-     Misinformation, Mike Bradow is a friend/contact of mine and was worked for USAID for 10 years- both in Central Asia
-     and in OTI.
-     He could be a good contact for the mission, or at least put you in touch with the right people, particularly in the lead-
-     up to the elections.
+Civil Georgia | Meta Removes Russian-Origin Accounts, Pages Targeting Protesters of Foreign Agents Law
 
-     Mike Bradow | LinkedIn Content & Product Policy Manager, Misinformation
-     Policy Lead for Fact-Checked Misinformation, coordinating a global team that manages product policies, enforcement,
-     and operational guidelines for Meta’s industry-leading fact-checking program.
+I don't know if the Mission has direct contact with Meta, but their Content & Product Policy Manager,
+Misinformation, Mike Bradow is a friend/contact of mine and was worked for USAID for 10 years- both in Central Asia
+and in OTI.
+He could be a good contact for the mission, or at least put you in touch with the right people, particularly in the lead-
+up to the elections.
 
-      rwh
+Mike Bradow | LinkedIn Content & Product Policy Manager, Misinformation
 
-      Richard Haselwood
-      Chief of Party, USAID Contractor
-      USAID National Governance Program
-      Tbilisi, Georgia
-                           @dai.com
+Policy Lead for Fact-Checked Misinformation, coordinating a global team that manages product policies, enforcement,
+and operational guidelines for Meta’s industry-leading fact-checking program.
 
-      US                      (WhatsApp/Signal)
-      National Governance Program on Facebook & LinkedIn
+rwh
 
-      Web | Twitter | Publications | Facebook | LinkedIn | Instagram | Alumni Network
-      DAI Shaping a more livable world.
+Richard Haselwood
 
-     -------------------------------------------- The DAI email disclaimer can be found at http://www.dai.com/disclaimer ---------------------
-     -------
+Chief of Party, USAID Contractor
 
-                                                                                                                                                 1/1
+USAID National Governance Program
+
+Tbilisi, Georgia
+|  | @dai.com |  |
+| --- | --- | --- |
+| US |  | (WhatsApp/Signal) |
+| National Governance Program on Facebook & LinkedIn |  |  |
+
+Web | Twitter | Publications | Facebook | LinkedIn | Instagram | Alumni Network
+
+DAI Shaping a more livable world.
+
+-------------------------------------------- The DAI email disclaimer can be found at http://www.dai.com/disclaimer ---------------------
+-------
+
+1/1

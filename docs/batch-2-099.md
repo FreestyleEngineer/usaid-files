@@ -62,53 +62,48 @@ U.S. Agency for International Development
 Tel:
 Email:
 
-       On Jan 13, 2023, at 10:34 AM, Vera Zakem <vzakem@usaid.gov> wrote:
+On Jan 13, 2023, at 10:34 AM, Vera Zakem <vzakem@usaid.gov> wrote:
 
-       ﻿
-       woohoo!
+woohoo!
 
-       ---------- Forwarded message ---------
-       From: Colleen Allen <coallen@usaid.gov>
-       Date: Fri, Jan 13, 2023 at 10:05 AM
-       Subject: Information Resilience Council - LPA Budget Request
-       To: Vera Zakem <vzakem@usaid.gov>
-       Cc: Roman Napoli <rnapoli@usaid.gov>, Amy Paro <aparo@usaid.gov>, Rebecca Chalif
-       <rchalif@usaid.gov>, Rosarie Tucci <rtucci@usaid.gov>, Danielle Roziewski <droziewski@usaid.gov>,
-       Leo Ruth <lruth@usaid.gov>, Lauren Shaw <lshaw@usaid.gov>, Stanley Byers <sbyers@usaid.gov>,
-       Meral Karan <mkaran@usaid.gov>, Christopher Runyan <crunyan@usaid.gov>,
-       <                        >, Justin Datta <jdatta@usaid.gov>
+---------- Forwarded message ---------
+From: Colleen Allen <coallen@usaid.gov>
+Date: Fri, Jan 13, 2023 at 10:05 AM
+Subject: Information Resilience Council - LPA Budget Request
+To: Vera Zakem <vzakem@usaid.gov>
+Cc: Roman Napoli <rnapoli@usaid.gov>, Amy Paro <aparo@usaid.gov>, Rebecca Chalif
+<rchalif@usaid.gov>, Rosarie Tucci <rtucci@usaid.gov>, Danielle Roziewski <droziewski@usaid.gov>,
+Leo Ruth <lruth@usaid.gov>, Lauren Shaw <lshaw@usaid.gov>, Stanley Byers <sbyers@usaid.gov>,
+Meral Karan <mkaran@usaid.gov>, Christopher Runyan <crunyan@usaid.gov>,
+< >, Justin Datta <jdatta@usaid.gov>
 
-       Vera,
+Vera,
 
-       Thank you for sharing the initial request from the Council. Upon review, we find that activities 4, 5, and
-       6 could be funded with Operating Expense funds. Please note that activities 5 and 6 are considered
-       one-time costs and would have to be requested again in the following fiscal year.
+Thank you for sharing the initial request from the Council. Upon review, we find that activities 4, 5, and
+6 could be funded with Operating Expense funds. Please note that activities 5 and 6 are considered
+one-time costs and would have to be requested again in the following fiscal year.
 
-               Activity                                                      Amount    Funding    Comments
-                                                                              ($M)
+|  | Activity | Amount ($M) | Funding | Comments |
+| --- | --- | --- | --- | --- |
+| 1 | Public Opinion Polling | $3M | Program | GC should be consulted |
+| 2 | MDM reputation management and crisis coms capability (Hire IlPA staff that can be deployed to priority countries to address MDM) | $4M | Program |  |
+| 3 | Counter-MDM technology development | $1M | OE? |  |
+| 4 | Comms Training for USAID Staff | $1.5M | OE | Recurring |
+| 5 | Travel for high level external engagement | $0.09M | OE | One-Time |
+| 6 | OSINT threat analytics, monitoring, detection pilot for 12 months. (Pilot Program) - Cost of Doing Business | $0.450M | OE | One-Time |
 
-        1      Public Opinion Polling                                         $3M      Program    GC should
-                                                                                                  be consulted
+[Table 1 as CSV](../tables/batch-2-099-1.csv)
 
-        2      MDM reputation management and crisis coms capability           $4M      Program
-               (Hire IlPA staff that can be deployed to priority countries
-               to address MDM)
+| OSINT threat analytics, monitoring, detection pilot for 12 |  |
+| --- | --- |
+| months. (Pilot Program) - | Cost of Doing Business |
 
-        3      Counter-MDM technology development                             $1M       OE?
+From our analysis, activities 1, and 2 should be funded with program funds. Additionally, for Activity 1,
+LPA will need to check with GC about USAID’s legal authority and ability to engage in public opinion
+polling in the countries where we have presence.
 
-        4      Comms Training for USAID Staff                                $1.5M       OE       Recurring
-
-        5      Travel for high level external engagement                     $0.09M      OE       One-Time
-
-        6      OSINT threat analytics, monitoring, detection pilot for 12    $0.450M     OE       One-Time
-               months. (Pilot Program) - Cost of Doing Business
-
-       From our analysis, activities 1, and 2 should be funded with program funds. Additionally, for Activity 1,
-       LPA will need to check with GC about USAID’s legal authority and ability to engage in public opinion
-       polling in the countries where we have presence.
-
-       Activity 2, reputation management, is more closely tied to development and humanitarian assistance
-       programs in the field.
+Activity 2, reputation management, is more closely tied to development and humanitarian assistance
+programs in the field.
 
 [page 3]
 Activity 3 is a new technology that seems to be the cost of doing business, however the justification

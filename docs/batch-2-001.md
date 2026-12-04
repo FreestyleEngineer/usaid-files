@@ -7,88 +7,100 @@
 [page 1]
 SENSITIVE BUT UNCLASSIFIED
 
-               USAID Participation in a Information Integrity & Resilience Sub-IPC
-                                BCL for: Vera Zakem, CDDRO
-                          January 11, 2023; 2:00 PM - 3:20 PM
+USAID Participation in a Information Integrity & Resilience Sub-IPC
+BCL for: Vera Zakem, CDDRO
+January 11, 2023; 2:00 PM - 3:20 PM
 
 BOTTOM LINE UP FRONT:
-●​ The meeting will convene the interagency to discuss the latest efforts of the USG to re-
-   invigorate the information integrity & resilience (IIR) sector.
-●​ The focus will be on restarting the IPC process and the development of a common operating
-   picture, understanding risk frameworks, etc.
+● The meeting will convene the interagency to discuss the latest efforts of the USG to re-
+invigorate the information integrity & resilience (IIR) sector.
+● The focus will be on restarting the IPC process and the development of a common operating
+picture, understanding risk frameworks, etc.
 
 DISCUSSION PRIORITIES:
-●​ Highlight: the US national security interest in advancing the integrity & resilence of partner
-   countries' information environments; our efforts to position USAID to address Mis/dis/
-   malinformation (MDM) in countries where USAID operates to strengthen the resilience of
-   the media and information environment, as well as the populations that engage it and/or are
-   affected by it; challenges USAID has encountered; and any gaps/recommendations to
-   improve efforts and work more collaboratively with interagency and international partners in
-   the future; and the need to distinguish between the US domestic and international
-   information environments.
+● Highlight: the US national security interest in advancing the integrity & resilence of partner
+countries' information environments; our efforts to position USAID to address Mis/dis/
+malinformation (MDM) in countries where USAID operates to strengthen the resilience of
+the media and information environment, as well as the populations that engage it and/or are
+affected by it; challenges USAID has encountered; and any gaps/recommendations to
+improve efforts and work more collaboratively with interagency and international partners in
+the future; and the need to distinguish between the US domestic and international
+information environments.
 
 BACKGROUND:
 This sub-IPC will address NSC plans and will discuss the scope and priorities for IIR across the
 USG.
 
 Agenda
-           1.​ Welcome and Introductions - (NSC, all) 5 min
-                  a.​
+| 1. Welcome and Introductions - (NSC, all) 5 min |  |  |
+| --- | --- | --- |
+|  | a. |  |
+| 2. NITRD Strategy on Information Integrity Update - (OSTP) 10 min |  |  |
+|  | a. |  |
+|  |  | . |
+| 3. |  |  |
 
-           2.​ NITRD Strategy on Information Integrity Update - (OSTP) 10 min
-                  a.​
-                                                   .
-           3.​
+[Table 1 as CSV](../tables/batch-2-001-1.csv)
 
-                              SENSITIVE BUT UNCLASSIFIED
+SENSITIVE BUT UNCLASSIFIED
 
 [page 2]
 SENSITIVE BUT UNCLASSIFIED
 
-                  a.​
-
-          4.​ OpenCTI/Disarm Framework Introduction - (GEC) 15min
-                 a.​
-
-          5.​ FIMRG Plan - (NSC) 15 min
-                  a.​                                                          .
-          6.​ International Engagements and UK State Threats Bilat - (NSC) 10 min
-                  a.​
-
-          7.​ Closing & Next Steps - (NSC) 5 min
+|  | a. |  |
+| --- | --- | --- |
+| 4. OpenCTI/Disarm Framework Introduction - (GEC) 15min |  |  |
+|  | a. |  |
+| 5. FIMRG Plan - (NSC) 15 min |  |  |
+|  | a. | . |
+| 6. International Engagements and UK State Threats Bilat - (NSC) 10 min |  |  |
+|  | a. |  |
+| 7. Closing & Next Steps - (NSC) 5 min |  |  |
 
 PARTICIPANT LIST AND RUN-OF-SHOW:
-This meeting                       NSC Directorates #Democracy and
+This meeting NSC Directorates #Democracy and
 #Resilience will lead the meeting.
 
 Other participants (TBC):
-   1.​ Vera Zakem, DDI / Agency Coordinator
-   2.​ Adam Kaplan, CPS
-   3.​ Kristoffer Svingen, DDI
-   4.​ Christopher Runyan, AFR
-   5.​ Stephen Vanech, PPL
+1. Vera Zakem, DDI / Agency Coordinator
+2. Adam Kaplan, CPS
+3. Kristoffer Svingen, DDI
+4. Christopher Runyan, AFR
+5. Stephen Vanech, PPL
 
 Attachments:
-    -​ Tab 1 - Talking Points
-    -​ Tab 2 - SBU-IR Council Briefing
+- Tab 1 - Talking Points
+- Tab 2 - SBU-IR Council Briefing
 
 Tab 1 - Talking Points
 
-   ●​ Bolstering the IIR space is critical for democracy, stability, strategic competition, national
-      security, and also our development work and effective delivery of humanitarian
-      assistance across the world.
-   ●​ USAID observes that MDM is cross-cutting and can affect all aspects of development,
-      target our teams and projects, and undermine broader USG national security objectives.
-      Nearly a third of our Missions have self-reported that MDM is a moderate or high threat
-      to their mission.
-   ●​ Within IIR, USAID is examining ways to help our partner countries strengthen their
-      information ecosystems, coordinate with like-minded partners, and also how to protect
-      our own reputation, security, staff, and partners as a result of targeted MDM.
-   ●​ USAID is focused on the following lines of efforts in short-long term:
-          ○​ Enhance and expand USAID programmatic approaches and innovation to
-               understand the information environment and strengthen information resilience;
+● Bolstering the IIR space is critical for democracy, stability, strategic competition, national
 
-                              SENSITIVE BUT UNCLASSIFIED
+security, and also our development work and effective delivery of humanitarian
+
+assistance across the world.
+
+● USAID observes that MDM is cross-cutting and can affect all aspects of development,
+
+target our teams and projects, and undermine broader USG national security objectives.
+
+Nearly a third of our Missions have self-reported that MDM is a moderate or high threat
+
+to their mission.
+
+● Within IIR, USAID is examining ways to help our partner countries strengthen their
+
+information ecosystems, coordinate with like-minded partners, and also how to protect
+
+our own reputation, security, staff, and partners as a result of targeted MDM.
+
+● USAID is focused on the following lines of efforts in short-long term:
+
+○ Enhance and expand USAID programmatic approaches and innovation to
+
+understand the information environment and strengthen information resilience;
+
+SENSITIVE BUT UNCLASSIFIED
 
 [page 3]
 SENSITIVE BUT UNCLASSIFIED

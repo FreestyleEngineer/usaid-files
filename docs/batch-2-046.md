@@ -134,43 +134,74 @@ SENSITIVE BUT UNCLASSIFIED
 [page 4]
 SENSITIVE BUT UNCLASSIFIED
 
-            stories of the impact of our foreign assistance efforts and preventing
-            or correcting misinformation about USAID’s work. We recently
-            conducted an ad buy campaign on our efforts to help Kenya with food
-            security. One week’s worth of ads on Facebook reached over 773
-            percent more users than the USAID Mission in Kenya reached the
-            entire previous fiscal year on Facebook.
-               ■​ Our next set of campaigns will be in the Solomon Islands,
-                   Serbia, and Nepal. The campaigns will start in the coming
-                   months and into early 2024.
-         ○​ ASK: Can you share the latest update on GEC’s campaigns, how you
-            are assessing their impact, and future plans?
+stories of the impact of our foreign assistance efforts and preventing
 
-  ●​ IF THERE IS TIME. Discuss potential coordination to counter food
-     security-related disinformation. Russian and PRC state-backed messengers
-     continue to spread disinformation on food insecurity related to the war in
-     Ukraine. This disinformation is particularly targeted at African populations
-     via social media. GEC has reported on these information operations [see tab
-     3], but the U.S. government, so far, has not proactively sought to counter
-     these narratives.
-         ○​ The pilot program we ran in Kenya, for example, was part of an effort
-            to counter false narratives spreading locally about food security and
-            tell an accurate story about our foreign assistance efforts.
-         ○​ Ask: How do you assess the U.S. messaging and diplomatic response
-            to this issue so far? How can we do better, and do you have ideas on
-            how USAID can support broader USG efforts to counter these
-            narratives?
+or correcting misinformation about USAID’s work. We recently
+
+conducted an ad buy campaign on our efforts to help Kenya with food
+
+security. One week’s worth of ads on Facebook reached over 773
+
+percent more users than the USAID Mission in Kenya reached the
+
+entire previous fiscal year on Facebook.
+
+■ Our next set of campaigns will be in the Solomon Islands,
+
+Serbia, and Nepal. The campaigns will start in the coming
+
+months and into early 2024.
+
+○ ASK: Can you share the latest update on GEC’s campaigns, how you
+
+are assessing their impact, and future plans?
+
+● IF THERE IS TIME. Discuss potential coordination to counter food
+
+security-related disinformation. Russian and PRC state-backed messengers
+
+continue to spread disinformation on food insecurity related to the war in
+
+Ukraine. This disinformation is particularly targeted at African populations
+
+via social media. GEC has reported on these information operations [see tab
+
+3], but the U.S. government, so far, has not proactively sought to counter
+
+these narratives.
+
+○ The pilot program we ran in Kenya, for example, was part of an effort
+
+to counter false narratives spreading locally about food security and
+
+tell an accurate story about our foreign assistance efforts.
+
+|  | How do you assess the U.S. messaging and diplomatic response |
+| --- | --- |
+| to this issue so far? How can we do better, and do you have ideas on |  |
+| how USAID can support broader USG efforts to counter these |  |
+| narratives? |  |
+○
 
 Red Flags
-  ●​ Sensitivities and Optics. While the GEC is exclusively focused on foreign disinformation
-     overseas, it has garnered considerable scrutiny from Congress over concerns its work
-     could be impinging on U.S. freedom of speech. Congress has subpoenaed several GEC
-     officials to testify on disinformation, as the issue is increasingly political and sensitive.
-     USAID/DRG received pointed questions in our Congressional Budget Notification over
-     concerns of the Department of State joining and contributing funds to the OECD Mis/Dis
-     Resource Hub as part of our joint State-USAID Promoting Integrity of Information
-     (ProINFO) Initiative deliverable at the Second Summit for Democracy (S4D2). USAID must
-     continue to be vigilant in avoiding any perception of meddling in U.S. domestic issues. ​
+
+● Sensitivities and Optics. While the GEC is exclusively focused on foreign disinformation
+
+overseas, it has garnered considerable scrutiny from Congress over concerns its work
+
+could be impinging on U.S. freedom of speech. Congress has subpoenaed several GEC
+
+officials to testify on disinformation, as the issue is increasingly political and sensitive.
+
+USAID/DRG received pointed questions in our Congressional Budget Notification over
+
+concerns of the Department of State joining and contributing funds to the OECD Mis/Dis
+
+Resource Hub as part of our joint State-USAID Promoting Integrity of Information
+
+(ProINFO) Initiative deliverable at the Second Summit for Democracy (S4D2). USAID must
+
+continue to be vigilant in avoiding any perception of meddling in U.S. domestic issues.
 
 [page 5]
 SENSITIVE BUT UNCLASSIFIED

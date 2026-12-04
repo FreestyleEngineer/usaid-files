@@ -30,9 +30,9 @@ Mali is Russia’s Number One Target for Disinformation in Africa
                                                                                             2
 
 [page 3]
-The Current State of Communications at Missions
-
-                                                  3
+| The Current State of Communications at Missions 3 |  |
+| --- | --- |
+|  | 3 |
 
 [page 4]
 Communication Needs at Mission Outweigh Agency Capacity
@@ -57,21 +57,13 @@ DOC Responsibilities
                                                              4
 
 [page 5]
-Funding Needs for Communications Surpass Mission Allocations
+| Funding Needs for Communications Surpass Mission Allocations Convince Mission Directors on the importance of budget for DOCs and continuous training. In the last few years, we went from no social media to Facebook, Twitter, Instagram, video production and each of them has so many changes on (a) monthly basis. It's hard to catch up when there are so many other things. DOCs reported that 59% of Missions have a communications budget of $25,000 or less 5 |  |  |  |
+| --- | --- | --- | --- |
+|  | Funding Needs for Com | munications Surpass Mission Allocations |  |
+|  |  | Convince Mission Directors on the importance of budget for DOCs and continuous training. In the last few years, we went from no social media to Facebook, Twitter, Instagram, video production and each of them has so many changes on (a) monthly basis. It's hard to catch up when there are so many other things. 5 |  |
+|  |  |  | 5 |
 
-                                        Convince Mission Directors on the
-                                      importance of budget for DOCs and
-                                     continuous training. In the last few years,
-                                     we went from no social media to Facebook,
-                                       Twitter, Instagram, video production and
-                                       each of them has so many changes on (a)
-                                       monthly basis. It's hard to catch up when
-DOCs reported that 59% of Missions
-                                           there are so many other things.
-have a communications budget of
-         $25,000 or less
-
-                                                                                   5
+[Table 2 as CSV](../tables/batch-2-105-2.csv)
 
 [page 6]
 Communications Is Not Prioritized as a Core Function
@@ -103,20 +95,12 @@ Structure at USAID
                                                                 7
 
 [page 8]
-Increase Communications Capacity at Missions
-•    Establish a precedent for a minimum of four DOCs at Missions.
-      – Hire qualified comms specialists to fill distinct roles at each Mission
+| Increase Communications Capacity at Missions • Establish a precedent for a minimum of four DOCs at Missions. – Hire qualified comms specialists to fill distinct roles at each Mission • Professionalize communications roles by creating an official backstop. • Establish Regional Mission hubs for MDM monitoring and reputation management. – Expert communications teams specializing in threat monitoring, alliance building, and implementing reputation-building campaigns • Conduct global public perception polling to understand USAID’s reputation vis-à-vis malign actors. 8 |  |  |
+| --- | --- | --- |
+|  | • Establish a precedent for a minimum of four DOCs at Missions. – Hire qualified comms specialists to fill distinct roles at each Mission • Professionalize communications roles by creating an official backstop. • Establish Regional Mission hubs for MDM monitoring and reputation management. – Expert communications teams specializing in threat monitoring, alliance building, and implementing reputation-building campaigns • Conduct global public perception polling to understand USAID’s reputation vis-à-vis malign actors. |  |
+|  |  | 8 |
 
-• Professionalize communications roles by creating an official backstop.
-
-•    Establish Regional Mission hubs for MDM monitoring and reputation
-     management.
-      – Expert communications teams specializing in threat monitoring, alliance
-         building, and implementing reputation-building campaigns
-
-•    Conduct global public perception polling to understand USAID’s
-     reputation vis-à-vis malign actors.
-                                                                                  8
+[Table 3 as CSV](../tables/batch-2-105-3.csv)
 
 [page 9]
 Fill-in Funding Gaps for Communications Activities at Missions
@@ -157,16 +141,9 @@ believing how important the work is, and what a difference it will make,
                                                                              11
 
 [page 12]
-~~ Kenya Food Security Digital Ad Pilot
-211 USAID trains om Bo
-stg | farmers |=
-ss. [| in Kenya to / =!
-better cope { ==>
-with the s >.
-“Gel drought wh ©
-Ze before the oR’
-ZZ crisis. Bran
-@usaip
+| Kenya Food Security Digital Ad Pilot 12 |  |
+| --- | --- |
+|  | 12 |
 
 [page 13]
 Kenya Food Security Digital Ad Pilot
@@ -220,92 +197,45 @@ Demographics - Age & Gender
                                                                15
 
 [page 16]
-Kenya Food Security Digital Ad Pilot
-on 80%
-#TunasimamaNaKenya all pa
-coming
-_ to Kenya
-“7. for this
-j food
-= crisis.
-L.
-becca
+| Kenya Food Security Digital Ad Pilot 16 |  |
+| --- | --- |
+|  | 16 |
 
 [page 17]
-Which governments or organizations do you think What do you think causes
-might be responsible for creating a food crisis? a food crisis in Kenya?
-China UN
-European Union (EU) Development aid
-African Union (AU) o_o oe
-fos. sanctions on Russia [{*)
-United Nations (UN) — = World Politics”
-U.S. government Other global conflicts
-UN World Food Programme Availability of food
-Ukraine government - Conflicts in Kenya |
-[| Russia's war on Ukraine
-Russian government —_——— =
-Politics in Kenya
-Kenyan politicians Food prices
-0% 20% 40% 60% 0% 20% 40% 60% 80%
-Share in Percentage (%) Share in Percentage (%)
-"7
+| What Causes Food Crisis? 17 |  |
+| --- | --- |
+|  | 17 |
 
 [page 18]
-To what extent do you agree or disagree
-with this statement?
-14%
-Strongly agree (5%
-m7
-Le
-Agree («
-=
-Neither agree
-nor disagree
-Disagree
-Strongly disagree Zz:
-0% 10% 20% 30% 40% 50%
-Share in Percentage (%)
-
-The American People The American
-be omencan eeope work with the Kenyan People stand
-ee government to try to with Kenya
-
-Liseablapat avoid situations where to ensure the
-food in Kenge lack of food becomes a wellbeing of
-ood in Kenya: serious emergency. Kenyans.
-8
+| Views of the US Assistance 18 |  |
+| --- | --- |
+|  | 18 |
 
 [page 19]
-●   TO REMOVE:
-●   And, to do this, we’ve got to address underlying structural communications challenges and better integrate
-    communications to maximize process and outputs. For example, we could:
-      ○    Updating contract clauses to reflect current communications needs at Mission to ensure IP’s produce
-           content that is usable
-      ○    Updating the ADS and FAM to make comms integrated
-      ○    Reclassifying FSN grade levels for communicators
-●   These just skim the surface and the working group is continuing to identify and prioritize.
+| TO REMOVE: |  |  |
+| --- | --- | --- |
+| And, to do this, we’ve got to a | ddress underlying structural communications challenges | and better integrate |
+| communications to maximize process and outputs. For example, we could: |  |  |
+●
+●
 
-                                                                                                                 19
+○ Updating contract clauses to reflect current communications needs at Mission to ensure IP’s produce
+content that is usable
+○ Updating the ADS and FAM to make comms integrated
+○ Reclassifying FSN grade levels for communicators
+● These just skim the surface and the working group is continuing to identify and prioritize.
+
+19
 
 [page 20]
-Communication Needs at Mission Outweigh DOC Capacity
-DOC Responsibilities
-* Provide strategic oversight of communications activities
-¢ Advise Mission leadership
-¢ Organize and support project launches and events
-¢ Draft speeches and press releases
-* Write mission stories
-* Produce videos
-¢ Draft social media posts
-* Manage social media platforms (or collaborate with PAS)
-* Conduct media relations (in collaboration with PAS)
-¢ Actas Mission photographer and videographer
-¢ Actas Mission graphic designer
-48% of DOCs surveyed reported ¢ Train Mission staff and IPs on priority comms topics
-having limited bandwidth . Organize campaigns
-* Commission polls and focus groups
-* Serve as branding and marking experts
+| Communication Needs at Mission Outweigh DOC Capacity DOC Responsibilities • Provide strategic oversight of communications activities • Advise Mission leadership • Organize and support project launches and events • Draft speeches and press releases • Write mission stories • Produce videos • Draft social media posts • Manage social media platforms (or collaborate with PAS) • Conduct media relations (in collaboration with PAS) • Act as Mission photographer and videographer • Act as Mission graphic designer 48% of DOCs surveyed reported • Train Mission staff and IPs on priority comms topics • Organize campaigns having limited bandwidth • Commission polls and focus groups • Serve as branding and marking experts 20 |  |  |
+| --- | --- | --- |
+|  | DOC Responsibilities • Provide strategic oversight of communications activities • Advise Mission leadership • Organize and support project launches and events • Draft speeches and press releases • Write mission stories • Produce videos • Draft social media posts • Manage social media platforms (or collaborate with PAS) • Conduct media relations (in collaboration with PAS) • Act as Mission photographer and videographer • Act as Mission graphic designer • Train Mission staff and IPs on priority comms topics • Organize campaigns • Commission polls and focus groups • Serve as branding and marking experts |  |
+|  |  | 20 |
+
+[Table 9 as CSV](../tables/batch-2-105-9.csv)
 
 [page 21]
-~~ Thank You.
-@usaip
+| Thank You. 21 |  |
+| --- | --- |
+|  | 21 |

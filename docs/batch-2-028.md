@@ -6,23 +6,9 @@
 - Note: Pages without a usable text layer were recognized by OCR.
 
 [page 1]
-@usalp-- —tjle
-: ‘e — eas. P 1s aus
-ee SS SSS
-EC a ee ee
-Se < Sa Se eS,
-DIGITAL DEMOCRACY. ==. . = = =< SS
-ZZ 473 eS Ee SS
-ad “a : _—_ ee ES 5 eg
-fC Ze. =< _—e [SN
-A \ Zu eg a ee Me SSN
-Portfolio Reviews -—= =; ——— ~ NS
-> SOA of po, sits = é feoft z, _ TXe 5 y .  /
-Se
-% “ : Ae ey “+h “< -~ * % 4 ; a ‘a
-7 ee (Oe
-{3 | b ort: th, BP: SS can “i é x Me ts .
-inane ee Ke ie x , Se
+| DIGITAL DEMOCRACY Portfolio Review 1/20/2023 1 |  |
+| --- | --- |
+| 1/20/2023 | 1 |
 
 [page 2]
 AGENDA
@@ -64,55 +50,36 @@ Democracy Portfolio
                                          4
 
 [page 5]
-Staffing across teams (Hub/Spoke); Center Lead:Vera Zakem
-Lorri Meils (DD)
-Adam Schumacher (DD)
-Kris Svengin (IIR)
-Susan Abbott (IIR)
-CSM Lisa Poggiali (DD)
-Jason Swantek (DD)
-Josh Machleder (IIR)
-Ulvi Ismayil (IIR)
-Michael McNulty (IIR and Cybersecurity)
-Stacie Brown
-Carol Sahley
-Julie Denham.
-E&L Chris Grady
-Matthew Baker
+Staffing across teams (Hub/Spoke); Center Lead: Vera Zakem
+
+| TEAM | Center Subject Matter Experts |
+| --- | --- |
+| FO | David Black |
+| DRI | Lorri Meils (DD) Adam Schumacher (DD) Kris Svengin (IIR) Susan Abbott (IIR) |
+| CSM | Lisa Poggiali (DD) Jason Swantek (DD) Josh Machleder (IIR) Ulvi Ismayil (IIR) |
+| GOV | Janine Mans (E-Gov) & Matt Laird |
+| DEPP | Michael McNulty (IIR and Cybersecurity) Stacie Brown Carol Sahley Julie Denham |
+| JRS | Kimberly Brown |
+| E&L | Chris Grady Matthew Baker |
+| Gender | Caroline Hubbard |
+
 5
 
 [page 6]
 Strategic Alignment–Matrix Management
-TEAM         POINTS FOR COLLABORATION
-             –Digital Democracy (ADD)
-DRI          –Information Integrity
 
-             –Digital Democracy (ADD)
-CSM          –Internet Freedom (GIF)
-             –Digital security
-             –Information Integrity
-             –Tech Code of ethics
+| TEAM | POINTS FOR COLLABORATION |
+| --- | --- |
+| DRI | –Digital Democracy (ADD) –Information Integrity |
+| CSM | –Digital Democracy (ADD) –Internet Freedom (GIF) –Digital security –Information Integrity –Tech Code of ethics |
+| GOV | –E-Government and E-Governance |
+| DEPP | –Elections and info integrity –Elections and cybersecurity |
+| JRS | –Atrocity Prevention –Transnational Repression –ADD pilot in Serbia, –HRD protection |
+| PCI | –SEGA Research Award -Partnerships for Democracy initiative |
+| Gender | –Advancing Women’s and Girls’ Civic and Political Leadership Initiative (WPPL) –Digital Democracy (ADD) |
+| E&L | –PIDR Results Framework |
 
-             –E-Government and E-Governance
-GOV
-
-             –Elections and info integrity
-DEPP         –Elections and cybersecurity
-
-             –Atrocity Prevention
-JRS          –Transnational Repression
-             –ADD pilot in Serbia,
-             –HRD protection
-
-             –SEGA Research Award
-PCI          -Partnerships for Democracy initiative
-
-             –Advancing Women’s and Girls’ Civic and Political Leadership Initiative (WPPL)
-Gender       –Digital Democracy (ADD)
-
-             –PIDR Results Framework
-E&L
-                                                                                              6
+6
 
 [page 7]
 Digital Democracy THEMES
@@ -195,9 +162,6 @@ Resource requests
 — Digital Democracy Advisor IPA Support to Vera (1 year) for Vera (in process)
 
 [page 11]
-(¥
-Thank YOU . “a
-
-a
-i ye
-Q&A eg
+| Thank YOU Q&A 1/20/2023 FOOTER GOES HERE 11 |  |
+| --- | --- |
+| 1/20/2023 | 11 |

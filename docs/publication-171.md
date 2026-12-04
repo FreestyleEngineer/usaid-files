@@ -107,13 +107,15 @@ On Fri, Jun 17, 2022 at 2:06 PM Michael Camilleri <mcamilleri@usaid.gov> wrote:
 [page 3]
 I hope this finds you well — especially after the very hectic week in LA!
 
-I wanted to follow-up on our discussion to schedule a meeting where we could dive deeper into the
-Northern Triangle. If possible, we would like to offer Monday, June 27th (perhaps late morning or early
-afternoon EST) to schedule the briefing. I’ve cc’d my colleagues who would attend along with Becky
-Moore to help schedule.
+| I wanted to follow-up on our discussion to schedule a meeting where we could dive deeper into the |  |
+| --- | --- |
+| Northern Triangle. | If possible, we would like to offer Monday, June 27th (perhaps late morning or early |
+| afternoon EST) to schedule the briefing. I’ve cc’d my colleagues who would attend along with Becky |  |
+| Moore to help schedule. |  |
 
 Please let us know if you have any availability to meet and know we look forward to continuing our
 conversation.
 
 Many thanks & best for a great weekend!
+
 Sandy

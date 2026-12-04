@@ -809,161 +809,196 @@ Based on over 30 years of experience in the information integrity space, USAID p
 countries worldwide, which total approximately $150 million- USAID has adopted some of the
 following best practices:
 
-   ●​ Empower local actors. USAID advocates that the best way to counter disinformation and
-      defend against adverse influence campaigns is to strengthen local actors, whether it’s media
-      practitioners/content creators, including bloggers, citizen journalists, influencers, or journalists
-      who provide fact-based, ethical, high-quality news and information; or actors focusing on
-      strengthening resilience of the information space, such as troll hunters, data scientists, media
-      literacy educators, or civil society activists. Where the government demonstrates robust respect
-      for freedom of expression, USAID also works with government counterparts efforts to
-      responsibly consider regulatory frameworks in support of information integrity.
-   ●​ Long term approaches: USAID tailors its approach to the informational domain based on
-      context of the environment and the nature of the disinformation problem. While USAID has
-      the capability to apply shorter term solutions such as for stabilization activities and to counter
-      COVID, USAID is also uniquely positioned to apply long-term approaches in which programs
-      typically last from 5-10 years.
-   ●​ Holistic approach addressing information supply, information demand, and enabling
-      conditions.
-           ○​ Information Supply: USAID’s systemic approach to information ecosystems supports:
-                   ■​ Professionalize newsrooms to provide trusted, reliable, fact-based information
-                        in new distribution modes that respond to audience needs;
-                   ■​ Increase community participation in media;
-                   ■​ Support journalist safety and security; including physical, digital,
-                        psychosocial, and legal protections);
-                   ■​ Increase the financial viability and sustainability of media: professionalize
-                        business operations, develop business models, advance fair, equitable markets.
-           ○​ Information Demand: USAID builds public demand for high quality, independent
-               reporting through media and digital literacy programming that helps audiences to be
-               more critical consumers of information; to be safe online and understand principles of
-               digital citizenship, to understand the watchdog role of the press in a liberal democracy;
-               and to understand how information manipulation works. USAID activities:
-                   ■​ Integrate media literacy programming into the formal educational curriculum;
-                        ○ Support smaller community-based media literacy programming (workshops
-                        in libraries, religious institutions, etc.);
-                   ■​ Support media literacy public awareness campaigns (online and offline);
-                        including social impact entertainment programming.
-           ●​ Strengthening an enabling legal and regulatory environment for media, access to
-               information, and freedom of expression: USAID activities:
-                   ○​ Promote the growth of a more competitive, rights-respecting, and quality media
-                        marketplace, while allowing the sector to fulfill its function as a watchdog of
-                        democratic society without fear of legal sanction;
-                   ○​ Create an operating environment media not captured by political/financial elites;
-                        ○ Support legal and regulatory environments that balance freedom of expression
-                        with security issues and creates an atmosphere free of intimidation and
+● Empower local actors. USAID advocates that the best way to counter disinformation and
+defend against adverse influence campaigns is to strengthen local actors, whether it’s media
+practitioners/content creators, including bloggers, citizen journalists, influencers, or journalists
+who provide fact-based, ethical, high-quality news and information; or actors focusing on
+strengthening resilience of the information space, such as troll hunters, data scientists, media
+literacy educators, or civil society activists. Where the government demonstrates robust respect
+for freedom of expression, USAID also works with government counterparts efforts to
+responsibly consider regulatory frameworks in support of information integrity.
+● Long term approaches: USAID tailors its approach to the informational domain based on
+context of the environment and the nature of the disinformation problem. While USAID has
+the capability to apply shorter term solutions such as for stabilization activities and to counter
+COVID, USAID is also uniquely positioned to apply long-term approaches in which programs
+typically last from 5-10 years.
+● Holistic approach addressing information supply, information demand, and enabling
+conditions.
+| Information Supply: USAID’s systemic approach to information ecosystems support |  |  |  |
+| --- | --- | --- | --- |
+|  | Professionalize newsrooms to provide trusted, reliable, fact-based informatio |  |  |
+|  | in | new distribution modes that respond to audience needs; |  |
+|  | Increase community participation in media; |  |  |
+|  | Support journalist safety and security; including physical, digital, |  |  |
+|  | psychosocial, |  | and legal protections); |
+|  | Increase the financial viability and sustainability of media: professionalize |  |  |
 
-                                                                                       -             20/28
+[Table 1 as CSV](../tables/batch-2-066-1.csv)
+○
+
+business operations, develop business models, advance fair, equitable markets.
+○ Information Demand: USAID builds public demand for high quality, independent
+reporting through media and digital literacy programming that helps audiences to be
+| more | critical consumers of information; to be safe online and understand principles of |
+| --- | --- |
+| digital | citizenship, to understand the watchdog role of the press in a liberal democracy |
+| and to | understand how information manipulation works. USAID activities: |
+
+| Integrate media literacy programming into the formal educational curriculum; |  |
+| --- | --- |
+| ○ Support smaller community-based media literacy programming (workshops |  |
+| in | libraries, religious institutions, etc.); |
+| Support media literacy public awareness campaigns (online and offline); |  |
+| including social impact entertainment programming. |  |
+■
+
+■
+
+● Strengthening an enabling legal and regulatory environment for media, access to
+information, and freedom of expression: USAID activities:
+○ Promote the growth of a more competitive, rights-respecting, and quality media
+marketplace, while allowing the sector to fulfill its function as a watchdog of
+democratic society without fear of legal sanction;
+○ Create an operating environment media not captured by political/financial elites;
+○ Support legal and regulatory environments that balance freedom of expression
+-
+with security issues and creates an atmosphere free of intimidation and
+
+20/28
 
 [page 21]
 FOR OFFICIAL USE ONLY
 
-           harassment/violence against journalists.
-●​ Targeted Counter-Disinformation programming Interventions to counter
-   disinformation are embedded in USAID’s media, elections, and peace-building
-   programming and maintain USAID’s commitment to development programming to
-   support democratic principles. USAID has piloted and adopted interventions into the
-   landscape of approaches for support to resilient information ecosystems. Commonly
-   programmed initiatives include:
-       ○​ Media literacy: building demand for fact-based media through educational
-           programs and public campaigns that enable people to access, critically evaluate,
-           and create or manipulate media.
-       ○​ Fact checking: supporting organizations and networks that seek to verify
-           sometimes factual information, in order to promote the veracity and correctness
-           of reporting.
-       ○​ Investigative journalism: supporting newsrooms reporting deeply into crime and
-           corruption, including into malign actors engaging in disinformation and influence
-           operations.
-       ○​ Platform accountability: support to local civic groups and academia to engage
-           with social media platforms to compel them to take responsibility and be
-           accountable for the impacts of their own policies and actions to manipulate, rank,
-           filter, moderate and take down content or user accounts, in a particular country
-           context.
-       ○​ Alternative narrative messaging campaigns: support to citizen-led
-           communications efforts that seek to help audiences find common ground
-           independently from fact/counter-fact debates that overwhelm the political and
-           social dialogues.
-       ○​ Counter-disinformation hubs: support for establishment or operations of units
-           to coordinate government, civil society, and industry activities. Efforts have
-           included the provision of academic and think tank expertise, equipment and
-           software.
+harassment/violence against journalists.
+| Targeted Counter-Disinformation programming Interventions to counter |  |  |  |
+| --- | --- | --- | --- |
+| disinformation are | embedded in USAID’s media, elections, and peace-building |  |  |
+| programming and maintain USAID’s |  |  |  |
+| support democratic principles. USAID has piloted |  | and adopted interventions into th |  |
+| landscape of approaches for support to resilient information |  |  | ecosystems. Commonly |
+| programmed initiatives include: |  |  |  |
+●
 
-●​ Government Strategic Communications: assistance to enable our host
-   government counterparts to more effectively and forthrightly engage with
-   their relevant audiences, in line with democratic principles of access to
-   information.
-●​ Research: both as a diagnostic for programming as well as for public
-   awareness to understand the prevalence, networks, dynamics or
-   perceptions of information disorder, or to independently inform
-   monitoring/evaluation/learning of interventions. Information diagnostics
-   are conducted and shared among program partners to understand
-   information ecosystems, monitor audiences, analyze the content they are
-   consuming and understand disinformation contents’ resonance and
-   influence.
-●​ Integrating Media with Community projects. A frequent objective of
-   disinformation is the confusion of truth, in an attempt to promote apathy. If
-   the truth cannot be known then why try to make a difference as an
-   individual or a group? USAID has demonstrated in multiple contexts that
-   when local media is supported in parallel with tangible agency-advancing
-   community projects, the effects of this disinformation can be mitigated and
-   local agency can be inspired.
-●​ Supporting Verifiable Information. At a local level USAID has
+| Media literacy: | building demand for fact-based media through educational |
+| --- | --- |
+| programs and | ublic campaigns that enable p |
+○
 
-                                                                           -
-   demonstrated that information integrity and resilience can be effectively
-                                                                                       21/28
+and create or manipulate media.
+○ Fact checking: supporting organizations and networks that seek to verify
+sometimes factual information, in order to promote the veracity and correctness
+of reporting.
+○ Investigative journalism: supporting newsrooms reporting deeply into crime and
+corruption, including into malign actors engaging in disinformation and influence
+operations.
+○ Platform accountability: support to local civic groups and academia to engage
+with social media platforms to compel them to take responsibility and be
+accountable for the impacts of their own policies and actions to manipulate, rank,
+filter, moderate and take down content or user accounts, in a particular country
+context.
+○ Alternative narrative messaging campaigns: support to citizen-led
+communications efforts that seek to help audiences find common ground
+independently from fact/counter-fact debates that overwhelm the political and
+social dialogues.
+○ Counter-disinformation hubs: support for establishment or operations of units
+to coordinate government, civil society, and industry activities. Efforts have
+included the provision of academic and think tank expertise, equipment and
+software.
+
+● Government Strategic Communications: assistance to enable our host
+government counterparts to more effectively and forthrightly engage with
+their relevant audiences, in line with democratic principles of access to
+information.
+● Research: both as a diagnostic for programming as well as for public
+awareness to understand the prevalence, networks, dynamics or
+perceptions of information disorder, or to independently inform
+monitoring/evaluation/learning of interventions. Information diagnostics
+are conducted and shared among program partners to understand
+information ecosystems, monitor audiences, analyze the content they are
+consuming and understand disinformation contents’ resonance and
+influence.
+● Integrating Media with Community projects. A frequent objective of
+disinformation is the confusion of truth, in an attempt to promote apathy. If
+the truth cannot be known then why try to make a difference as an
+individual or a group? USAID has demonstrated in multiple contexts that
+when local media is supported in parallel with tangible agency-advancing
+community projects, the effects of this disinformation can be mitigated and
+local agency can be inspired.
+● Supporting Verifiable Information. At a local level USAID has -
+demonstrated that information integrity and resilience can be effectively
+
+21/28
 
 [page 22]
 FOR OFFICIAL USE ONLY
 
-   enhanced when local media addresses local specific, tangible conditions.
-●​ Understanding the information-conflict nexus. USAID’s use a ‘do no
-   harm approach’ to programming in the information domain. Operating in
-   the information domain presents unique risks to USAID, its partners,
-   beneficiaries, and the communities and societies where USAID operates.
-   To avoid harm, USAID embraces a conflict sensitive approach tailored to
-   digital development and media programming - taking steps to thoroughly
-   analyze conflict dynamics and the role of the information domain in
-   shaping these dynamics, exploring where and how USAID’s intended
-   interventions will interact with these dynamics, and adapting the agency’s
-   programming approaches to appropriately minimize potential for adverse
-   impacts to the Agency, its partners, and its beneficiaries. Particular risks
-   unique to operating in this space include cyber and information security,
-   digital privacy, and the co-opting of media programming by third parties to
-   fuel disinformation and narratives for violence. Adaptation and mitigation
-   approaches may include digital literacy programming, technological
-   safeguards, interagency coordination, and integrating program components
-   specifically designed to conduct continuous analysis of evolving threats
-   and vulnerabilities in a given context.
-●​ Understanding society values, information ecosystems & content
-   analysis. USAID has contracting mechanisms which permit the rapid and
-   flexible application of grants under contract to iteratively program and
-   partner in complex environments. Systemic threats to information integrity
-   and resilience, including social media’s algorithmic targeting, the
-   influence of politicized falsehoods, and audiences’ proclivity for
-   emotional responses are beyond USAID’s ability to impact within the
-   timeframe of our programs’ engagement. However, with a grounded
-   understanding of a society’s values and information ecosystem, continuous
-   audiences research, content analysis and the collection of participant
-   feedback, USAID has demonstrated that iterative, targeted and
-   strategically-linked engagements can be effective.
-        ○​ The data and monitoring enables activities to manage and mitigate
-            disinformation.
-        ○​ Audience and influencer research allows the effective targeting of
-            media and digital literacy of key actors.
-        ○​ Content monitoring empowers alternative narratives that reframe
-            legitimate community grievances and solutions without reference
-            to the belligerents’ perspective or “facts.”
-        ○​ Building on the work of behavior and norm changing
-            communications, an understanding of a society's values enable
-            social impact entertainment content to creatively and subtly
-            advance our strategic, and our local partners’ specific
-            communication efforts.
-        ○​ The development of specific creative and technical skills related to
-            media is necessary for local partners to engage effectively with
-            robust and dynamic information ecosystems. These skills can be
-            developed and strengthened over time by networking local
-            partners and funding opportunities for peer-to-peer learning.
+enhanced when local media addresses local specific, tangible conditions.
+● Understanding the information-conflict nexus. USAID’s use a ‘do no
+harm approach’ to programming in the information domain. Operating in
+the information domain presents unique risks to USAID, its partners,
+beneficiaries, and the communities and societies where USAID operates.
+To avoid harm, USAID embraces a conflict sensitive approach tailored to
+digital development and media programming - taking steps to thoroughly
+analyze conflict dynamics and the role of the information domain in
+shaping these dynamics, exploring where and how USAID’s intended
+interventions will interact with these dynamics, and adapting the agency’s
+programming approaches to appropriately minimize potential for adverse
+impacts to the Agency, its partners, and its beneficiaries. Particular risks
+unique to operating in this space include cyber and information security,
+digital privacy, and the co-opting of media programming by third parties to
+fuel disinformation and narratives for violence. Adaptation and mitigation
+approaches may include digital literacy programming, technological
+safeguards, interagency coordination, and integrating program components
+specifically designed to conduct continuous analysis of evolving threats
+and vulnerabilities in a given context.
+● Understanding society values, information ecosystems & content
+analysis. USAID has contracting mechanisms which permit the rapid and
+| flexible application of grants under contract |  |  | to iteratively program and |  |  |
+| --- | --- | --- | --- | --- | --- |
+| partner in complex environments. | S | ystemic threats to |  | information | integrity |
 
-                                                                          -       22/28
+and resilience, including social media’s algorithmic targeting, the
+| influence of politicized | falsehoods, and audiences’ proclivity for |  |
+| --- | --- | --- |
+| emotional responses are beyond USAID’s ability to |  | impact within the |
+| timeframe of our programs’ engagement. However, with a grounded |  |  |
+| understanding of a society’s values and information ecosystem, continuous |  |  |
+
+| research |  |
+| --- | --- |
+| USAID has demonstrated that | iterative, targeted and |
+audiences participant
+feedback,
+strategically-linked engagements can be effective.
+| The data and monitoring enables activities to manage and mitigate |  |
+| --- | --- |
+| disinformation. |  |
+| Audience and influencer research allows the effective targeting of |  |
+| media and digital | literacy of key actors. |
+| Content monitoring empowers alternative narratives that r |  |
+○
+
+○
+
+○
+legitimate community grievances and solutions without reference
+to the belligerents’ perspective or “facts.”
+○ Building on the work of behavior and norm changing
+communications, an understanding of a society's values enable
+social impact entertainment content to creatively and subtly
+advance our strategic, and our local partners’ specific
+communication efforts.
+| The development of specific creative and technical skills related to |  |  |  |
+| --- | --- | --- | --- |
+| media is necessary for |  | local partners to engage effectively with |  |
+| robust and dynamic information ecosystems. |  |  | These skills can be |
+| developed and strengthened over time by networking loca |  |  |  |
+| partners | and funding opportunities for peer-to-peer learning. |  |  |
+○
+
+-
+
+22/28
 
 [page 23]
 FOR OFFICIAL USE ONLY
@@ -971,54 +1006,30 @@ FOR OFFICIAL USE ONLY
                         -   23/28
 
 [page 24]
-Ye>R: 6 ¥FICM± US£ 6l(LY
+Ye>R: 6¥FICM± US£ 6l(LY
 
 Tab 5 - Database of USAID mis/dis/mat-information programming (in
+
 process)
 
 Disinformation Activity Data Sheet - Summary
 
-Activity Type                   Definition
+| Activity Type | Definition |
+| --- | --- |
+| Fact Checking | Fact-checking is a process that seeks to verify sometimes factual information, in order to promote the veracity and correctness of reporting. Fact-checking can be conducted before or after the text is published or otherwise disseminated. |
+| Investigative Journalism | Investigative journalism is a form of journalism in which reporters deeply investigate a single topic of interest, such as serious crimes, political corruption, or corporate wrongdoing. |
+| Legal and Regulatory | Support to Government or Civil Society to ensure international and democratic norms and principles of FoE, FoAssociation, FoAI, and HR are respected |
+| Alternative Narratives | Communications efforts that seeks to help audiences find common ground independently from fact/counter-fact debates that overwhelm the political and social dialouges. |
+| Media Literacy/Public Education | Media literacy encompasses the practices that allow people to access, critically evaluate, and create or manipulate media. |
+| Platform Accountability | Actions to compel social media platforms to take responsibility and be accountable for their own actions to manipulate, rank, filter, moderate and take down content or user accounts. |
+| Research | Undertaken to understand the prevelence, networks, dynamics or perceptions of information disorder, or to independently inform MEL of interventions |
+| Media Development | Complex support to independent media (includes legal and regulatory, newsroom support, safety I security, participation, etc.) |
+| Disinformation Hubs | Support for the establisment or operations of units or coordintion functions coordinating government, civil society and industry activities |
+| Strategic Communications Messaging | Partnering with local governments to strengthen social and behavior change communications |
 
-                                Fact-checking is a process that seeks to verify sometimes
-                                factual information, in order to promote the veracity and
-                                correctness of reporting. Fact-checking can be conducted before
-Fact Checking                   or after the text is published or otherwise disseminated.
+[Table 11 as CSV](../tables/batch-2-066-11.csv)
 
-                                Investigative journalism is a form of journalism in which reporters
-                                deeply investigate a single topic of interest, such as serious
-Investigative Journalism        crimes, political corruption, or corporate wrongdoing.
-
-                                Support to Government or Civil Society to ensure international
-                                and democratic norms and principles of FoE, FoAssociation,
-Legal and Regulatory            FoAI , and HR are respected
-
-                                Communications efforts that seeks to help audiences find
-                                common ground independently from fact/counter-fact debates
-Alternative Narratives          that overwhelm the political and social dialouges.
-
-                                Media literacy encompasses the practices that allow people to
-Media Literacy/Public Education access, critically evaluate, and create or manipulate media.
-
-                                Actions to compel social media platforms to take responsibility
-                                and be accountable for their own actions to manipulate, rank,
-Platform Accountability         filter, moderate and take down content or user accounts.
-
-                                Undertaken to understand the prevelence, networks, dynamics
-                                or perceptions of information disorder, or to independently inform
-Research                        MEL of interventions
-
-                                Complex support to independent media (includes legal and
-                                regulatory, newsroom support, safety I security, participation,
-Media Development               etc. )
-
-                                Support for the establisment or operations of units or coordintion
-                                functions coordinating government, civil society and industry
-Disinformation Hubs             activities
-
-Strategic Communications        Partnering with local governments to strengthen social and
-Messaging                       behavior change communications
-                                                                                                      24/28
+24/28
 
 [page 25]
 FOR OFFICIAL USE ONLY
@@ -1133,19 +1144,22 @@ USG Glossary for Resilience:
 [page 28]
 FOR OFFICIAL USE ONLY
 
-       resilience - the ability to prepare for and adapt to changing conditions and withstand and
-       recover rapidly from disruptions. Resilience the ability to withstand and recover from
-       deliberate attacks, accidents, or naturally occurring threats or incidents. (SOURCE ‐
-       White House, PPD 21 Critical Infrastructure Security and Resilience, Terms)
+|  |  | resilience - the ability to prepare for and adapt to changing conditions and withstand and |
+| --- | --- | --- |
+|  |  | recover rapidly from disruptions. Resilience the ability to withstand and recover from |
+|  |  | deliberate attacks, accidents, or naturally occurring threats or incidents. (SOURCE ‐ |
+|  |  | White House, PPD 21 Critical Infrastructure Security and Resilience, Terms) |
+|  |  | resilience/ community resilience - A community's ability to withstand and recover-in both |
+|  |  | the short and long terms-from adversity, such as a natural disaster or terrorist attack. |
+| Disinformation Resilience Index. |  |  |
+|  | ● ‘disinformation resilience’ is the adaptability of states, societies, and individuals to |  |
+|  | political, economic, and societal intentional pressure and falsehood spread in various |  |
+|  | formats of media, including TV, radio, print and online media, (and) social media, to |  |
+|  | influence political and economic decisions, including thought targeting particular |  |
+|  | vulnerable groups’. |  |
 
-       resilience/ community resilience - A community's ability to withstand and recover-in both
-       the short and long terms-from adversity, such as a natural disaster or terrorist attack.
+[Table 12 as CSV](../tables/batch-2-066-12.csv)
 
-Disinformation Resilience Index.
-    ●​ ‘disinformation resilience’ is the adaptability of states, societies, and individuals to
-        political, economic, and societal intentional pressure and falsehood spread in various
-        formats of media, including TV, radio, print and online media, (and) social media, to
-        influence political and economic decisions, including thought targeting particular
-        vulnerable groups’.
+-
 
-                                                                                 -            28/28
+28/28

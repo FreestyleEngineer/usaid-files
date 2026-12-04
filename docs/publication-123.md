@@ -223,21 +223,23 @@ default is disclosure. Most of them are likely to get turned over.
 Let me explain what | mean by that.
 
 [page 6]
-So, what do I mean by keep it factual? No buzzwords, especially in CNs and consult notes
-because It is likely to result in follow up questions and holds. Keep it factual. Keep it out of the
-Washington Post. At the end of the day USAID is trying to promote access to factual,
-trustworthy information which is essential to the health of a democracy and sustainable
-development outcomes across all sectors, and protect freedom of expression. Make clear
-USAID is doing the same bread and butter development work that Congress has been
-authorizing for years.
-    ● No DOD- style threat language that suggests ordinary citizens are a threat
-    ● Due to first amendment legal considerations, any USAID work in this space must be
-       viewpoint neutral. USAID cannot be perceived to be policing public opinion or
-       categorizing all negative views of USAID's work as misinformation.
-           ○ What does viewpoint neutral mean? People are allowed to say bad things about
-                USAID and its work. People are allowed to speculate about the USG’s
-                motivations even if they are wrong. USAID cannot make decisions based on
-                viewpoints of the speaker.
+| So, what do I mean by keep it factual? No buzzwords, especially in CNs and consult notes |  |
+| --- | --- |
+| because It is likely to result in follow up questions and holds. Keep it factual. Keep it out of the |  |
+| Washington Post. At the end of the day USAID is trying to promote access to factual, |  |
+| trustworthy information which is essential to the health of a democracy and sustainable |  |
+| development outcomes across all sectors, and protect freedom of expression. Make clear |  |
+| USAID is doing the same bread and butter development work that Congress has been |  |
+| authorizing for years. |  |
+|  | ● No DOD- style threat language that suggests ordinary citizens are a threat |
+
+● Due to first amendment legal considerations, any USAID work in this space must be
+viewpoint neutral. USAID cannot be perceived to be policing public opinion or
+categorizing all negative views of USAID's work as misinformation.
+○ What does viewpoint neutral mean? People are allowed to say bad things about
+USAID and its work. People are allowed to speculate about the USG’s
+motivations even if they are wrong. USAID cannot make decisions based on
+viewpoints of the speaker.
 
 Follow the guidance- The FAQs go through a wide range of specific scenarios and capture
 most of the situations that come up.
@@ -371,28 +373,29 @@ standing to bring the litigation which was about USG interactions with social me
 The answer? No change for now. Continue to follow the guidance. There are other cases still
 pending before the supreme court regarding USG interactions with social media companies. If
 there are any changes we will let you know.
+| ● Two -USAID can continue to work with social media and tech companies. For activities |  |
+| --- | --- |
+| that do not involve content moderation, it is largely business as usual. But for matters |  |
+| touching on content moderation, follow the guidance and coordinate closely with GC. |  |
+|  | ○ |
+| ● |  |
 
-   ●   Two -USAID can continue to work with social media and tech companies. For activities
-       that do not involve content moderation, it is largely business as usual. But for matters
-       touching on content moderation, follow the guidance and coordinate closely with GC.
-           ○
-   ●
-   ●   If possible, stick to flagging general issues or trends or discussion of what the platform
-       and USAID are doing programmatically or via policy to address those issues or trends
-       and redirect or table anything that is potentially a landmine or complicated.
-   ●   Three- As the guidance explains, Congress directed USAID to counter disinformation
-       and specifically appropriated funds for it under Section 7032(g) of the FY 2023
-       Appropriations Act.
-   ●   The third point is important to remember because there has been some Hill scrutiny on
-       work to combat disinformation (or information manipulation as I believe we are now
-       calling it). Some members of Congress support it and some do not.
-   ●   Other dos and don’ts. Practice good document hygiene. Write your emails and gchats as
-       if you expect them to get FOIA’d or requested by the Hill. Remember there are some
-       exceptions, but the default is disclosure.
-   ●   With increased congressional scrutiny in the form of a House Judiciary Committee
-       inquiry that does not look like it is going away anytime soon and legal challenges
-       regarding this work, Mission staff in particular have asked for (1) clarification on and
-       definitions of the terms USAID uses in this realm and (2) clarification on whether and
+● If possible, stick to flagging general issues or trends or discussion of what the platform
+and USAID are doing programmatically or via policy to address those issues or trends
+and redirect or table anything that is potentially a landmine or complicated.
+● Three- As the guidance explains, Congress directed USAID to counter disinformation
+and specifically appropriated funds for it under Section 7032(g) of the FY 2023
+Appropriations Act.
+● The third point is important to remember because there has been some Hill scrutiny on
+work to combat disinformation (or information manipulation as I believe we are now
+calling it). Some members of Congress support it and some do not.
+● Other dos and don’ts. Practice good document hygiene. Write your emails and gchats as
+if you expect them to get FOIA’d or requested by the Hill. Remember there are some
+exceptions, but the default is disclosure.
+● With increased congressional scrutiny in the form of a House Judiciary Committee
+inquiry that does not look like it is going away anytime soon and legal challenges
+regarding this work, Mission staff in particular have asked for (1) clarification on and
+definitions of the terms USAID uses in this realm and (2) clarification on whether and
 
 [page 10]
 how to engage with technology companies. The draft guidance in Tab 1 attempts to
@@ -440,45 +443,47 @@ Updated Set of Topline Points
         Vullo) and there is intense scrutiny from the Hill. General use of social media to further
 
 [page 11]
-USAID’s work is not impacted. The issues are typically arising either with content
-       moderation or social media scraping issues.
-         ○ For content moderation it’s arising when or proposals to hide or take down
-             content for various reasons or when staff or leadership want to sit down with the
-             Metas of the world and ask them about how they are, for example, reacting to
-             address criticism of their trusted partners program or combat violence online in x
-             or y country. I helped GC draft some FAQs on content moderation based on a
-             bunch of scenarios received from field and USAID/W staff that hyperlinks to State
-             and White House guidance. The FAQs advise that all work with social media
-             companies should follow the guidance and be coordinated closely with GC.
-         ○ For social media scraping where AI or tech is used to scrape info on the internet
-             about what people are saying about USAID and take action. The legal issue is
-             that the privacy act prohibits the USG from collecting info about how US citizens
-             exercise their 1st amendment rights without consent. These scraping tools
-             typically cannot tell the difference b/x
-   ● Although the administration is forward leaning on combatting disinformation, there has
-     been intense Hill scrutiny on work to combat disinformation or information manipulation.
-     Some members of Congress support that work and some do not. The agency is rolling
-     out guidance to the field, but the 2024
-    ● For work Three- As the guidance explains, Congress directed USAID to counter
-       disinformation and specifically appropriated funds for it under Section 7032(g) of the
-       FY 2023 Appropriations Act.
-    ● That third point is important to remember because there has been some Hill scrutiny
-       on work to combat disinformation or information manipulation. Some members of
-       Congress support that work and some do not.
-    ● USAID received a letter from Congressman Jordan, Chairman of the Judiciary
-       Committee, requesting documents and asking questions about USAID's work on
-       disinformation and content moderation, specifically as it relates to the civil liberties of
-       American citizens. USAID sent a response letter explaining that the agency works
-       exclusively overseas. There will likely be more LPA engagement with the Hill about
-       the letter in the near future. USAID's new investigations counsel, Graham Markiewicz,
-       who is splitting his time between GC and LPA, is helping coordinate USAID’s
-       response to the Jim Jordan letter.
-    ● Thanks for your time. I also dropped the link to the GC guidance in the chat for ease of
-       reference.
+|  | USAID’s work is not impacted. The issues are typically arising either with content |  |  |
+| --- | --- | --- | --- |
+|  | moderation or social media scraping issues. |  |  |
+|  |  | ○ For content moderation it’s arising when or proposals to hide or take down |  |
+|  |  | content for various reasons or when staff or leadership want to sit down with the |  |
+|  |  | Metas of the world and ask them about how they are, for example, reacting to |  |
+|  |  | address criticism of their trusted partners program or combat violence online in x |  |
+|  |  | or y country. I helped GC draft some FAQs on content moderation based on a |  |
+|  |  | bunch of scenarios received from field and USAID/W staff that hyperlinks to State |  |
+|  |  | and White House guidance. The FAQs advise that all work with social media |  |
+|  |  | companies should follow the guidance and be coordinated closely with GC. |  |
+|  |  | ○ For social media scraping where AI or tech is used to scrape info on the internet |  |
+|  |  | about what people are saying about USAID and take action. The legal issue is |  |
+|  |  | that the privacy act prohibits the USG from collecting info about how US citizens |  |
+|  |  | exercise their 1st amendment rights without consent. These scraping tools |  |
+|  |  | typically cannot tell the difference b/x |  |
+| ● Although the administration is forward leaning on combatting disinformation, there has |  |  |  |
+| been intense Hill scrutiny on work to combat disinformation or information manipulation. |  |  |  |
+| Some members of Congress support that work and some do not. The agency is rolling |  |  |  |
+| out guidance to the field, but the 2024 |  |  |  |
+|  | ● For work Three- As the guidance explains, Congress directed USAID to counter |  |  |
+|  | disinformation and specifically appropriated funds for it under Section 7032(g) of the |  |  |
+|  | FY 2023 Appropriations Act. |  |  |
+|  | ● That third point is important to remember because there has been some Hill scrutiny |  |  |
+|  | on work to combat disinformation or information manipulation. Some members of |  |  |
+|  | Congress support that work and some do not. |  |  |
+|  | ● USAID received a letter from Congressman Jordan, Chairman of the Judiciary |  |  |
+|  | Committee, requesting documents and asking questions about USAID's work on |  |  |
+|  | disinformation and content moderation, specifically as it relates to the civil liberties of |  |  |
+|  | American citizens. USAID sent a response letter explaining that the agency works |  |  |
+|  | exclusively overseas. There will likely be more LPA engagement with the Hill about |  |  |
+|  | the letter in the near future. USAID's new investigations counsel, Graham Markiewicz, |  |  |
+|  | who is splitting his time between GC and LPA, is helping coordinate USAID’s |  |  |
+|  | response to the Jim Jordan letter. |  |  |
+|  | ● Thanks for your time. I also dropped the link to the GC guidance in the chat for ease of |  |  |
+|  | reference. |  |  |
+|  |  |  | If you have any questions about engaging with |
+|  | social media companies or the GC Guidance please feel free to reach out to me or to |  |  |
+|  | Jahn Olsen. |  |  |
 
-                                         If you have any questions about engaging with
-         social media companies or the GC Guidance please feel free to reach out to me or to
-         Jahn Olsen.
+[Table 3 as CSV](../tables/publication-123-3.csv)
 
 Supreme Court Notes on Murthy v. Missouri
 DA Coleman’s Truepoint talking points
@@ -488,42 +493,43 @@ Copy of IRC Briefer with A/AID- Highlights StartComms in a useful way
 USAID Products about how it is dealing with content moderation
 
 Tips
-    ●  No clickbait or buzzwords. Make it factual, not spicy. Describe what the activity does in
-       plain English.
-   ● If the language potentially veers into landmines
-   ● Recommend adding a reference to or framing in terms of foreign malign influence or foreign state or
-       non-state actors abroad given limitations in the FY 2024 appropriations act.
-   ● Make sure commonly agreed upon definitions of misinformation are being used. Define
-       misinformation in the context. For example, is it malign actor information from the
-       Kremlin?
-   ● Due to first amendment legal considerations, any USAID work in this space must be
-       viewpoint neutral. USAID cannot be perceived to be policing public opinion or
-       categorizing all negative views of USAID's work as misinformation.
-           ○ What does viewpoint neutral mean? People are allowed to say bad things about
-               USAID and its work. People are allowed to speculate about the USG’s
-               motivations even if they are wrong. USAID cannot make decisions based on
-               viewpoints of the speaker.
-           ○
+● No clickbait or buzzwords. Make it factual, not spicy. Describe what the activity does in
+plain English.
+● If the language potentially veers into landmines
+● Recommend adding a reference to or framing in terms of foreign malign influence or foreign state or
+non-state actors abroad given limitations in the FY 2024 appropriations act.
+● Make sure commonly agreed upon definitions of misinformation are being used. Define
+misinformation in the context. For example, is it malign actor information from the
+Kremlin?
+● Due to first amendment legal considerations, any USAID work in this space must be
+viewpoint neutral. USAID cannot be perceived to be policing public opinion or
+categorizing all negative views of USAID's work as misinformation.
+○ What does viewpoint neutral mean? People are allowed to say bad things about
+USAID and its work. People are allowed to speculate about the USG’s
+motivations even if they are wrong. USAID cannot make decisions based on
+viewpoints of the speaker.
+○
 Topline Guidance for Communications with Social Media Platforms
 Topline GC guidance: If the conversation veers toward discussions about having specific posts
-or content removed, retained, posted, or promoted, USAID should redirect the conversation. If
-possible, stick to flagging general issues or trends or discussion of what the platform and USAID
-are doing programmatically or via policy to address those issues or trends and redirect or table
-anything that is potentially a landmine or complicated.
+|  | oted, USAID should redirect the conversation. If |
+| --- | --- |
+| possible, stick to flagging general issues or trends or discussion of what the platform and USAID |  |
+| are doing programmatically or via policy to address those issues or trends and redirect or table |  |
+| anything that is potentially a landmine or complicated. |  |
 
 Guidance from GC
-Thank you for your patience. My understanding from your email is that Meta sent an email to
-your leadership, Marcela Escobari and Mileydi Guilarte, requesting that they meet with Meta’s
-Public Policy Director for Meta in Mexico, Central America, and the Caribbean while he is in DC
-in early April to provide an overview of their key workstreams, including an update on Meta
-initiatives in the region, how they are addressing the root cause of migration, and election
-integrity. I think it would be fine for USAID to take this meeting.
-
-I would recommend a couple general guardrails: Prep talking points or a briefer. If no such
-documents are prepared I recommend flagging one key landmine for your principals. If the
-conversation veers toward discussions about having specific posts or content removed,
-retained, posted, or promoted, redirect. If possible, stick to flagging general issues or trends or
-discussion of what Meta and USAID are doing programmatically or via policy to address those
+| Thank you for your patience. My understanding from your email is that Meta sent an email to |  |
+| --- | --- |
+| your leadership, Marcela Escobari and Mileydi Guilarte, requesting that they meet with Meta’s |  |
+| Public Policy Director for Meta in Mexico, Central America, and the Caribbean while he is in DC |  |
+| in early April to provide an overview of their key workstreams, including an update on Meta |  |
+| initiatives in the region, how they are addressing the root cause of migration, and election |  |
+| integrity. I think it would be fine for USAID to take this meeting. |  |
+| I would recommend a couple general guardrails: | Prep talking points or a briefer. If no such |
+| documents are prepared I recommend flagging one key landmine for your principals. If the |  |
+| conversation veers toward discussions about having specific posts or content removed, |  |
+| retained, posted, or promoted, redirect. If possible, stick to flagging general issues or trends or |  |
+| discussion of what Meta and USAID are doing programmatically or via policy to address those |  |
 
 [page 13]
 issues or trends and redirect or table anything that is potentially a landmine or complicated.
@@ -567,33 +573,33 @@ there is a possibility that those discussions might touch on content moderation.
 | want to highlight the 3 key points from the guidance.
 
 [page 14]
-●   One - General use of social media is not restricted. USAID or implementing partner
-          use of social media accounts to promote USAID activities or their own, non-USAID
-          funded, activities is not impacted.
-      ●   Two -USAID can continue to work with social media companies. For activities that do
-          not involve content moderation, it is largely business as usual. But for matters
-          touching on content moderation, please follow the guidance and coordinate closely
-          with GC.
-      ●   Three- As the guidance explains, Congress directed USAID to counter disinformation
-          and specifically appropriated funds for it under Section 7032(g) of the FY 2023
-          Appropriations Act.
-      ●   That third point is important to remember because there has been some Hill scrutiny
-          on work to combat disinformation or information manipulation. Some members of
-          Congress support that work and some do not.
-      ●   USAID received a letter from Congressman Jordan, Chairman of the Judiciary
-          Committee, requesting documents and asking questions about USAID's work on
-          disinformation and content moderation, specifically as it relates to the civil liberties of
-          American citizens. USAID sent a response letter explaining that the agency works
-          exclusively overseas. There will likely be more LPA engagement with the Hill about
-          the letter in the near future. USAID's new investigations counsel, Graham Markiewicz,
-          who is splitting his time between GC and LPA, is helping coordinate USAID’s
-          response to the Jim Jordan letter.
-      ●   Thanks for your time. I also dropped the link to the GC guidance in the chat for ease of
-          reference.
-
-                                          If you have any questions about engaging with
-          social media companies or the GC Guidance please feel free to reach out to me or to
-          Jahn Olsen.
+| ● One - General use of social media is not restricted. USAID or implementing partner |  |
+| --- | --- |
+| use of social media accounts to promote USAID activities or their own, non-USAID |  |
+| funded, activities is not impacted. |  |
+| ● Two -USAID can continue to work with social media companies. For activities that do |  |
+| not involve content moderation, it is largely business as usual. But for matters |  |
+| touching on content moderation, please follow the guidance and coordinate closely |  |
+| with GC. |  |
+| ● Three- As the guidance explains, Congress directed USAID to counter disinformation |  |
+| and specifically appropriated funds for it under Section 7032(g) of the FY 2023 |  |
+| Appropriations Act. |  |
+| ● That third point is important to remember because there has been some Hill scrutiny |  |
+| on work to combat disinformation or information manipulation. Some members of |  |
+| Congress support that work and some do not. |  |
+| ● USAID received a letter from Congressman Jordan, Chairman of the Judiciary |  |
+| Committee, requesting documents and asking questions about USAID's work on |  |
+| disinformation and content moderation, specifically as it relates to the civil liberties of |  |
+| American citizens. USAID sent a response letter explaining that the agency works |  |
+| exclusively overseas. There will likely be more LPA engagement with the Hill about |  |
+| the letter in the near future. USAID's new investigations counsel, Graham Markiewicz, |  |
+| who is splitting his time between GC and LPA, is helping coordinate USAID’s |  |
+| response to the Jim Jordan letter. |  |
+| ● Thanks for your time. I also dropped the link to the GC guidance in the chat for ease of |  |
+| reference. |  |
+|  | If you have any questions about engaging with |
+| social media companies or the GC Guidance please feel free to reach out to me or to |  |
+| Jahn Olsen. |  |
 
 Summary for DRG CLM
 
@@ -663,28 +669,28 @@ Thanks for the time.
 Any questions?
 
 [page 16]
-If Asked
-I would also note DRG would need to work closely with GC on any events that discuss how
-social media companies safeguarding users, promoting human rights online, information
-integrity, or content moderation as well as 2) opportunities to strengthen these
-approaches by adopting or aligning with international standards, principles or best
-practices? This is because these types of events may get close to legal redlines. They
-may directly or indirectly touch on content moderation and protecting users by removing
-content or strengthening policies regarding content moderation.
+| If Asked |  |  |  |
+| --- | --- | --- | --- |
+| I would also note DRG would need to work closely with GC on any events that discuss how |  |  |  |
+| social media companies safeguarding users, promoting human rights online, information |  |  |  |
+| integrity, or | content moderation | as well as 2) opportunities to strengthen | these |
+| approaches | by adopting or aligning with international standards, principles or best |  |  |
+| practices? This is because these types of events may get close to legal redlines. They |  |  |  |
+| may directly or indirectly touch on content moderation and protecting users by removing |  |  |  |
+| content or strengthening policies regarding content moderation. |  |  |  |
+| Other summary |  |  |  |
+| On Friday, September 8, 2023, the Fifth Circuit issued an order significantly narrowing the |  |  |  |
+| scope of the preliminary injunction in Missouri v. Biden. |  |  |  |
+| As a result, USAID is no longer prohibited from engaging in activities touching on content |  |  |  |
+| moderation in concert with State. |  |  |  |
+| The Fifth Circuit found the injunction to be vague and overbroad, vacated the majority of it, |  |  |  |
+| narrowed it to apply only to the White House, the Surgeon General, CDC, and FBI and excluded |  |  |  |
+| all other parties, including the State Department. The Fifth Circuit determined certain White |  |  |  |
+| House, CDC and FBI officials' content moderation activities regarding COVID-19 disinformation |  |  |  |
+| might have violated the First Amendment, but did not find sufficient evidence that the other |  |  |  |
+| named defendants were likely to have done so. |  |  |  |
 
-Other summary
-
-On Friday, September 8, 2023, the Fifth Circuit issued an order significantly narrowing the
-scope of the preliminary injunction in Missouri v. Biden.
-
-As a result, USAID is no longer prohibited from engaging in activities touching on content
-moderation in concert with State.
-The Fifth Circuit found the injunction to be vague and overbroad, vacated the majority of it,
-narrowed it to apply only to the White House, the Surgeon General, CDC, and FBI and excluded
-all other parties, including the State Department. The Fifth Circuit determined certain White
-House, CDC and FBI officials' content moderation activities regarding COVID-19 disinformation
-might have violated the First Amendment, but did not find sufficient evidence that the other
-named defendants were likely to have done so.
+[Table 7 as CSV](../tables/publication-123-7.csv)
 
 Talking points for the committee folks
 CONTENT MODERATION
@@ -695,6 +701,7 @@ White House officials and anyone acting "in concert" with them from directly or 
 (through third parties or implementing partners) urging or pressuring social media companies to
 remove or suppress "protected free speech.” The injunction identified a few exceptions to this
 prohibition.
+
 USAID was not named in the injunction, but its activities were impacted in certain
 circumstances, such as when USAID collaborated on activities with the State Department or
 

@@ -81,26 +81,12 @@ Sahel Regional Office (SRO)                    USAID/West Africa
 
 [page 8]
 THEORIES OF CHANGE
-    FILL                    DEGRADE
-                                                       INOCULATE                                          PROTECT
-INFORMATION               DISTRIBUTION                                             PRE-BUNK
-                                                      POPULATIONS                                          SPACE
-   VOIDS                   NETWORKS
 
-IF we strengthen          IF we build cadres of       IF we embed media           IF we identity and   IF we promote
-voices of influencers,    data scientists, fact       and digital literacy into   pre-emptively        open, media legal
-community radio           checkers, and               broad-based civic           neutralize           enabling
-stations, and other key   investigative journalists   education, public           narratives that      environments and
-sense makers              to identify and take        health campaigns, or        undermine shared     secure regulators’
-                          down nodes of               other social behavior       partner country      buy-in
-THEN we increase          information                 change efforts              and USG interests
-access to quality         manipulation                                                                 THEN we preserve
-content in                                            THEN we decrease            THEN we              operating space for
-underserved               THEN info ecosystems        the susceptibility of       proactively          media actors to
-information               are more resilient and      populations to              mitigate negative    increase information
-ecosystems                better able to              information                 impacts of           resilience
-                          withstand threats           manipulation                information
-                                                                                  manipulation
+| FILL INFORMATION VOIDS | DEGRADE DISTRIBUTION NETWORKS | INOCULATE POPULATIONS | PRE-BUNK | PROTECT SPACE |
+| --- | --- | --- | --- | --- |
+| IF we strengthen voices of influencers, community radio stations, and other key sense makers THEN we increase access to quality content in underserved information ecosystems | IF we build cadres of data scientists, fact checkers, and investigative journalists to identify and take down nodes of information manipulation THEN info ecosystems are more resilient and better able to withstand threats | IF we embed media and digital literacy into broad-based civic education, public health campaigns, or other social behavior change efforts THEN we decrease the susceptibility of populations to information manipulation | IF we identity and pre-emptively neutralize narratives that undermine shared partner country and USG interests THEN we proactively mitigate negative impacts of information manipulation | IF we promote open, media legal enabling environments and secure regulators’ buy-in THEN we preserve operating space for media actors to increase information resilience |
+
+[Table 1 as CSV](../tables/batch-2-050-1.csv)
 
 [page 9]
 COMMUNICATIONS ;

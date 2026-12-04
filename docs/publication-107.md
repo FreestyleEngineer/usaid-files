@@ -180,43 +180,52 @@ Please see here and below.
 
 [page 6]
 (U) USAID OFFICE OF SECURITY- FOREIGN MALIGN INFLUENCE
-       LIMITED ANALYSIS AND ASSOCIATED CASE EXAMPLES
+
+LIMITED ANALYSIS AND ASSOCIATED CASE EXAMPLES
 
 Last Updated: 21 November 2024
 
 Methodology
+
 (U) The methodology for this report involved a multi-step approach to identify, analyze, and categorize
+
 instances of information manipulation targeting USAID. Key activities included a review of internal
+
 reports, social media monitoring, and analysis of third-party media content to trace manipulated
+
 information narratives and their origins. Incidents were categorized into security, reputational, and
+
 geographical risks, with a focus on identifying actors, goals, and dissemination tactics. Regional trends
+
 were mapped, and findings were continuously updated to ensure timely, accurate insights and
+
 actionable recommendations.
 
 FMI/IM QUANTITATIVE DATA
+
 (U) The data presented in this report represents a subset of information manually collected by a single
+
 dedicated analyst and covers the period starting from July 2024. As such, this dataset should not be
+
 interpreted as exhaustive or fully representative of the volume and diversity of data that may exist in
+
 the broader intelligence landscape. Readers are advised to consider this limitation when drawing
+
 conclusions or making decisions based on this report.
 
 (U) Data Insights and Visual Analysis
 
-Number of Information
-Incidents Per Region (as of
-July 2024)                  Total 81
+| Number of Information |  |
+| --- | --- |
+| Incidents Per Region (as of |  |
+| July 2024) | Total 81 |
+| E&E | 30 |
+| LAC | 26 |
+| AFRICA | 15 |
+| ME | 16 |
+| ASIA | 36 |
 
-E&E                            30
-
-LAC                            26
-
-AFRICA                         15
-
-ME                             16
-
-ASIA                           36
-
-     1. Geographical Distribution Pie Chart / Heat Map
+1. Geographical Distribution Pie Chart / Heat Map
 
 [page 7]
 This heat map illustrates the number of information incidents related to Foreign

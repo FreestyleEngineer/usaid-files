@@ -128,38 +128,57 @@ generate impact through investigation and documentation of disinformation.
 
 [page 4]
 Activity 7 - Capstone Conference
-                                A regional conference will round out the project, bringing
+
+A regional conference will round out the project, bringing
+
 together partners and participants from across the program activities. This in-person meet up
+
 will generate important regional networking opportunities for organizations engaged in
+
 similar work. Partners will be given an opportunity to present their investigations and share
+
 their experiences. Practical workshops will also provide an opportunity for participants to
+
 share digital investigations methodologies that have been successful for them, or ask
+
 questions of their counterparts, allowing for peer-to-peer learning. Internews will use the
+
 event to feed into project evaluation, giving participants the opportunity to provide feedback
+
 and make recommendations for future programming. The workshop will be designed and
+
 attended by the project evaluator who will produce a final report analyzing the performance
+
 of the project.
+
 Outputs: 36 program participants attend a capstone conference to share experiences and
+
 feedback. Final report produced
+
 RDMA Synergy Due to budget constraints this activity was dropped from the agreed project
+
 it has now been re-included.
 
-    Project Timeline (months)      1  2    3        4    5     6    7    8    9    10   11   12
- USAID – YouTube – Internews Collaboration
- Activity 1 - “Pre-bunking”        X  X                             X    X
- Support to Journalists, Civil
- Society
- Activity 2 - Research and Needs           X        X     X
- Assessment – Online Video
- Practice Among SEA Media and
- Civil Society
- Activity 3 - Training of Trainers                       X     X
- – Understanding Online Video
- Activity 4 – Online Video                                     X    X
- Training Fellowships
- Activity 5 - Disinformation                        X     X    X    X    X    X    X     X
- Investigations
- Activity 6 Core Capacity                      X    X    X     X    X    X    X    X     X
- Support – Disinformation
- Investigation
- Activity 7 Capstone Conference                                                                  X
+<!-- low-confidence table: the grid was incomplete; blank cells were not guessed -->
+| Project Timeline (months) |  | 1 |  | 2 |  | 3 |  | 4 |  | 5 |  | 6 |  | 7 |  | 8 |  | 9 |  | 10 |  | 11 |  | 12 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| USAID – YouTube – Internews Collaboration |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Activity 1 - “Pre-bunking” | X |  | X |  |  |  |  |  |  |  |  |  | X |  | X |  |  |  |  |  |  |  |  |  |
+| Support to Journalists, Civil |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Society |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Activity 2 - Research and Needs |  |  |  |  | X |  | X |  | X |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Assessment – Online Video |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Practice Among SEA Media and |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Civil Society |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Activity 3 - Training of Trainers |  |  |  |  |  |  |  |  | X |  | X |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| – Understanding Online Video |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Activity 4 – Online Video |  |  |  |  |  |  |  |  |  |  | X |  | X |  |  |  |  |  |  |  |  |  |  |  |
+| Training Fellowships |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Activity 5 - Disinformation |  |  |  |  |  |  | X |  | X |  | X |  | X |  | X |  | X |  | X |  | X |  |  |  |
+| Investigations |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Activity 6 Core Capacity |  |  |  |  | X |  | X |  | X |  | X |  | X |  | X |  | X |  | X |  | X |  |  |  |
+| Support – Disinformation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Investigation |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Activity 7 Capstone Conference |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  |
+
+[Table 1 as CSV](../tables/publication-122-1.csv)

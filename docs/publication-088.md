@@ -55,86 +55,122 @@ Marko Pjevic, Democracy Specialist, USAID/Belarus (on TDY from USAID/Serbia)
 SENSITIVE BUT UNCLASSIFIED
 
 Erin McCarthy, Senior Civil Society Advisor, USAID/E&E
+
 Filip Jotevski, Special Assistant, USAID/DRG
 
 Internews:
+
 Greg Kehailia, The Media Activity CoP and Belarus Country Director
+
 Yasia Karalevich-Kartel, Media Advisor
 
 Press Club Belarus:
+
 Natalia Belikova, Head of International Cooperation
 
 Zerkalo (Zerkalo.io):
+
 Aliaksandra Pushkina, Director
 
 Nasha Niva:
+
 Nastassia Rouda, Director
 
 Talking Points
-   ● USAID remains committed to assisting Belarusian organizations which work
-      to promote independent media and its role in a free, democratic Belarus.
-      This includes continuing to advocate on their behalf to American tech
-      companies.
 
-   ● USAID recognizes that it is critical for Belarusian organizations and people
-     to have equitable access to these companies’ services, platforms, and tools.
-     Without such access Belarusian organizations are significantly limited in
-     generating revenue, developing content, and reaching their desired
-     audiences. Such conditions make it extremely difficult to have sustainable
-     business models.
+● USAID remains committed to assisting Belarusian organizations which work
 
-   ● USAID will continue to follow up with such companies as Meta and Google
-     regarding recognized inequities regarding Belarusians including the lack of
-     Belarusian as an official language on platforms for the purposes of searches
-     and monetization and not restricting access to exiled Belarusian
-     organizations’ websites and content.
+to promote independent media and its role in a free, democratic Belarus.
 
-   ● For example, Vera has been communicating with Meta's European Policy
-     Team about the future of political ads in Europe given their challenges
-     related to compliance with the Digital Service Act.
+This includes continuing to advocate on their behalf to American tech
+
+companies.
+
+● USAID recognizes that it is critical for Belarusian organizations and people
+
+to have equitable access to these companies’ services, platforms, and tools.
+
+Without such access Belarusian organizations are significantly limited in
+
+generating revenue, developing content, and reaching their desired
+
+audiences. Such conditions make it extremely difficult to have sustainable
+
+business models.
+
+| ● USAID will continue to follow up with such companies as Meta and Googl |  |
+| --- | --- |
+|  | regarding recognized inequities regarding Belarusians including the lack o |
+|  | Belarusian as an official language on platforms for the purposes of searches |
+|  | and monetization and not restricting access to exiled Belarusian |
+|  | organizations’ websites and content. |
+
+● For example, Vera has been communicating with Meta's European Policy
+
+Team about the future of political ads in Europe given their challenges
+
+related to compliance with the Digital Service Act.
 
 [page 3]
 SENSITIVE BUT UNCLASSIFIED
 
-    ● What do you think should be the priorities for USAID advocacy efforts to
-      American tech companies on behalf of Belarusian organizations, including
-      independent media?
+● What do you think should be the priorities for USAID advocacy efforts to
 
-    ● In the digital space, what other areas do you think USAID could focus its
-      efforts to support Belarusian independent media that it hasn’t yet been
-      working on?
+American tech companies on behalf of Belarusian organizations, including
 
-    ● How have you been able to overcome the limitations and restrictions that
-      impede your ability to reach audiences through digital media?
+independent media?
 
-    ● What do you see as likely future restrictions or trends that could make your
-      ability to function in the digital space more challenging?
+| ● In the digital space, what other areas do you think USAID could focus its |  |
+| --- | --- |
+|  | efforts to support Belarusian independent media that it hasn’t yet been |
+|  | working on? |
+
+● How have you been able to overcome the limitations and restrictions that
+
+impede your ability to reach audiences through digital media?
+
+● What do you see as likely future restrictions or trends that could make your
+
+ability to function in the digital space more challenging?
 
 Red Flags
-       ● N/A
+
+● N/A
 
 Background
 
 Belarus challenges with Big Tech platforms
 
 In response to an increase in recent concerns, in January USAID/Belarus brought out OTI’s Senior Digital
+
 Technology Advisor to meet with Belarusian democratic actors and identify the challenges that they are
+
 having with U.S.-based technology companies, including Google (e.g. Search, YouTube), Meta (e.g.
+
 Facebook, Instagram) and Twitter.
 
 The following insights and recommendations are based on interviews with eleven Belarusian
+
 organizations over the course of one week (January 23-27, 2023) in Poland and Lithuania, as well as
+
 follow-up conversations. These organizations included major media organizations, leading outlets,
+
 political actors, and activist content creators.
 
 Most organizations have officially appealed these challenges directly to platforms with mixed results,
+
 depending on their relationships with platform staff. There are early efforts by OST, the Press Council,
+
 International Media Support, Internews and Access Now to advocate more effectively on behalf of all
+
 Belarusian partners, including independent media organizations and civil society organizations. USAID
+
 can and should complement those international efforts.
 
 Thankfully, as a silver lining, there is no evidence that platforms are using official designations by the
+
 Government of Belarus (e.g. the labeling of organizations as terrorist or extremist organizations) to
+
 inform their account or content decisions to date.
 
 [page 4]

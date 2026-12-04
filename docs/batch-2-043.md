@@ -11,66 +11,44 @@ August 2023
                               © 2018 Zinc Network   Private and conﬁdential document. All rights reserved   zincnetwork.com   1
 
 [page 2]
-A complex,            DISINFORMATION
-                              DISINFO
-                         NARRATIVES AND
-                         NARRATIVES   AND
-dynamic ecosystem            CONTENT
-                            CONTENT
+| DI | SINFORMATI DISINFO | ON |
+| --- | --- | --- |
+| NA NA | RRATIVES A RRATIVES A CONTENT CONTENT | ND ND |
+A complex,
 
-                          MALIGN ACTORS
+dynamic ecosystem
 
-                           INFORMATION
-                           ENVIRONMENT
+MALIGN ACTORS
 
-                      POLICY AND ENABLING
-                         ENVIRONMENT
+INFORMATION
 
-                    STRUCTURAL VULNERABILILITES
-                       AND RESILEINCE FACTORS
+ENVIRONMENT
 
-                        © 2018 Zinc Network   Private and conﬁdential document. All rights reserved   zincnetwork.com
+POLICY AND ENABLING
+
+ENVIRONMENT
+
+STRUCTURAL VULNERABILILITES
+
+AND RESILEINCE FACTORS
+
+© 2018 Zinc Network Private and confidential document. All rights reserved zincnetwork.com
 
 [page 3]
-Objective for each level
-                                                                         Debunk     Divert         Expose             Pre-bunk              Alternative            Monitoring and
-                             DISINFORMATION                                                                                                                            alerts
- Mitigate exposure,                                                                                                                         narratives
-                             NARRATIVES AND
+|  |  |  |  |  |  |  |  |  |  |  | Debunk Divert Expose Pre-bunk Alternative Monitoring and narratives alerts |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Mitigate exposure, provide alternatives |  | DISINFORMATION NARRATIVES AND CONTENT |  |  |  |  |  |  | gniret stae |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  | nuoC rht / R | nuoC rht |  |  | Take-down Reputational Legal Removing Protecting costs costs funding good actors |  |  |  |
+|  |  |  |  |  |  |  |  |  |  |  |  |  | Friction New tech and Better Diversions Media innovation moderation development . & journalist trainings |  |  |
+|  |  |  |  | INFO ENVIR |  |  | RMATION ONMENT |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  | ecneilise POLICY ONMENT |  |  |  |  |  |  |  | Transparency Gov’t Facilitating Gov’t addresses legislation and departments networks vulnerabilities FOI and legal frameworks |  |
+|  |  |  |  |  | AL |  |  |  | r gnidliuB | Reactive |  |  |  |  | V6 Media Campaigns and Analysis literacy/ norm shifting cognitive openness Proactive |
+|  |  |  | VULNE AND RE |  | RABILITIES SILEINCE |  |  |  | idliuB |  |  |  |  |  |  |
+|  | SPECTRUM OF COUNTER-DISINFORMATION INTERVENTIONS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-                                                Countering
- provide alternatives
-                                    CONTENT
+[Table 2 as CSV](../tables/batch-2-043-2.csv)
 
-                                                 threats
-  Disincentivize,                                                                  Take-down    Reputational             Legal               Removing                 Protecting
-  degrade, impose           DISINFORMATION /                                                       costs                 costs                funding                good actors
-  costs                         counter ACTOR
-
- Support sustainable
- media operation and                                                               Friction    New tech and         Better                   Diversions                Media
- access, encourage                  INFORMATION                                                 innovation         moderation                                      development
-                                                                                                      .                                                             & journalist
- responsible tech                  ENVIRONMENT                                                                                                                       trainings
-
-                                                                                                Transparency          Gov’t                 Facilitating           Gov’t addresses
- Support positive policy
-
-                                                  Building resilience
-                                                                                               legislation and     departments                                     vulnerabilities
- environment                         POLICY                                                          FOI             and legal
-                                                                                                                                             networks
-                               ENVIRONMENT                                                                         frameworks
-
-                           SOCIETAL                                                                          V6                    Media              Campaigns and
-  Diagnose and address     VULNERABILITIES                                                                 Analysis              literacy/             norm shifting
-  root causes                                                                                                                    cognitive
-                           AND RESILEINCE
-                                                                                                                                 openness
-                           FACTORS                                      Reactive                                                                        Proactive
-
-                           SPECTRUM OF COUNTER-DISINFORMATION INTERVENTIONS
-                                                                                                                 Private and confidential document. All rights reserved   zincnetwork.com
+Private and confidential document. All rights reserved zincnetwork.com
 
 [page 4]
 Standardized KPIs

@@ -168,65 +168,62 @@ Vera Zakem
 at State, myu counter part is the GEC Coordinator and Coordinator for Digital Freedom
 
 [page 5]
-with units
-Beatrice Reaud
-12:28 PM
-The issue with the State structure there with Cyber is that IIR is on and offline and I would argue is ultimately driven by
-many off-line drivers.
+| with units |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| Beatrice Reaud |  |  |  |  |
+| 12:28 PM |  |  |  |  |
+| The issue with the State structure there with Cyber is that IIR is on and offline and I would argue is ultimately driven by |  |  |  |  |
+| many off-line drivers. |  |  |  |  |
+| Lauren Shaw: |  |  |  |  |
+|  | ● I think it’s important to look at structures of others but should we also look at other agencies |  |  |  |
+|  |  | that are similar to our size? E.g. looked at trust and safety council when starting IRC. |  |  |
+| Carrie Mitchell: |  |  |  |  |
+|  | ● Having a corporate position on this is helpful for missions and regional bureaus. |  |  |  |
+|  | ● It sitting in DRG means that the LAC DRG team is in charge of it. |  |  |  |
+|  | ● Like Josh’s idea of having it be a new sub-council in PLR |  |  |  |
+|  | ● People see it as a DRG team, but it’s definitely broader |  |  |  |
+|  | ● Having the IRC staffed with permanent staffers would be essential |  |  |  |
+| Beatrice Reaud |  |  |  |  |
+| 12:31 PM |  |  |  |  |
+| I do too, although we need to make sure the subcommittees have the needed technical representation (at least that's |  |  |  |  |
+| my suggestion). |  |  |  |  |
+| Michelle Trueheart: |  |  |  |  |
+|  | ● I’ve found that when looking for funding for IRC initiatives, that it has been questions of where it |  |  |  |
+|  |  | comes from, who it sits with … what is the best structure to provide funding for these |  |  |
+|  |  | initiatives? |  |  |
+|  |  |  | ○ Vera: Brian McGill from SEC mentioned that there needs to be a coordinator role with |  |
+|  |  |  |  | certain authorities |
+| Bea | : |  |  |  |
+|  | ● What SEC, LPA need money for in this space is different than what Moldova would need… so |  |  |  |
+|  |  | decentralized budget process works in this sense |  |  |
+| Lauren: |  |  |  |  |
+|  | ● No shortage of ideas of what we need to do |  |  |  |
+|  | ● Would be helpful to have a budget person cover this for us on the OAA side |  |  |  |
+| Chris R.: |  |  |  |  |
+|  | ● Putting something in the ADS would be strong signal for continuity |  |  |  |
+|  | ● Low profile: community of practice, but this wouldn’t have official leadership |  |  |  |
+|  | ● High profile: formalized thing with legal or regulatory authority |  |  |  |
+| Susan: |  |  |  |  |
 
-Lauren Shaw:
-    ●​ I think it’s important to look at structures of others but should we also look at other agencies
-        that are similar to our size? E.g. looked at trust and safety council when starting IRC.
-
-Carrie Mitchell:
-    ●​ Having a corporate position on this is helpful for missions and regional bureaus.
-    ●​ It sitting in DRG means that the LAC DRG team is in charge of it.
-    ●​ Like Josh’s idea of having it be a new sub-council in PLR
-    ●​ People see it as a DRG team, but it’s definitely broader
-    ●​ Having the IRC staffed with permanent staffers would be essential
-
-Beatrice Reaud
-12:31 PM
-I do too, although we need to make sure the subcommittees have the needed technical representation (at least that's
-my suggestion).
-
-Michelle Trueheart:
-   ●​ I’ve found that when looking for funding for IRC initiatives, that it has been questions of where it
-        comes from, who it sits with … what is the best structure to provide funding for these
-        initiatives?
-             ○​ Vera: Brian McGill from SEC mentioned that there needs to be a coordinator role with
-                  certain authorities
-
-Bea:
-   ●​ What SEC, LPA need money for in this space is different than what Moldova would need… so
-      decentralized budget process works in this sense
-
-Lauren:
-    ●​ No shortage of ideas of what we need to do
-    ●​ Would be helpful to have a budget person cover this for us on the OAA side
-
-Chris R.:
-    ●​ Putting something in the ADS would be strong signal for continuity
-    ●​ Low profile: community of practice, but this wouldn’t have official leadership
-    ●​ High profile: formalized thing with legal or regulatory authority
-
-Susan:
+[Table 1 as CSV](../tables/batch-2-094-1.csv)
 
 [page 6]
-●​ From the programming committee perspective, it’s been useful to have the different streams of
-      people coming together. Programming is mostly funded through DRG. As this becomes a wider
-      issue, if not sitting in DRG, how would representation work to make sure the right people are
-      included?
-          ○​ Vera says DRG has a lot, but also CPS, OTI, regional bureaus
-   ●​ Field offices have appreciated knowing more about IRC, especially DOCs to programming stream.
-      There’s a lot of interest from field offices to have some opportunities to weigh into this body.
-      Can we include them once or twice a year?
+|  | ● From the programming committee perspective, it’s been useful to have the different streams o |  |  | f |
+| --- | --- | --- | --- | --- |
+|  |  | people coming together. Programming is mostly funded through DRG. As this becomes a wider |  |  |
+|  |  | issue, if not sitting in DRG, how would representation work to make sure the right people are |  |  |
+|  |  | included? |  |  |
+|  |  |  | ○ Vera says DRG has a lot, but also CPS, OTI, regional bureaus |  |
+|  | ● Field offices have appreciated knowing more about IRC, especially DOCs to programming stream. |  |  |  |
+|  |  | There’s a lot of interest from field offices to have some opportunities to weigh into this body. |  |  |
+|  |  | Can we include them once or twice a year? |  |  |
+| Bea | : |  |  |  |
+|  | ● To Susan’s point, that’s why we have sub-committee co-chairs. Would be great if other bureaus |  |  |  |
+|  |  | contribute more to programming committee |  |  |
+|  | ● Maybe doing a needs assessment before requesting new authorities b/c we don’t know how |  |  |  |
+|  |  | things are going to play out … want to evergreen the IRC in a way that does no harm |  |  |
+|  |  |  | ○ Vera likes the idea of a needs assessment |  |
+|  | ● In my mind a needs assessmnet would determine what authorities if any are needed or sought for |  |  |  |
+|  |  | an agency coordinator if indeed we think we need one.\ |  |  |
 
-Bea:
-   ●​ To Susan’s point, that’s why we have sub-committee co-chairs. Would be great if other bureaus
-      contribute more to programming committee
-   ●​ Maybe doing a needs assessment before requesting new authorities b/c we don’t know how
-      things are going to play out … want to evergreen the IRC in a way that does no harm
-          ○​ Vera likes the idea of a needs assessment
-   ●​ In my mind a needs assessmnet would determine what authorities if any are needed or sought for
-       an agency coordinator if indeed we think we need one.\
+[Table 2 as CSV](../tables/batch-2-094-2.csv)

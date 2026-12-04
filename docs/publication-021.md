@@ -8,48 +8,48 @@
 [page 1]
 DRAFT OUTLINE: Disinformation for Dummies? Disinformation Primer
 
-  I.   Intro: Why does this matter? The impact that disinformation can have on prospects for
-       democratic development. (Elections, Human Rights, Civic Engagement, Anti-Corruption)
- II.   Understanding The Problem focus on disinformation online and its spread into public
-       discourse (online / offline)
+I. Intro: Why does this matter? The impact that disinformation can have on prospects for
+democratic development. (Elections, Human Rights, Civic Engagement, Anti-Corruption)
+II. Understanding The Problem focus on disinformation online and its spread into public
+discourse (online / offline)
 
-   1. Information Disorder: Defining the Problem
-          - Taxonomy: Disinformation, Misinformation, Mal-information (reference:
-             Information Disorder Wardle, Housseini Information Disorder: The Essential Glossary
-          - How Russian Disinformation Works / the four D’s (dismiss, distort, distract,
-             dismay). The origins of Dezinformatsiya “Operation Infektion” / And the
-             globalization of disinformation tactics
-          - Hate speech (IFES report, Brookings OpenMic, HIIG, Peace Tech Labs)
-          - Prevalence of disinformation (Freedom on the Net 2017)
-          - Who spreads disinformation / manipulates social media / What are the vectors of
-             disinformation? (reference: Oxford Internet Institute
-          - What kinds of governments manipulate social media (democratic vs. non-
-             democratic) (reference: V-DEM)
+| 1. Information Disorder: Defining the Problem |  |  |
+| --- | --- | --- |
+|  | - Taxonomy: Disinformation, Misinformation, Mal-information (reference: |  |
+|  | Information Disorder Wardle, Housseini | Information Disorder: The Essential Glossary |
+|  | - How Russian Disinformation Works / the four D’s (dismiss, distort, distract, |  |
+|  | dismay). The origins of Dezinformatsiya “Operation Infektion” / And the |  |
+|  | globalization of disinformation tactics |  |
+|  | - Hate speech (IFES report, Brookings OpenMic, HIIG, Peace Tech Labs) |  |
+|  | - Prevalence of disinformation (Freedom on the Net 2017) |  |
+|  | - Who spreads disinformation / manipulates social media / What are the vectors of |  |
+|  | disinformation? (reference: Oxford Internet Institute |  |
+|  | - What kinds of governments manipulate social media (democratic vs. non- |  |
+|  | democratic) (reference: V-DEM) |  |
+| 2. How disinformation works: Technological Mechanics of Disinformation |  |  |
+|  | - What are Trolls, Bots, Content Farms, Troll Armies, Sock Puppets? |  |
+|  | - What is Coordinated Inauthentic Behavior? |  |
+|  | - How do they amplify disinformation / game the system? |  |
+|  | - What are Algorithms? |  |
+|  | - How disinformation spreads on different platforms (websites, open social media |  |
+|  | platforms -- Facebook, Twitter, YouTube versus closed social media platforms -- |  |
+|  | WhatsApp, Telegram) |  |
+| 3. Social Factors Contributing to Disinformation |  |  |
+|  | - Psychology of disinformation: motivated reasoning, confirmation bias, filter |  |
+|  | bubbles (references: MIT Study Demand for Deceit, Woolley and Joseff; |  |
+|  | Demand Side of Disinformation, Disinformation Crisis and Erosion of Truth, see |  |
+|  | JSM handout) |  |
+|  | - Societal factors contributing to disinformation: polarization in society, breakdown |  |
+|  | of trust in society, breakdown of democracy, lack of common facts |  |
+| 4. Case studies |  |  |
+|  | a. What does disinformation look like in a highly connectected country. Use 2016 |  |
+|  | Philippines, considered “ground zero” for social media manipulation (reference: |  |
+|  | coverage of disinformation campaigns by Rappler) |  |
+|  | b. What does disinformation look like from foregin influence |  |
+|  | c. What does disinformation look like in a low-connected environment -- use Nigeria |  |
+|  | 2018 -- Northern Nigeria’s “soldiers of word” |  |
 
-   2. How disinformation works: Technological Mechanics of Disinformation
-         - What are Trolls, Bots, Content Farms, Troll Armies, Sock Puppets?
-         - What is Coordinated Inauthentic Behavior?
-         - How do they amplify disinformation / game the system?
-         - What are Algorithms?
-         - How disinformation spreads on different platforms (websites, open social media
-            platforms -- Facebook, Twitter, YouTube versus closed social media platforms --
-            WhatsApp, Telegram)
-
-   3. Social Factors Contributing to Disinformation
-         - Psychology of disinformation: motivated reasoning, confirmation bias, filter
-             bubbles (references: MIT Study Demand for Deceit, Woolley and Joseff;
-             Demand Side of Disinformation, Disinformation Crisis and Erosion of Truth, see
-             JSM handout)
-         - Societal factors contributing to disinformation: polarization in society, breakdown
-             of trust in society, breakdown of democracy, lack of common facts
-
-   4. Case studies
-         a. What does disinformation look like in a highly connectected country. Use 2016
-            Philippines, considered “ground zero” for social media manipulation (reference:
-            coverage of disinformation campaigns by Rappler)
-         b. What does disinformation look like from foregin influence
-         c. What does disinformation look like in a low-connected environment -- use Nigeria
-            2018 -- Northern Nigeria’s “soldiers of word”
+[Table 1 as CSV](../tables/publication-021-1.csv)
 
 [page 2]
 d. Other case study examples can be found in the Ol! Report “The Global

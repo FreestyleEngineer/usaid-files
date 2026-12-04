@@ -36,119 +36,68 @@ Training on digital skills. Part 1- Spark AR.
 14:10 15:00 Training on digital skills. Part 3. WhatsApp.
 
 [page 2]
-| will be reaching out to the points of contact you shared within the Guatemalan Mission as we would love to have them
+<!-- low-confidence table: read from a scanned grid; unreadable cells were left blank -->
+| From: Kira Mitre Sent: Friday, October 21, To: Nicolas Comini Ce: Luis Azurduy @meta.com>; @meta.com>; Arantxa Guillén @meta.com>; Subject: Re: Escobari/Meta Hi Catherine and Nicolas, Thanks for clarifying where countries in the region? Or I'm including current Points Luff, who has also been in on Nov. 9. And we're including participate in the event? We appreciate the invitation, Nicolas - we look forward next week? South America | <kmitre@usaid.gov> 2022 1:54 PM Catherine <lazurduy@usaid.gov>; Pedro Less Fernandez Maria Julia Diaz Ardaya @meta.com>; Brian Townsend @meta.com>; Monica Steffen Guise Alexander Brockwehl Follow-Up your team is based. Could you also only in Mexico, Colombia, Argentina of Contact for our USAID Missions communication with Alex Brockwehl more contacts in our USAID Mission and would like to join on the 9th, if to continuing the discussion on a joint | Eng SE @meta.com>; Shaarik Zafar @meta.com>; Murillo Laranjeira @meta.com>; Héctor Faya @meta.com>; Deborah Galindo @meta.com>; Sandra Luff <abrockwehl@usaid.gov> clarify if y'all have any other contacts based and Brazil? who focus on related issues. \| am also copyin« in our office regarding the upcoming event in in Guatemala, if they would also be invitec you could send us further details. project, are there some times available for yo |
+| --- | --- | --- |
+| Country | POC name |  |
+| Colombia | Chris Saenger | csaenger@usaid.gov |
+| Peru | Elle Bosman | ebosman@usaid.gov |
 
-articipate in the event. We also extended an invitation to Ambassador Popp through the official channel: PF
+[Table 1 as CSV](../tables/publication-160-1.csv)
 
-—-. can also find it attached to this email.
-Please let me know if you have any questions or if you'd like us to jump on a quick call.
-Best,
-Deborah Galindo (she/her/hers)
-Manager | Public Policy for México, Central America and the Caribbean
-Facebook Mexico S. de R.L. de C.V.
-Meta |
-From: Kira Mitre <kmitre@usaid.gov>
-Sent: Friday, October 21, 2022 1:54 PM
-To: Nicolas Comini EE oct. com>; Catherine Eng EE 2:12. com>
-Cc: Luis Azurduy <lazurduy@usaid.gov>; Pedro Less @meta.com>; Shaarik Zafar
-|@meta.com>; ffiigo Fernandez (@meta.com>; Murillo Laranjeira
-@meta.com>; Maria Julia Diaz Ardaya (@meta.com>; Héctor Faya i Oreta.com>;
-Arantxa Guillén @meta.com>; Brian Townsend (@meta.com>; Deborah Galindo
-meta.com>; Monica Steffen Guise meta.com>; Sandra Luff
-@meta.com>; Alexander Brockwehl <abrockwehl@usaid.gov>
+|
 
-Subject: Re: Escobari/Meta Follow-Up
-Hi Catherine and Nicolas,
-Thanks for clarifying where your team is based. Could you also clarify if y'all have any other contacts based in the
-countries in the region? Or only in Mexico, Colombia, Argentina and Brazil?
-I'm including current Points of Contact for our USAID Missions who focus on related issues. | am also copying Sandy
-Luff, who has also been in communication with Alex Brockwehl in our office regarding the upcoming event in Guatemala
-on Nov. 9. And we're including more contacts in our USAID Mission in Guatemala, if they would also be invited to
-participate in the event?
-We appreciate the invitation, and would like to join on the 9th, if you could send us further details.
-Nicolas - we look forward to continuing the discussion on a joint project, are there some times available for you to connect
-next week?
-
-South America
-
-Country POC
-
-name
-Colombia Chris csaenger@usaid.gov
-Saenger
-Elle ebosman@usaid.gov
-Bosman
+¢
 
 [page 3]
-Ecuador Stephanie
-Chetaru schetraru@usaid.gov
-Alder .
-Bartlett abartlett@usaid.gov
-Brazil Ana amendes@usaid.gov
-Paola Mendes Imoreira@usaid.gov
-Luisa Moreira
-Venezuela Zack zorend@usaid.gov
-Orend
-Evelyn Rodriguez-Perez erodriguez-perez@usaid.gov
-David Bendana dbendana@usaid.gov
+| Ecuador | Stephanie Chetaru Alder Bartlett | schetraru@usaid.gov abartlett@usaid.gov |
+| --- | --- | --- |
+| Brazil | Ana Paola Mendes Luisa Moreira | amendes@usaid.gov lmoreira@usaid.gov |
+| Venezuela | Zack Orend | zorend@usaid.gov |
+| Paraguay | Evelyn Rodriguez-Perez | erodriguez-perez@usaid.gov |
+| Bolivia | David Bendana | dbendana@usaid.gov |
+
 Central
+
 America and Mexico
-Country POC
-name
-Mexico Emily ewann@usaid.gov
-Wann
-Monique mmurad@usaid.gov
-Murad
-El Cael csavage@usaid.gov
-Salvador Savage
-Guatemala 1. Ibauer@usaid.gov
+
+| Country | POC name | Email |
+| --- | --- | --- |
+| Mexico | Emily Wann Monique Murad | ewann@usaid.gov mmurad@usaid.gov |
+| El Salvador | Cael Savage | csavage@usaid.gov |
+
+Guatemala 1. lbauer@usaid.gov
+
 Leksi Bauer krasik@usaid.gov
+
 stscott@usaid.gov
-1. jmarcus@usaid.gov
+
+jmarcus@usaid.gov
+1.
 kgratzon-erskine@usaid.gov
+
 Erin Krasik ckiernan@usaid.gov
+
 2.
+
 Stephen Scott
+
 3.
+
 Jerry Marcus
+
 4.
 
 [page 4]
-Kovia Gratzon Erskine
-ae
-Christopher Kiernan
-Nicaragua Amanda Fagerblom fF
-Milena
-Garcia migarcia@usaid.gov
-Daniel
-Dedeyan
-Honduras Jorge Reyes joreyes@usaid.gov
-Paola Acosta pacosta@usaid.gov
-Thanks,
-Mickie Mitre
-Office of Regional Sustainable Development (RSD)
-Latin American and Caribbean Bureau (LAC)
-USAID | US Agency for International Development
-um —_ ivania Ave, N.W.
-Washington, DC 20523
-kmitre@usaid.gov; fF
-On Wed, Oct 19, 2022 at 9:55 PM EEE @'0.com> wrote:
-Hi Mickie,
-Thanks for your message. The specific POCs are:
-© lfigo Fernandez for Mexico, Central America and the Caribbean (his team is based in Ciudad de
-Mexico).
-© Maria Julia Diaz Ardaya for the Spanish-speaking countries of South America (her team is based in
-Bogota & Buenos Aires).
-© Murilo Laranjeira for Brazil (his team is based in Brasilia and Sao Paulo).
-Let me know if you need any further information.
-Sincerely,
-Nicolas
-From: Kira Mitre <kmitre@usaid.gov>
-Sent: Tuesday, October 18, 2022 6:29 PM
-To: Catherine Eng ER <1. com>
-Ce: Luis Azurduy <lazurduy@usaid.gov>; Nicolas Comini EE @"c12.com>; Pedro Less
-EE Oo veta.com>; Shaarik Zafar EE oreta. com>; Ihigo Fernandez ER Oneta. com>;
-Murillo Laranjeira EE @ eta. com>; Maria Julia Diaz Ardaya HM onetacom>; Héctor Faya
+<!-- low-confidence table: read from a scanned grid; unreadable cells were left blank -->
+| Nicaragua | Amanda Fagerblom Milena Garcia Daniel Dedeyan | Po migarcia@usaid.gov |
+| --- | --- | --- |
+| Honduras | Jorge Reyes Paola Acosta | joreyes@usaid.gov pacosta@usaid.gov |
+| Thanks, Mickie Mitre Office of Regional Sustainable Latin American and Caribbean USAID \| US Agency for Ave, Washington, DC 20523 kmitre@usaid.gov; On Wed, Oct 19, 2022 at Hi Mickie, Thanks for your e Inigo Fernandez Mexico). e¢ Maria Julia Diaz Bogota & Buenos ¢ Murilo Laranjeira Let me know if you Sincerely, Nicolas | Development (RSD) Bureau (LAC) International Development N.W. 9:55 PM wrote: message. The specific POCs are: for Mexico, Central America and the Ardaya for the Spanish-speaking countries Aires). for Brazil (his team is based in Brasilia need any further information. | Caribbean (his team is based in Ciuc of South America (her team and Sao Paulo). |
+
+[Table 4 as CSV](../tables/publication-160-4.csv)
+
+is
 
 [page 5]
 i oreta.com>; Arantxa Guillén EE on eta. com>; Brian Townsend @meta.com>;

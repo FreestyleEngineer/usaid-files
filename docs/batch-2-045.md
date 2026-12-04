@@ -73,35 +73,43 @@ USAID Missions, Programs, and Partners
 [page 3]
 5.2: Develop operational risk framework to determine impact of Information manipulation
 5.2.1: Identify and characterize variables to assess risk/impact (Green)
+
 5.2.2: Create algorithm/workflow to automate risk assessment process (Red)
 
 5.3: Develop enterprise knowledge management system to catalog these threats
+
 5.3.1: Create structured data environment to house threat information for further analysis/
+
 evaluation (Red)
+
 5.3.2: Create indications/warning system to identify no-obvious incidents or campaigns (Red)
 
 5.4: Develop training and outreach program to sensitize USAID missions to risk environment and
 procedures for reporting/notification
 5.4.1: Baseline risk environment by country/region (interagency task) (Green)
+
 5.4.2: Develop on-line training module for USAID personnel on reporting/response procedures
+
 (Yellow)
 
 5.5: Deploy detection and assessment framework to 3 pilot countries (or region) based on specific
 criteria
 5.5.1: Identify 3 pilot countries or (region) and execute a memorandum of understanding
+
 (Green)
+
 5.5.2: Exercise data collection mechanism and automated risk algorithm (Red)
 
 Resourcing: Additional staff, funds for OSINT AI company, IT build-out
+
 Currently Resourced: Limited Response. 1 Analyst ($250k); funding for analysis tool ($450k) = response
+
 capability 32 hrs / incident (~55 incidents per year))
+
 Maturity Framework: Program Manager and expanded analysis ($250k); risk detection and monitoring
 
- Timeline Key
-
-                Achievable in 12-18 mo with existing resources
- Green
-
- Yellow         Achievable in 12-18 mo with moderate resource increase
-
- Red            Achievable in 12-18 mo with significant resource increase
+| Timeline Key |  |
+| --- | --- |
+| Green | Achievable in 12-18 mo with existing resources |
+| Yellow | Achievable in 12-18 mo with moderate resource increase |
+| Red | Achievable in 12-18 mo with significant resource increase |
